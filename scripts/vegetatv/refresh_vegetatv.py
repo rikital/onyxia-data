@@ -54,7 +54,7 @@ FR_NAME_RE = re.compile(
     r"Paramount\+|TV5|TV\s*5|L'?[ÉEée]quipe|beIN|RMC|Eurosport|13[èe]me\s*Rue|"
     r"Syfy|Discovery|National\s*Geo|Histoire|MCM|Trace|Nostalgie|Disney|Boomerang|"
     r"Cartoon|Tiji|Piwi|Nickelodeon|T[ée]l[ée]toon|TFOU|Mangas|AB1|AB3|RTBF|"
-    r"TV5MONDE|France\s*24|FR:|FRENCH|Fran[çc]ais)\b", re.IGNORECASE)
+    r"TV5MONDE|France\s*24|FR:|FRENCH|Fran[çc]ais)(?:\b|(?<=[+:]))", re.IGNORECASE)
 
 NON_FR_TAG = re.compile(r"(?i)(^|[|\[\(\s])(AR|TR|DE|ES|IT|PT|NL|PL|RO|EN|UK|US|RU|"
                         r"AL|GR|IN|PK|BR|MX|SE|NO|FI|DK|CZ|HU|BG|HR|SRB?|MK)([|\]\)\s]|$)")
@@ -308,6 +308,17 @@ _DAZN_EVT = re.compile(r"(?i)event\s*only")
 _DAZN_CROCHET = re.compile(r"\s*\[[^\]]*\d{4}-\d{2}-\d{2}[^\]]*\]\s*$")
 _DAZN_ZERO = re.compile(r"(?i)^(dazn[\s.]*)0+(?=\d)")
 
+# 2026-12-01 (user : << jeter, c'est pas viable >>) : mesure sur 40 comptes, 25 412 chaines en direct
+#   marquees FR devant leur nom (FR| , FR: , FRA - ...), dont 15 235 jetees par le filtre de marque
+#   (1 448 chaines : Equidia, Paris Premiere, Teva, TCM, Serie Club, les regionales...). Deux causes :
+#   1) FR_NAME_RE finissait par \b, qui echoue apres << + >> ou << : >> suivi d'une espace : << CANAL+ SPORT >>,
+#      << CINE+ FRISSON >>, << FR: X >> ne passaient jamais (corrige dans le motif) ;
+#   2) toute chaine hors liste etait jetee. Une chaine en direct marquee FR est maintenant TOUJOURS
+#      gardee : elle va sur sa carte si on la reconnait, sinon sur une tuile a son nom.
+#   Les films et series des listes (URL /movie/ /series/) restent dehors : ce n'est pas du direct.
+_FR_DEVANT = re.compile(r"(?i)^[\W_]*(?:fr|fra|france)\s*[|:\-\]]+\s*\w")
+_URL_VOD = re.compile(r"(?i)/(?:movie|series)/|\.(?:mkv|mp4|avi)(?:\?|$)")
+
 def est_dazn_fr(raw_name, srv):
     if _DAZN_EVT.search(raw_name):
         return False
@@ -413,7 +424,10 @@ def ingest_server(srv, registry, lock):
             if not is_fr_compatible(raw_name):
                 continue
             dazn = est_dazn_fr(raw_name, srv)
-            if not srv.get("trustedFr") and not FR_NAME_RE.search(raw_name) and not dazn:
+            marque_fr = bool(_FR_DEVANT.search(raw_name)) and "###" not in raw_name
+            if not srv.get("trustedFr") and not FR_NAME_RE.search(raw_name) and not dazn and not marque_fr:
+                continue
+            if _URL_VOD.search(line):
                 continue
             # 2026-09-13 bis : le code pays peut etre ENCADRE ("|FR| CANAL+DOCS", "▎FR▎ TF1")
             #   et s'ecrire FRA: ou BE-FR: (serveurs 13 et 52). L'ancien motif exigeait le
