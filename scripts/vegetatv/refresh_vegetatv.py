@@ -340,6 +340,22 @@ _DAZN_ZERO = re.compile(r"(?i)^(dazn[\s.]*)0+(?=\d)")
 _FR_DEVANT = re.compile(r"(?i)^[\W_]*(?:fr|fra|france)\s*[|:\-\]]+\s*\w")
 _URL_VOD = re.compile(r"(?i)/(?:movie|series)/|\.(?:mkv|mp4|avi)(?:\?|$)")
 
+# 2026-12-01 (user, devant la tele : << c'est laquelle la vraie chaine ? il y a trop de trucs >>) : chaque
+#   canal d'evenement sortait sous le titre du match du jour (<< DAZN FR 23| Wild vs. Ducks | NHL.TV
+#   (2026-12-02 04:00:00) >>) : des dizaines de tuiles qui changent chaque jour et qui, marquees FR,
+#   passaient devant << DAZN 1 >> dans la recherche de l'appli (limitee a 30). Le nom d'une chaine DAZN
+#   est ramene a << DAZN n >> : titre du match coupe, << FR >> avant le numero retire, << 01 >> -> << 1 >>.
+_DAZN_DEBUT = re.compile(r"(?i)^dazn\b")
+_DAZN_FR_NUM = re.compile(r"(?i)^(dazn)\s+(?:fr|france)\s*(?=\d)")
+_DAZN_MATCH = re.compile(r"(?i)^(dazn\s*[\w .+-]*?\w)\s*\|.*$")
+
+def nom_dazn(cleaned):
+    if not _DAZN_DEBUT.match(cleaned) or _DAZN_EVT.search(cleaned):
+        return cleaned
+    c = _DAZN_MATCH.sub(r"\1", _DAZN_CROCHET.sub("", cleaned))
+    c = _DAZN_ZERO.sub(r"\1", _DAZN_FR_NUM.sub(r"\1 ", c)).strip()
+    return c if len(c) > 4 else cleaned
+
 def est_dazn_fr(raw_name, srv):
     if _DAZN_EVT.search(raw_name):
         return False
@@ -458,8 +474,7 @@ def ingest_server(srv, registry, lock):
             cleaned = _PREFIXE_PAYS.sub("", raw_name)
             cleaned = re.sub(r"^[\-•●○▪►‣›»]+\s*", "", cleaned)
             cleaned = re.sub(r"\s+", " ", cleaned).strip()
-            if dazn:
-                cleaned = _DAZN_ZERO.sub(r"\1", _DAZN_CROCHET.sub("", cleaned)).strip()
+            cleaned = nom_dazn(cleaned)
             if not cleaned:
                 continue
             key = cle_carte(cleaned)
