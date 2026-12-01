@@ -306,6 +306,11 @@ def regrouper(registry):
             del registry[cle]
             faits.append((cle, cand, sorte, n))
             break
+    try:
+        nt, nf = ranger_dazn(registry, cartes)
+        print("DAZN : %d tuile(s) d'evenement reunies en une (%d flux)" % (nt, nf), file=sys.stderr)
+    except Exception as e:
+        print("rangement DAZN KO (%s)" % e, file=sys.stderr)
     for src, dst in _RG_FORCE.items():
         if src in registry and dst in registry:
             vus = set(s["url"] for s in registry[dst]["streams"]); n = 0
@@ -355,6 +360,62 @@ def nom_dazn(cleaned):
     c = _DAZN_MATCH.sub(r"\1", _DAZN_CROCHET.sub("", cleaned))
     c = _DAZN_ZERO.sub(r"\1", _DAZN_FR_NUM.sub(r"\1 ", c)).strip()
     return c if len(c) > 4 else cleaned
+
+# 2026-12-01 (user : << on a des DAZN qui veulent rien dire, transforme-les en serveurs et remets-les
+#   dans une seule tuile >>) : il ne reste que les chaines continues DAZN 1 a 6, plus UNE tuile
+#   << DAZN Evenements >> ou chaque canal d'evenement (match du jour, PPV, NBA Prime, Betclic Elite,
+#   Ligue 1 match n, EVENT ONLY...) devient un serveur qui porte son titre. 3 flux au plus par titre ;
+#   les canaux qui annoncent un match passent devant, les << EVENT ONLY >> (vides hors direct) derriere.
+#   << DAZN | EUROSPORT n >> est en realite Eurosport n : verse dans sa carte.
+_DAZN_CONTINUE = re.compile(r"^dazn[1-6]$")
+_DAZN_CLE_EVT = "daznevenements"
+_DAZN_EURO = re.compile(r"(?i)dazn\s*\|\s*eurosport\s*([12])\b")
+_DAZN_A_MATCH = re.compile(r"(?i)\bvs\.?\b|\s@\s|\d{4}-\d{2}-\d{2}")
+
+def _etiquette_dazn(nom):
+    s = re.sub(r"(?i)\[dazn_all\]|\bdazn\b", " ", nom.replace("_", " ").replace("[DAZN All]", " "))
+    s = re.sub(r"(?i)\b(fr|france)\b(?=\s*\d)", " ", s)
+    s = re.sub(r"\(?\d{4}-(\d{2})-(\d{2}) (\d{2}:\d{2})(?::\d{2})?\)?", r"\2/\1 \3", s)
+    s = re.sub(r"(?i)\(?\bevent\s*only\b\)?", "(hors direct)", s)
+    s = re.sub(r"[\[\]|]+", " ", s)
+    s = re.sub(r"^[\s\-:.]+|[\s\-:.]+$", "", " ".join(s.split()))
+    return s[:60] or "Canal"
+
+def ranger_dazn(registry, cartes):
+    """Verse les tuiles DAZN d'evenement dans une seule tuile. Rend (nb tuiles, nb flux)."""
+    lots = []
+    for cle in list(registry.keys()):
+        info = registry[cle]; nom = info.get("displayName", "")
+        if "dazn" not in cle and "dazn" not in nom.lower():
+            continue
+        if _DAZN_CONTINUE.match(cle) or cle in cartes or cle == _DAZN_CLE_EVT or cle in _RG_FORCE:
+            continue
+        e = _DAZN_EURO.search(nom)
+        if e:
+            cible = registry.get("eurosport" + e.group(1))
+            if cible is not None:
+                vus = set(s["url"] for s in cible["streams"])
+                cible["streams"].extend(s for s in info["streams"] if s["url"] not in vus)
+                del registry[cle]
+            continue
+        lots.append((cle, _etiquette_dazn(nom), info["streams"]))
+    if not lots:
+        return 0, 0
+    def ordre(l):
+        e = l[1]
+        return (9 if "hors direct" in e else 0 if _DAZN_A_MATCH.search(e) else 5,
+                [int(x) if x.isdigit() else x.lower() for x in re.split(r"(\d+)", e)])
+    flux, vus = [], set()
+    for cle, etiq, streams in sorted(lots, key=ordre):
+        n = 0
+        for s in streams:
+            if s["url"] in vus or n >= 3:
+                continue
+            s = dict(s); s["label"] = etiq; s["_rank"] = ordre((cle, etiq, None))[0]
+            flux.append(s); vus.add(s["url"]); n += 1
+        del registry[cle]
+    registry[_DAZN_CLE_EVT] = {"displayName": "DAZN \u00c9v\u00e9nements", "category": "", "logo": "", "streams": flux}
+    return len(lots), len(flux)
 
 def est_dazn_fr(raw_name, srv):
     if _DAZN_EVT.search(raw_name):
@@ -474,7 +535,8 @@ def ingest_server(srv, registry, lock):
             cleaned = _PREFIXE_PAYS.sub("", raw_name)
             cleaned = re.sub(r"^[\-•●○▪►‣›»]+\s*", "", cleaned)
             cleaned = re.sub(r"\s+", " ", cleaned).strip()
-            cleaned = nom_dazn(cleaned)
+            if dazn:
+                cleaned = _DAZN_ZERO.sub(r"\1", cleaned).strip()
             if not cleaned:
                 continue
             key = cle_carte(cleaned)
