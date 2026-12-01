@@ -209,7 +209,91 @@ _REGROUPE = {
     "cafrtfo": "catfo",
     "cafrtv5monde": "catv5monde",
     "cafrtv5mondeinfo": "catv5mondeinfo",
+    # TF1 Series Films : une demi-douzaine d'ecritures.
+    "tf1seriesfilm": "tf1seriesfilms", "tf1series": "tf1seriesfilms", "tf1seriesandfilms": "tf1seriesfilms",
+    "tf1seriesandfilm": "tf1seriesfilms", "tf1filmsetseries": "tf1seriesfilms", "tf1seriesetfilms": "tf1seriesfilms",
+    "tf1filmsandseries": "tf1seriesfilms", "tf1filmetserie": "tf1seriesfilms",
+    "lequipe21": "lequipe", "lequipetv": "lequipe", "spfrlequipe21": "lequipe",
+    "m6inter": "m6international",
+    "canalpluspremiereleague": "canalpluspremierleague",
+    "france24eng": "france24english",
 }
+
+# 2026-12-01 (user : « il faut regrouper tous les serveurs […] au meme endroit, peu importe le nom
+#   des jaquettes […] je te laisse champ libre ») : REGROUPEMENT GENERAL, fait une fois tout le
+#   registre construit. Une tuile est absorbee par une autre quand son nom, une fois nettoye,
+#   donne la cle d'une tuile QUI EXISTE DEJA. Trois nettoyages, du plus sur au plus large :
+#     1. bruit de qualite et symboles (« RMC SPORT 1 FHD* », « TF1 HDR », « M6 HEVC ») ;
+#     2. marque francaise (« DAZN 1 FRANCE », « DISNEY+ SPORT |FR| », « BEIN SPORTS FR 1 ») et
+#        « League » pour « Ligue » - jamais vers une tuile etrangere (« QA| BEIN SPORTS 1 ») ;
+#     3. flux d'outre-mer et d'Afrique de la meme chaine (« AF: TF1 », « REU - M6 », « CAR - »,
+#        « DSTV| », « |C+AF| ») - seulement vers une CARTE de l'accueil, avec la region dans
+#        l'etiquette du serveur.
+#   Rien n'est invente : si la tuile cible n'existe pas, la tuile reste telle quelle.
+_RG_DATE = re.compile(r"\d{4}-\d{2}-\d{2} \d{2}:\d{2}")
+_RG_QUALITE = re.compile(r"(?i)\b(fihd|fhd|uhd|hdr|hevc|h\.?26[45]|4k|8k|1080p?|720p?|sd|hd|hq|lq|backup)\b")
+_RG_SYMBOLES = re.compile(r"[^\w\s+&'|:()\[\]\-.]", re.UNICODE)
+_RG_FR_FIN = re.compile(r"(?i)[\s|\-]+(france|french|francais|fran\u00e7ais|fr)[\W_]*$")
+_RG_FR_CADRE = re.compile(r"(?i)[|\[(]\s*fr\s*[|\])]")
+_RG_FR_AVANT_NUM = re.compile(r"(?i)\b(fr|french|francais|fran\u00e7ais)\b(?=\s*\d)")
+_RG_LEAGUE = re.compile(r"(?i)\bleague\s*(?=1\b)")
+# (« DSTV| » n'y est pas : bouquet d'Afrique du Sud, en anglais.)
+_RG_REGION = re.compile(r"(?i)^[\W_]*(c\+af|c\+car|af|car|reu)[\W_]*[:|\-][\W_]*")
+_RG_ETRANGER = re.compile(r"^[\W_]*[A-Za-z]{2,3}(?:[_\-][A-Za-z]{2,3})?\s*[|:]")
+_RG_TITRE = re.compile(r"#{3,}")
+_RG_REFUS = {("mtvfrance", "mtv")}   # « MTV FRANCE » n'est pas « MTV LIVE »
+
+def _rg_candidats(nom):
+    """(cle candidate, sorte, region) du plus sur au plus large."""
+    n1 = re.sub(r"\s+", " ", _RG_QUALITE.sub(" ", _RG_SYMBOLES.sub(" ", nom))).strip()
+    out = [(norm(n1), "qualite", "")]
+    n2 = _RG_LEAGUE.sub("ligue ", _RG_FR_AVANT_NUM.sub(" ", _RG_FR_CADRE.sub(" ", _RG_FR_FIN.sub("", n1))))
+    out.append((norm(n2), "marque", ""))
+    m = _RG_REGION.match(n1)
+    if m:
+        reste = _RG_FR_AVANT_NUM.sub(" ", _RG_FR_CADRE.sub(" ", _RG_FR_FIN.sub("", n1[m.end():])))
+        out.append((cle_carte(reste), "region", m.group(1).upper().replace("C+", "")))
+    return out
+
+def regrouper(registry):
+    """Fusionne les tuiles qui sont la meme chaine. Rend la liste (absorbee, gardee, sorte, nb flux)."""
+    global _CARTES
+    if _CARTES is None:
+        _CARTES = _charger_cartes()
+    cartes = set(_CARTES.values())
+    faits = []
+    for cle in sorted(registry.keys(), key=len, reverse=True):
+        info = registry.get(cle)
+        if info is None:
+            continue
+        nom = info.get("displayName", "")
+        if _RG_DATE.search(nom) or _RG_TITRE.search(nom):
+            continue
+        for cand, sorte, region in _rg_candidats(nom):
+            if not cand or cand == cle or len(cand) < 3 or cand.isdigit() or (cle, cand) in _RG_REFUS:
+                continue
+            cible = registry.get(cand)
+            if cible is None:
+                continue
+            if sorte == "region" and cand not in cartes:
+                continue
+            if sorte != "region" and _RG_ETRANGER.match(cible.get("displayName", "")):
+                continue   # « QA| BEIN SPORTS FRENCH 1 » ne va pas dans « QA| BEIN SPORTS 1 » (arabe)
+            if _RG_DATE.search(cible.get("displayName", "")) or _RG_TITRE.search(cible.get("displayName", "")):
+                continue
+            vus = set(s["url"] for s in cible["streams"])
+            n = 0
+            for s in info["streams"]:
+                if s["url"] in vus:
+                    continue
+                if region:
+                    s = dict(s); s["label"] = (s.get("label", "") + " " + region).strip()
+                    s["_rank"] = 9   # apres tous les autres (cf. _repartir : tri par rang)
+                cible["streams"].append(s); vus.add(s["url"]); n += 1
+            del registry[cle]
+            faits.append((cle, cand, sorte, n))
+            break
+    return faits
 
 def base_display(name):
     return re.sub(r"\s+", " ", re.sub(r"(?i)\b(fhd|uhd|4k|hd|sd|hevc|h265|vip)\b", "", name)).strip() or name
@@ -618,6 +702,15 @@ def main():
     if len(registry) < 30:
         print("ABANDON : seulement %d chaines ingerees (< 30) -> JSON precedent conserve" % len(registry), file=sys.stderr)
         sys.exit(1)
+
+    # 2026-12-01 : les tuiles qui sont la meme chaine sous un autre nom sont reunies (cf. regrouper).
+    try:
+        fusions = regrouper(registry)
+        print("regroupement : %d tuile(s) absorbee(s), %d flux deplaces (qualite=%d, marque=%d, region=%d)" % (
+            len(fusions), sum(f[3] for f in fusions), sum(1 for f in fusions if f[2] == "qualite"),
+            sum(1 for f in fusions if f[2] == "marque"), sum(1 for f in fusions if f[2] == "region")), file=sys.stderr)
+    except Exception as e:
+        print("regroupement KO (%s) -> registre laisse tel quel" % e, file=sys.stderr)
 
     # Registre LEGER (plafond MAX_STREAMS) : celui que l'app charge au demarrage du provider.
     nb, total, octets = ecrire(OUT_PATH, registry, MAX_STREAMS, "")
