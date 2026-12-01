@@ -243,12 +243,25 @@ _RG_ETRANGER = re.compile(r"^[\W_]*[A-Za-z]{2,3}(?:[_\-][A-Za-z]{2,3})?\s*[|:]")
 _RG_TITRE = re.compile(r"#{3,}")
 _RG_REFUS = {("mtvfrance", "mtv")}   # « MTV FRANCE » n'est pas « MTV LIVE »
 
+# 2026-12-01 (user, devant la tele : << FRANCE DAZN 1 >> a cote de << DAZN 1 >> ; << a quoi bon garder une
+#   tuile avec 2 serveurs HS >>) :
+#   - la marque FR ecrite AU DEBUT (<< FRANCE DAZN 1 >>, << FR CANAL+ SPORT >>) n'etait pas retiree, seulement
+#     a la fin. On la retire sauf quand << France >> fait partie du nom (France 2, France Info, France TV...).
+#   - << DAZN >> tout court (aucun flux vivant, c'est le meme fournisseur que DAZN 1) est verse dans
+#     << DAZN 1 >>, ses flux places en dernier : plus de tuile vide.
+_RG_FR_DEBUT = re.compile(r"(?i)^[\W_]*(france|french|fr)\s+(?=[A-Za-z])")
+_RG_FR_NOM = re.compile(r"(?i)^(info|tv|t[e\u00e9]l[e\u00e9]|inter|culture|musique|bleu|o|\u00f4|ici|football|foot|[0-9])")
+_RG_FORCE = {"dazn": "dazn1"}
+
 def _rg_candidats(nom):
     """(cle candidate, sorte, region) du plus sur au plus large."""
     n1 = re.sub(r"\s+", " ", _RG_QUALITE.sub(" ", _RG_SYMBOLES.sub(" ", nom))).strip()
     out = [(norm(n1), "qualite", "")]
     n2 = _RG_LEAGUE.sub("ligue ", _RG_FR_AVANT_NUM.sub(" ", _RG_FR_CADRE.sub(" ", _RG_FR_FIN.sub("", n1))))
     out.append((norm(n2), "marque", ""))
+    d = _RG_FR_DEBUT.match(n2)
+    if d and not _RG_FR_NOM.match(n2[d.end():]) and len(norm(n2[d.end():])) >= 4:
+        out.append((norm(n2[d.end():]), "marque", ""))
     m = _RG_REGION.match(n1)
     if m:
         reste = _RG_FR_AVANT_NUM.sub(" ", _RG_FR_CADRE.sub(" ", _RG_FR_FIN.sub("", n1[m.end():])))
@@ -293,6 +306,14 @@ def regrouper(registry):
             del registry[cle]
             faits.append((cle, cand, sorte, n))
             break
+    for src, dst in _RG_FORCE.items():
+        if src in registry and dst in registry:
+            vus = set(s["url"] for s in registry[dst]["streams"]); n = 0
+            for s in registry[src]["streams"]:
+                if s["url"] not in vus:
+                    s = dict(s); s["_rank"] = 9; registry[dst]["streams"].append(s); n += 1
+            del registry[src]
+            faits.append((src, dst, "marque", n))
     return faits
 
 # 2026-12-01 (user : << DAZN, il n'y a rien qui marche, je vois pas pourquoi on a que 2 serveurs >>) :
