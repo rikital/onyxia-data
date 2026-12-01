@@ -38,7 +38,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 import requests
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from noms_app import regrouper  # règles de nom de l'app, portées en Python (registre v3)
+from noms_app import regrouper, ranger_evenements  # règles de nom de l'app, portées en Python (registre v3)
 from refresh_olatv import get_servers, get_mac, MAG_UA  # mêmes appels OLA que le classement
 
 SOURCE_CIDS = os.environ.get("OLA_REG_CIDS", "api")
@@ -310,6 +310,12 @@ def main():
     # v3 (2026-10-03) : noms déjà nettoyés et regroupés avec les règles de l'app (noms_app.py) —
     #   l'app n'a plus à passer 9 000 noms dans ses expressions (~30 s sur une TV modeste).
     regroupees = regrouper(chaines, MAX_PAR_CLE)
+    # 2026-12-01 : canaux d'evenement reunis en une tuile par famille (cf. noms_app.ranger_evenements).
+    try:
+        nr, nv, nf = ranger_evenements(regroupees)
+        print(f"[evenements] {nr} tuiles reunies en {nf} famille(s), {nv} cases vides retirees")
+    except Exception as e:
+        print(f"[evenements] rangement KO ({e}) -> registre laisse tel quel")
     # Chaînes qui n'émettent plus : les portails les listent encore mais n'envoient rien
     #   (chaque source bloque 6 s dans le lecteur). NRJ 12 : arrêtée fin février 2025.
     for arretee in CHAINES_ARRETEES:

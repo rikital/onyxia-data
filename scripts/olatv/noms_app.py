@@ -211,6 +211,107 @@ def regrouper(chaines_brutes, max_par_cle=100):
     return par_cle
 
 
+# 2026-12-01 (user, apres le meme rangement sur Vegeta : << la ca change tout [...] faire la meme chose
+#   pour Ola TV >>) : le registre comptait 378 tuiles DAZN et 846 tuiles d'evenement (une par match du
+#   jour, plus 369 cases << NO EVENT STREAMING NOW >>). Il ne reste que les chaines continues DAZN 1 a 6
+#   et UNE tuile << <Famille> Evenements >> par famille, ou chaque canal devient une source qui porte son
+#   titre (3e champ, celui que l'app affiche comme nom de source). 3 sources au plus par titre ; les
+#   canaux qui annoncent un match d'abord, les << hors direct >> a la fin. Les cases << NO EVENT STREAMING >>
+#   (vides par definition : le portail les renomme quand un direct commence) ne sont pas reprises.
+RX_EVT = re.compile(r"(?i)\d{4}-\d{2}-\d{2}|\bevents?\b|\bppv\b|only\s*on\s*(?:live|event)|live\s*(?:only|during)|"
+                    r"\bvs\.?\s|\s@\s|\bEV\s*\d|aucun\s+[e\u00e9]v[e\u00e9]nement")
+RX_EVT_VIDE = re.compile(r"(?i)no\s+event\s+streaming")
+RX_EVT_MATCH = re.compile(r"(?i)\bvs\.?\b|\s@\s|\d{4}-\d{2}-\d{2}|\d{2}/\d{2} \d{2}:\d{2}")
+RX_EVT_HORS = re.compile(r"(?i)event\s*only|only\s*on\s*(?:live|event)|only\s*event|live\s*(?:only|during)|aucun\s+[e\u00e9]v[e\u00e9]nement")
+RX_EVT_ETRANGER = re.compile(r"(?i)^[\W_]*(latin(?:-[a-z]{2})?|sw|swe|se|usa|us|uk|br|mx|sp|pt|de|it|es|nl|pl|tr|my|ca)\b\W*[|:]|^[\W_]*usa\b")
+RX_DAZN_CONTINUE = re.compile(r"^dazn[1-6]$")
+EVT_NOMS = {"PRIME FR": "Prime Video", "AMAZON PRIME": "Prime Video", "PRIME": "Prime Video", "MAX": "Max",
+            "TOD BEIN": "beIN TOD", "RTL+": "RTL+", "RTL+ SPORT": "RTL+", "RTL": "RTL", "DISNEY": "Disney+",
+            "DISNEY+": "Disney+", "DISNEYPLUS": "Disney+", "DISNEY+ LALIGA": "Disney+", "DISNEY SPORT": "Disney+",
+            "D+ FR": "Disney+", "CANAL+ EXTRA": "Canal+ Extra", "CANAL+": "Canal+", "CANAL+ EVENT EXPERT": "Canal+",
+            "L'EQUIPE LIVE": "L'\u00c9quipe Live", "L'EQUIPE": "L'\u00c9quipe Live", "ROLAND GARROS COURT": "Roland-Garros",
+            "ROLAND GARROS": "Roland-Garros", "TENNIS TTV": "Tennis TV", "SKWEEK LIVE": "Skweek", "SKWEEK": "Skweek",
+            "FANSEAT": "Fanseat", "MAGNUS": "Magnus", "MULTISPORTS": "MultiSports", "HANDBAL TV": "Handball TV"}
+
+
+def _famille_evt(nom):
+    s = re.sub(r"^[\W_]*(?:B\s*\|\s*)?", "", _sans_accents(nom))
+    s = re.sub(r"[\d\[(|:].*$", "", s)
+    s = re.sub(r"(?i)[\s\-]*\b(events?|event only|ev|ppv|only|live only)\b[\s\-]*$", "", s.strip())
+    return " ".join(s.upper().split())
+
+
+def _etiquette_evt(nom, prefixe):
+    e = re.sub(r"^[\W_]*(?:B\s*\|\s*)?", "", nom)
+    if prefixe and _sans_accents(e).upper().startswith(prefixe):
+        e = e[len(prefixe):]
+    e = re.sub(r"\(?\d{4}-(\d{2})-(\d{2}) (\d{2}:\d{2})(?::\d{2})?\)?", r"\2/\1 \3", e)
+    hors = bool(RX_EVT_HORS.search(e))
+    e = re.sub(r"(?i)[\[(]?\s*(?:live\s*)?(?:events?\s*only|only\s*events?(?:\s*time)?|only\s*on\s*(?:live|event)|live\s*only|live\s*during\s*events\s*only|live[- ]event)\s*[\])]?", " ", e)
+    e = re.sub(r"[\[\]|]+", " ", e)
+    e = re.sub(r"^[\s\-:.]+|[\s\-:.]+$", "", " ".join(e.split()))[:60] or "Canal"
+    return (e + " (hors direct)" if hors else e), hors
+
+
+def ranger_evenements(par_cle, cartes=()):
+    """Reunit les tuiles d'evenement. Rend (tuiles reunies, tuiles vides retirees, familles)."""
+    par, vides = {}, 0
+    for k in list(par_cle.keys()):
+        g = par_cle[k]; nom = g.get("d", k)
+        if k in cartes or k.startswith("evt") or RX_DAZN_CONTINUE.match(k):
+            continue
+        if RX_EVT_VIDE.search(nom):
+            del par_cle[k]; vides += 1; continue
+        if "dazn" in k or "dazn" in nom.lower() or "dazen" in nom.lower():
+            if k == "dazn" and "dazn1" in par_cle:
+                vus = set((s[0], s[1]) for s in par_cle["dazn1"]["s"])
+                par_cle["dazn1"]["s"].extend(s for s in g["s"] if (s[0], s[1]) not in vus)
+                del par_cle[k]; continue
+            par.setdefault("DAZN", []).append(k); continue
+        if not RX_EVT.search(nom):
+            continue
+        if RX_EVT_ETRANGER.search(nom):
+            par.setdefault("(ETRANGER)", []).append(k); continue
+        fam = _famille_evt(nom)
+        if fam not in EVT_NOMS:
+            # << A vs B >> seul ne suffit pas (<< ALIEN VS PREDATOR >> est une chaine de films) :
+            #   il faut aussi un sport ou un bouquet devant (<< Tennis: A vs B >>, << X | A vs B >>).
+            if not re.search(r"(?i)\d{4}-\d{2}-\d{2}|\bevents?\b|\bppv\b|only|\s@\s|[:|]", nom):
+                continue
+            fam = "(DIVERS)"
+        par.setdefault(fam, []).append(k)
+    reunies = 0
+    for fam, cles in par.items():
+        if fam == "(ETRANGER)":
+            cle_t, nom_t, prefixe = "evtetranger", "\u00c9v\u00e9nements (\u00e9tranger)", ""
+        elif fam == "(DIVERS)":
+            cle_t, nom_t, prefixe = "evtsport", "\u00c9v\u00e9nements sportifs", ""
+        elif fam == "DAZN":
+            cle_t, nom_t, prefixe = "daznevenements", "DAZN \u00c9v\u00e9nements", "DAZN"
+        else:
+            beau = EVT_NOMS[fam]
+            cle_t, nom_t, prefixe = "evt" + RX_NON_ALNUM.sub("", _sans_accents(beau).lower()), beau + " \u00c9v\u00e9nements", fam
+        lots = []
+        for k in cles:
+            etiq, hors = _etiquette_evt(par_cle[k].get("d", k), prefixe)
+            if prefixe == "DAZN":
+                etiq = re.sub(r"(?i)^\s*(?:fr|france)\b\s*(?=\d)", "", etiq).strip() or "Canal"
+            rang = 9 if hors else 0 if RX_EVT_MATCH.search(etiq) else 5
+            lots.append((rang, [("%09d" % int(x)) if x.isdigit() else x.lower() for x in re.split(r"(\d+)", etiq)], etiq, k))
+        cible = par_cle.get(cle_t) or {"d": nom_t, "s": []}
+        cible["d"] = nom_t
+        vus = set((s[0], s[1]) for s in cible["s"])
+        for rang, _, etiq, k in sorted(lots, key=lambda l: (l[0], l[1])):
+            n = 0
+            for s in par_cle[k]["s"]:
+                if (s[0], s[1]) in vus or n >= 3:
+                    continue
+                cible["s"].append([s[0], s[1], etiq]); vus.add((s[0], s[1])); n += 1
+            del par_cle[k]; reunies += 1
+        par_cle[cle_t] = cible
+    return reunies, vides, len(par)
+
+
 if __name__ == "__main__":
     for t in ["TF1 FHD", "┃FR┃ TF1 HD", "FRANCE 2 HD", "France 2", "Canal+ Sport 360 4K",
               "TF1 +1", "M6 HEVC", "Canal+ Live 1", "DE| Arte", "BFM TV", "TF1 Séries Films"]:
