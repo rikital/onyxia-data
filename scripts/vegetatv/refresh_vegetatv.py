@@ -311,6 +311,11 @@ def regrouper(registry):
         print("DAZN : %d tuile(s) d'evenement reunies en une (%d flux)" % (nt, nf), file=sys.stderr)
     except Exception as e:
         print("rangement DAZN KO (%s)" % e, file=sys.stderr)
+    try:
+        nt, nf = ranger_evenements(registry, cartes)
+        print("evenements : %d tuile(s) reunies en %d famille(s)" % (nt, nf), file=sys.stderr)
+    except Exception as e:
+        print("rangement evenements KO (%s)" % e, file=sys.stderr)
     for src, dst in _RG_FORCE.items():
         if src in registry and dst in registry:
             vus = set(s["url"] for s in registry[dst]["streams"]); n = 0
@@ -416,6 +421,86 @@ def ranger_dazn(registry, cartes):
         del registry[cle]
     registry[_DAZN_CLE_EVT] = {"displayName": "DAZN \u00c9v\u00e9nements", "category": "", "logo": "", "streams": flux}
     return len(lots), len(flux)
+
+# 2026-12-01 (user, apres DAZN : << la ca change tout >> ; << rassembler les choses et les transformer en
+#   serveur s'il faut >>) : meme rangement pour TOUS les canaux d'evenement (751 tuiles hors DAZN :
+#   << PRIME FR 17| Bourg-Peronnas vs. Amiens (date) >>, << MAX PPV 01 >>, << TOD beIN EV 01 >>, << RTL+ EVENT 3 >>,
+#   << DISNEY EVENTS 01 [EVENT ONLY] >>...). Une tuile << <Famille> Evenements >> par famille d'au moins 3
+#   canaux, chaque canal devient un serveur a son titre ; les isoles (<< Tennis: A vs B >>) vont dans
+#   << Evenements sportifs >>, ceux des bouquets etrangers dans << Evenements (etranger) >>.
+_EVT_MARQUE = re.compile(r"(?i)\d{4}-\d{2}-\d{2}|\bevents?\b|\bppv\b|only\s*on\s*(?:live|event)|live\s*(?:only|during)|"
+                         r"\bvs\.?\s|\s@\s|\bEV\s*\d|aucun\s+[e\u00e9]v[e\u00e9]nement")
+_EVT_ETRANGER = re.compile(r"(?i)^[\W_]*(latin(?:-[a-z]{2})?|sw|swe|se|usa|us|uk|br|mx|ar(?:\.[a-z]+)?|sp|pt|de|it|es|nl|pl|tr|my|ca)\b\W*[|:?]")
+_EVT_NOMS = {"PRIME FR": "Prime Video", "AMAZON PRIME": "Prime Video", "PRIME": "Prime Video", "MAX": "Max",
+             "TOD BEIN": "beIN TOD", "RTL+": "RTL+", "RTL+ SPORT": "RTL+", "RTL": "RTL", "DISNEY": "Disney+",
+             "DISNEY+": "Disney+", "DISNEYPLUS": "Disney+", "DISNEY+ LALIGA": "Disney+", "CANAL+ EXTRA": "Canal+ Extra",
+             "L'EQUIPE LIVE": "L'\u00c9quipe Live", "L'\u00c9QUIPE LIVE": "L'\u00c9quipe Live", "ROLAND GARROS COURT": "Roland-Garros",
+             "ROLAND GARROS": "Roland-Garros", "TENNIS TTV": "Tennis TV", "SKWEEK LIVE": "Skweek", "SKWEEK": "Skweek",
+             "FANSEAT": "Fanseat", "MAGNUS": "Magnus", "MULTISPORTS": "MultiSports"}
+
+def _famille_evt(nom):
+    s = re.sub(r"^[\W_]*(?:B\s*\|\s*)?", "", nom)
+    s = re.sub(r"[\d\[(|:].*$", "", s)
+    s = re.sub(r"(?i)[\s\-]*\b(events?|event only|ev|ppv|only|live only)\b[\s\-]*$", "", s.strip())
+    return " ".join(s.upper().split())
+
+def ranger_evenements(registry, cartes):
+    """Verse les tuiles d'evenement (hors DAZN) dans une tuile par famille. Rend (nb tuiles, nb familles)."""
+    par = {}
+    for cle in list(registry.keys()):
+        info = registry[cle]; nom = info.get("displayName", "")
+        if cle in cartes or cle.startswith("evt") or "dazn" in cle or cle == _DAZN_CLE_EVT:
+            continue
+        if not _EVT_MARQUE.search(nom):
+            continue
+        if _EVT_ETRANGER.match(nom) or re.match(r"(?i)^[\W_]*usa\b", nom):
+            fam = "(ETRANGER)"
+        else:
+            fam = _famille_evt(nom)
+            if fam not in _EVT_NOMS:
+                fam = "(DIVERS)"   # famille inconnue : panier commun, le serveur garde son nom entier
+        par.setdefault(fam, []).append(cle)
+    # familles trop petites : un seul panier
+    for fam in [f for f, c in par.items() if len(c) < 3 and not f.startswith("(")]:
+        par.setdefault("(DIVERS)", []).extend(par.pop(fam))
+    nt = 0
+    for fam, cles in par.items():
+        if fam == "(ETRANGER)":
+            cle_t, nom_t, prefixe = "evtetranger", "\u00c9v\u00e9nements (\u00e9tranger)", ""
+        elif fam == "(DIVERS)":
+            cle_t, nom_t, prefixe = "evtsport", "\u00c9v\u00e9nements sportifs", ""
+        else:
+            beau = _EVT_NOMS.get(fam, fam.title())
+            cle_t, nom_t, prefixe = "evt" + norm(beau), beau + " \u00c9v\u00e9nements", fam
+        lots = []
+        for cle in cles:
+            nom = registry[cle].get("displayName", "")
+            e = re.sub(r"^[\W_]*(?:B\s*\|\s*)?", "", nom)
+            if prefixe and e.upper().startswith(prefixe):
+                e = e[len(prefixe):]
+            e = re.sub(r"\(?\d{4}-(\d{2})-(\d{2}) (\d{2}:\d{2})(?::\d{2})?\)?", r"\2/\1 \3", e)
+            hors = bool(re.search(r"(?i)event\s*only|only\s*on\s*(?:live|event)|only\s*event|live\s*(?:only|during)[^\])]*|aucun\s+[e\u00e9]v[e\u00e9]nement", e))
+            e = re.sub(r"(?i)[\[(]?\s*(?:live\s*)?(?:events?\s*only|only\s*events?(?:\s*time)?|only\s*on\s*(?:live|event)|live\s*only|live\s*during\s*events\s*only|live[- ]event)\s*[\])]?", " ", e)
+            e = re.sub(r"[\[\]|]+", " ", e)
+            e = re.sub(r"^[\s\-:.]+|[\s\-:.]+$", "", " ".join(e.split()))[:60] or "Canal"
+            if hors:
+                e += " (hors direct)"
+            rang = 9 if hors else 0 if _DAZN_A_MATCH.search(e) else 5
+            lots.append((rang, [int(x) if x.isdigit() else x.lower() for x in re.split(r"(\d+)", e)], e, cle))
+        flux, vus = [], set()
+        cible = registry.get(cle_t)
+        if cible is not None:
+            flux = cible["streams"]; vus = set(s["url"] for s in flux)
+        for rang, _, etiq, cle in sorted(lots, key=lambda l: (l[0], [str(x) for x in l[1]])):
+            n = 0
+            for s in registry[cle]["streams"]:
+                if s["url"] in vus or n >= 3:
+                    continue
+                s = dict(s); s["label"] = etiq; s["_rank"] = rang
+                flux.append(s); vus.add(s["url"]); n += 1
+            del registry[cle]; nt += 1
+        registry[cle_t] = {"displayName": nom_t, "category": "", "logo": "", "streams": flux}
+    return nt, len(par)
 
 def est_dazn_fr(raw_name, srv):
     if _DAZN_EVT.search(raw_name):
