@@ -295,6 +295,26 @@ def regrouper(registry):
             break
     return faits
 
+# 2026-12-01 (user : << DAZN, il n'y a rien qui marche, je vois pas pourquoi on a que 2 serveurs >>) :
+#   DAZN n'est pas dans FR_NAME_RE -> sur les comptes sans categories FR, TOUS ses flux etaient
+#   jetes (mesure du jour : 8 695 flux ecartes par le filtre de marque, 84 gardes ; << FR| DAZN 01
+#   FHD >> perdu sur 12 comptes). On les accepte quand le nom porte la marque FR devant, ou quand
+#   c'est << DAZN n >> tout nu sur un compte qui n'a pas un drapeau etranger (DAZN existe aussi en
+#   IT/ES/DE). Les canaux << EVENT ONLY >> (vides hors direct) restent dehors. << 01 >> -> << 1 >> et
+#   le crochet date des canaux evenement sont retires pour tomber sur la tuile existante.
+_DAZN_FR = re.compile(r"(?i)^[\W_]*(?:fr|fra|france)\s*[|:\-\]]+\s*dazn\b")
+_DAZN_NU = re.compile(r"(?i)^\s*dazn[\s.]*\d{0,2}\.?\s*(?:fhd|uhd|4k|hd|sd)?\s*$")
+_DAZN_EVT = re.compile(r"(?i)event\s*only")
+_DAZN_CROCHET = re.compile(r"\s*\[[^\]]*\d{4}-\d{2}-\d{2}[^\]]*\]\s*$")
+_DAZN_ZERO = re.compile(r"(?i)^(dazn[\s.]*)0+(?=\d)")
+
+def est_dazn_fr(raw_name, srv):
+    if _DAZN_EVT.search(raw_name):
+        return False
+    if _DAZN_FR.search(raw_name):
+        return True
+    return srv.get("rank") != 2 and bool(_DAZN_NU.search(raw_name))
+
 def base_display(name):
     return re.sub(r"\s+", " ", re.sub(r"(?i)\b(fhd|uhd|4k|hd|sd|hevc|h265|vip)\b", "", name)).strip() or name
 
@@ -392,7 +412,8 @@ def ingest_server(srv, registry, lock):
             # RESTREINT aux chaines FR de MARQUE (regex) partout (cf. entete).
             if not is_fr_compatible(raw_name):
                 continue
-            if not srv.get("trustedFr") and not FR_NAME_RE.search(raw_name):
+            dazn = est_dazn_fr(raw_name, srv)
+            if not srv.get("trustedFr") and not FR_NAME_RE.search(raw_name) and not dazn:
                 continue
             # 2026-09-13 bis : le code pays peut etre ENCADRE ("|FR| CANAL+DOCS", "▎FR▎ TF1")
             #   et s'ecrire FRA: ou BE-FR: (serveurs 13 et 52). L'ancien motif exigeait le
@@ -402,6 +423,8 @@ def ingest_server(srv, registry, lock):
             cleaned = _PREFIXE_PAYS.sub("", raw_name)
             cleaned = re.sub(r"^[\-•●○▪►‣›»]+\s*", "", cleaned)
             cleaned = re.sub(r"\s+", " ", cleaned).strip()
+            if dazn:
+                cleaned = _DAZN_ZERO.sub(r"\1", _DAZN_CROCHET.sub("", cleaned)).strip()
             if not cleaned:
                 continue
             key = cle_carte(cleaned)
