@@ -159,6 +159,8 @@ francetv://program/france-2_tout-le-monde-veut-prendre-sa-place
 francetv://program/france-2_n-oubliez-pas-les-paroles
 #EXTINF:-1 tvg-id="francetv-prog-france-2_les-enfants-de-la-tele" tvg-logo="https://medias.france.tv/3QsAo7ZiJ9NRMERZWm2DwZzOVZ4/400x0/filters:quality(85)/i/v/p/php0kgpvi.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Les enfants de la télé
 francetv://program/france-2_les-enfants-de-la-tele
+#EXTINF:-1 tvg-id="francetv-prog-documentaires_documentaires-societe_perrier-a-la-source-du-scandale" tvg-logo="https://medias.france.tv/I12R5oNs93MLzPyxEvhfN47yBxo/1600x1200/filters:quality(85)/1/6/b/36ed5a93483f42c0b523bf0a1115bb61.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",Perrier, à la source du scandale
+francetv://program/documentaires_documentaires-societe_perrier-a-la-source-du-scandale
 #EXTINF:-1 tvg-id="francetv-prog-france-3_tom-et-lola" tvg-logo="https://medias.france.tv/Rpa0p_14G4ONTmnms18w_rxZw2Q/400x533/filters:quality(85)/e/c/w/phptl2wce.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",Tom et Lola
 francetv://program/france-3_tom-et-lola
 #EXTINF:-1 tvg-id="francetv-prog-documentaires_documentaires-societe_zones-d-ombre" tvg-logo="https://medias.france.tv/deu8HBz4GwRa0XE-zqAvCXOkAgQ/1600x1200/filters:quality(85)/i/b/v/phperyvbi.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",Zones d'ombre, les meurtres non élucidés de Michel Fourniret
@@ -175,8 +177,6 @@ francetv://program/france-3_alex-hugo
 francetv://85f7252c-d670-4c2e-8341-bfed031d5ad1
 #EXTINF:-1 tvg-id="francetv-prog-france-3_bourgogne-franche-comte_la-conspiration-du-silence" tvg-logo="https://medias.france.tv/lZlv6NarNkrZlheUMhyc_052O1Q/400x533/filters:quality(85)/c/d/g/phpqj2gdc.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",La conspiration du silence
 francetv://program/france-3_bourgogne-franche-comte_la-conspiration-du-silence
-#EXTINF:-1 tvg-id="francetv-7b5e62e7-60d0-4177-b19a-2a1bc58b9056" tvg-logo="https://medias.france.tv/G_U0EeQ44UdSX7ROCvaXh-K8Rtk/400x0/filters:quality(85)/b/p/z/phpsm2zpb.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",Des Racines et Des Ailes — Mon village dans les Alpes
-francetv://7b5e62e7-60d0-4177-b19a-2a1bc58b9056
 #EXTINF:-1 tvg-id="francetv-74cf7d72-193d-43cb-9be4-bbc459c227c8" tvg-logo="https://medias.france.tv/-0moqPKjib8R6PhSRZyoyYcxGmY/400x0/filters:quality(85)/f/m/r/phpy4urmf.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",Les héros du patrimoine — Camargue, les gardiens du Delta
 francetv://74cf7d72-193d-43cb-9be4-bbc459c227c8
 #EXTINF:-1 tvg-id="francetv-974232f8-a93a-49c4-bc0f-d8c91ff763ca" tvg-logo="https://medias.france.tv/XlUADdsFEQ8pYXrtOPalM3cNVoE/400x0/filters:quality(85)/9/n/z/phpkigzn9.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",SPM Le Doc — Miquelon, face à l'océan
@@ -1411,28 +1411,26 @@ francetv://program/france-3_voyages-delices
 francetv://program/france-3_les-temoins-d-outre-mer
 #EXTINF:-1 tvg-id="francetv-prog-france-o_passion-outre-mer" tvg-logo="https://medias.france.tv/6V-Bb7cAb1buH1rC4gqi0TghgVA/400x0/filters:quality(85)/k/b/b/phpou0bbk.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France Ô",Passion Outremer
 francetv://program/france-o_passion-outre-mer
-#EXTINF:-1 tvg-id="francetv-prog-france-3_tom-et-lola" tvg-logo="https://medias.france.tv/Rpa0p_14G4ONTmnms18w_rxZw2Q/400x533/filters:quality(85)/e/c/w/phptl2wce.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Tom et Lola
-francetv://program/france-3_tom-et-lola
 #EXTINF:-1 tvg-id="francetv-37dae58a-5c9c-46f7-9523-fcfe6a11257e" tvg-logo="https://medias.france.tv/K9_B9fjPUHAe0U1GKu2R5BwH8lk/400x0/filters:quality(85)/0/e/5/4c2bbf66bdca44f8b865cb3489ce75e0.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Capitaine Marleau à Saint-Tropez
 francetv://37dae58a-5c9c-46f7-9523-fcfe6a11257e
-#EXTINF:-1 tvg-id="francetv-prog-series-et-fictions_saint-pierre" tvg-logo="https://medias.france.tv/WZcXp2xtUMdrPuJiQBJZMsWAW70/400x0/filters:quality(85)/g/c/u/php9vhucg.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Saint-Pierre
-francetv://program/series-et-fictions_saint-pierre
-#EXTINF:-1 tvg-id="francetv-7026ab0a-4da4-485c-b411-3020ae8b03e0" tvg-logo="https://medias.france.tv/dVlzyne1GtnEmipfo4On8u3RCRs/400x0/filters:quality(85)/9/m/a/phpleuam9.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Meurtres à... — Meurtres à Tournai
-francetv://7026ab0a-4da4-485c-b411-3020ae8b03e0
-#EXTINF:-1 tvg-id="francetv-prog-france-2_astrid-et-raphaelle" tvg-logo="https://medias.france.tv/mwh6heJQbq4Z0zb9IwH_vnNWShM/400x0/filters:quality(85)/5/6/b/php9jrb65.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Astrid et Raphaëlle
-francetv://program/france-2_astrid-et-raphaelle
+#EXTINF:-1 tvg-id="francetv-prog-france-3_tom-et-lola" tvg-logo="https://medias.france.tv/Rpa0p_14G4ONTmnms18w_rxZw2Q/400x533/filters:quality(85)/e/c/w/phptl2wce.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Tom et Lola
+francetv://program/france-3_tom-et-lola
 #EXTINF:-1 tvg-id="francetv-prog-slash_fake-it" tvg-logo="https://medias.france.tv/wg87yeKRPTSfQwLu3-ccI_WksOQ/1600x1200/filters:quality(85)/4/c/e/c78368b4ca134f51a7a351c0d0d37ec4.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Fake It Mythos de Noël
 francetv://program/slash_fake-it
 #EXTINF:-1 tvg-id="francetv-prog-slash_p-tain-de-soiree" tvg-logo="https://medias.france.tv/5gn2yJtnxOev-fNu3pZlQ2BU-FQ/400x533/filters:quality(85)/u/g/d/phpnqqdgu.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",P*tain de soirée
 francetv://program/slash_p-tain-de-soiree
+#EXTINF:-1 tvg-id="francetv-prog-france-2_astrid-et-raphaelle" tvg-logo="https://medias.france.tv/mwh6heJQbq4Z0zb9IwH_vnNWShM/400x0/filters:quality(85)/5/6/b/php9jrb65.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Astrid et Raphaëlle
+francetv://program/france-2_astrid-et-raphaelle
 #EXTINF:-1 tvg-id="francetv-prog-arte_mix-tape" tvg-logo="https://medias.france.tv/cNjGvb5u7bvJKNBopCnl0dv9oWM/400x0/filters:quality(85)/2/6/6/8c27ebd47cd249bb9d46023b3c245662.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Mix Tape
 francetv://program/arte_mix-tape
+#EXTINF:-1 tvg-id="francetv-prog-series-et-fictions_saint-pierre" tvg-logo="https://medias.france.tv/WZcXp2xtUMdrPuJiQBJZMsWAW70/400x0/filters:quality(85)/g/c/u/php9vhucg.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Saint-Pierre
+francetv://program/series-et-fictions_saint-pierre
 #EXTINF:-1 tvg-id="francetv-prog-series-et-fictions_series-drame_les-disparus-des-argonnes" tvg-logo="https://medias.france.tv/OxnTOqA6arPHcYmXBqClhaCoWO0/400x0/filters:quality(85)/r/7/n/phpepqn7r.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Les disparus des Argonnes
 francetv://program/series-et-fictions_series-drame_les-disparus-des-argonnes
-#EXTINF:-1 tvg-id="francetv-prog-france-2_l-affaire-laura-stern" tvg-logo="https://medias.france.tv/LOtitqJT4PG8FAgceP919rgz6Fs/400x0/filters:quality(85)/d/f/p/phpsrppfd.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",L'affaire Laura Stern
-francetv://program/france-2_l-affaire-laura-stern
 #EXTINF:-1 tvg-id="francetv-prog-france-2_noir-comme-neige" tvg-logo="https://medias.france.tv/t8fnFG-GysTsmEGOUV8XKKWjmTc/400x0/filters:quality(85)/f/s/t/php5oatsf.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Noir comme neige
 francetv://program/france-2_noir-comme-neige
+#EXTINF:-1 tvg-id="francetv-7026ab0a-4da4-485c-b411-3020ae8b03e0" tvg-logo="https://medias.france.tv/dVlzyne1GtnEmipfo4On8u3RCRs/400x0/filters:quality(85)/9/m/a/phpleuam9.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Meurtres à... — Meurtres à Tournai
+francetv://7026ab0a-4da4-485c-b411-3020ae8b03e0
 #EXTINF:-1 tvg-id="francetv-prog-france-3_un-si-grand-soleil" tvg-logo="https://medias.france.tv/27N4_cBk6G_uY6Iez0bmOWi7TJc/400x0/filters:quality(85)/f/f/c/91776b5b284146b59965c9234ff5bcff.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Une si longue avance",Un si grand soleil
 francetv://program/france-3_un-si-grand-soleil
 #EXTINF:-1 tvg-id="francetv-d8056b16-c289-4304-b680-1dfce8b67011" tvg-logo="https://medias.france.tv/QSjLcmKYnoq_o4eCrBXtD0hHdQE/400x0/filters:quality(85)/0/2/1/76571afb19ce49d983a7c3fb271a3120.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Une si longue avance",Un si grand soleil — Épisode du lundi 30 novembre 2026
@@ -2171,46 +2169,52 @@ francetv://program/enfants_six-huit-ans_tinka
 francetv://program/enfants_neuf-douze-ans_zombie-lars
 #EXTINF:-1 tvg-id="francetv-prog-enfants_six-huit-ans_fifi-brindacier" tvg-logo="https://medias.france.tv/SsNfFOkY2h0PcAc0PDQCiWMHXUA/400x0/filters:quality(85)/i/q/z/phpxlazqi.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Séries Okoo",Fifi Brindacier
 francetv://program/enfants_six-huit-ans_fifi-brindacier
+#EXTINF:-1 tvg-id="francetv-0fe59a62-094e-4fea-a72c-d8cd0a8bdfab" tvg-logo="https://medias.france.tv/2PqjbUxUvyISG15XXWqTF6gFksQ/400x0/filters:quality(85)/7/5/d/229cde7e26e24833b4fd2bd2909cfd57.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Des Racines et Des Ailes — En pays toulousain : de la Garonne au canal du Midi
+francetv://0fe59a62-094e-4fea-a72c-d8cd0a8bdfab
 #EXTINF:-1 tvg-id="francetv-659466e0-9b5b-43fc-9880-5c15222c3618" tvg-logo="https://medias.france.tv/xPp5qCJ0jcY7IR1YoG-vvD88ppI/400x0/filters:quality(85)/5/1/4/fc9eee512797431f8332b800c74cf415.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Tous différents ! le Doc
 francetv://659466e0-9b5b-43fc-9880-5c15222c3618
-#EXTINF:-1 tvg-id="francetv-6424db0d-6a08-436a-a1d1-02c964b3e428" tvg-logo="https://medias.france.tv/rmjZt2p0vDZbhkE3eL8SBAPD0p0/400x0/filters:quality(85)/m/l/t/phpdzotlm.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Sur le front — Bio : qui a vidé nos champs ?
-francetv://6424db0d-6a08-436a-a1d1-02c964b3e428
-#EXTINF:-1 tvg-id="francetv-0ab27057-2657-40fa-8491-fc6ed72d081d" tvg-logo="https://medias.france.tv/FaIDVItG7Da9nZYQKElcyykHg7o/400x0/filters:quality(85)/l/4/7/phpmg274l.png" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Charlie Chaplin, le génie de la liberté
-francetv://0ab27057-2657-40fa-8491-fc6ed72d081d
+#EXTINF:-1 tvg-id="francetv-prog-documentaires_documentaires-societe_perrier-a-la-source-du-scandale" tvg-logo="https://medias.france.tv/I12R5oNs93MLzPyxEvhfN47yBxo/1600x1200/filters:quality(85)/1/6/b/36ed5a93483f42c0b523bf0a1115bb61.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Perrier, à la source du scandale
+francetv://program/documentaires_documentaires-societe_perrier-a-la-source-du-scandale
+#EXTINF:-1 tvg-id="francetv-e936c8bd-70e4-4fb9-9725-033d8cabae64" tvg-logo="https://medias.france.tv/c8NZsI1jsbgSfL7wWjE3XRTZgZI/400x0/filters:quality(85)/c/c/5/9389df2edd5542328a70f1fa750e55cc.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",En tension au Japon avec HugoDécrypte
+francetv://e936c8bd-70e4-4fb9-9725-033d8cabae64
 #EXTINF:-1 tvg-id="francetv-3587bfe8-0bd2-4665-b4d4-b630cb593110" tvg-logo="https://medias.france.tv/nYz4ajIHdkSOfkBIPOzzyOaqXYk/400x0/filters:quality(85)/4/4/5/5871c0b0606546e6a8670b03e4953544.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Téléthon, tout pour la vie
 francetv://3587bfe8-0bd2-4665-b4d4-b630cb593110
-#EXTINF:-1 tvg-id="francetv-7ade2347-085c-4fe2-852a-b38cd05f6e01" tvg-logo="https://medias.france.tv/ayv72sgh0CNRGTa-pasO5lV2ZPY/400x0/filters:quality(85)/d/2/3/e0ef54fc81f24b7096c00db3efb2a32d.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Échappées belles — La Sardaigne, fascinante et sauvage
-francetv://7ade2347-085c-4fe2-852a-b38cd05f6e01
 #EXTINF:-1 tvg-id="francetv-prog-documentaires_documentaires-societe_zones-d-ombre" tvg-logo="https://medias.france.tv/deu8HBz4GwRa0XE-zqAvCXOkAgQ/1600x1200/filters:quality(85)/i/b/v/phperyvbi.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Zones d'ombre, les meurtres non élucidés de Michel Fourniret
 francetv://program/documentaires_documentaires-societe_zones-d-ombre
+#EXTINF:-1 tvg-id="francetv-3bcff045-f49e-4c20-9842-4a5afaccf5a1" tvg-logo="https://medias.france.tv/n5Uk5n7YoIGjrgNpojqy1dS563M/400x0/filters:quality(85)/9/9/0/e806ebe8ff8d4377aa077c186ee06099.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Enquête de santé — Les secrets d'une bonne digestion
+francetv://3bcff045-f49e-4c20-9842-4a5afaccf5a1
 #EXTINF:-1 tvg-id="francetv-0d9dcd58-e964-47f5-a89b-bcfe725ca476" tvg-logo="https://medias.france.tv/8iuWOpvzWPXXEDIl1XTgSMSJSSM/400x0/filters:quality(85)/j/d/j/phpg35jdj.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",GTA, le jeu no limit
 francetv://0d9dcd58-e964-47f5-a89b-bcfe725ca476
 #EXTINF:-1 tvg-id="francetv-35c178b5-f058-478d-867f-b18a04f7bd6d" tvg-logo="https://medias.france.tv/YbRCCB4lG_-9-w3_c5572T6ySzk/400x0/filters:quality(85)/2/9/c/712cc87416084c3db12e1b481bd58c92.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Charlemagne, de l'empereur au mythe planétaire
 francetv://35c178b5-f058-478d-867f-b18a04f7bd6d
+#EXTINF:-1 tvg-id="francetv-6424db0d-6a08-436a-a1d1-02c964b3e428" tvg-logo="https://medias.france.tv/rmjZt2p0vDZbhkE3eL8SBAPD0p0/400x0/filters:quality(85)/m/l/t/phpdzotlm.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Sur le front — Bio : qui a vidé nos champs ?
+francetv://6424db0d-6a08-436a-a1d1-02c964b3e428
+#EXTINF:-1 tvg-id="francetv-7ade2347-085c-4fe2-852a-b38cd05f6e01" tvg-logo="https://medias.france.tv/ayv72sgh0CNRGTa-pasO5lV2ZPY/400x0/filters:quality(85)/d/2/3/e0ef54fc81f24b7096c00db3efb2a32d.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Échappées belles — La Sardaigne, fascinante et sauvage
+francetv://7ade2347-085c-4fe2-852a-b38cd05f6e01
+#EXTINF:-1 tvg-id="francetv-0ab27057-2657-40fa-8491-fc6ed72d081d" tvg-logo="https://medias.france.tv/FaIDVItG7Da9nZYQKElcyykHg7o/400x0/filters:quality(85)/l/4/7/phpmg274l.png" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Charlie Chaplin, le génie de la liberté
+francetv://0ab27057-2657-40fa-8491-fc6ed72d081d
 #EXTINF:-1 tvg-id="francetv-prog-france-5_mysteres-du-systeme-solaire" tvg-logo="https://medias.france.tv/B-G2DFzQgpt8Sp-08JAOp9ZLfUI/400x0/filters:quality(85)/d/c/q/phpbuyqcd.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Mystères du système solaire
 francetv://program/france-5_mysteres-du-systeme-solaire
-#EXTINF:-1 tvg-id="francetv-85f7252c-d670-4c2e-8341-bfed031d5ad1" tvg-logo="https://medias.france.tv/ChGZ7D2CsUWrAje05ftPU3s6c8A/400x0/filters:quality(85)/c/6/d/bf6a7573555a47ce974b87ec7773ad6c.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",La télé sans filtre, 30 ans d'impertinence
-francetv://85f7252c-d670-4c2e-8341-bfed031d5ad1
-#EXTINF:-1 tvg-id="francetv-prog-france-5_mecaniques-du-journalisme" tvg-logo="https://medias.france.tv/ATSrOI2WPnEuFx03WBAaC1qdkfw/1600x1200/filters:quality(85)/h/9/7/php3lf79h.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Mécaniques du journalisme
-francetv://program/france-5_mecaniques-du-journalisme
-#EXTINF:-1 tvg-id="francetv-3d77ebba-900f-4731-828f-ab04b2a8550e" tvg-logo="https://medias.france.tv/fbDie0nsMwV2ux9KQJqJ8sQZeEY/400x0/filters:quality(85)/8/x/7/phpgfl7x8.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Le monde de Jamy — Climat : notre patrimoine en danger ?
-francetv://3d77ebba-900f-4731-828f-ab04b2a8550e
-#EXTINF:-1 tvg-id="francetv-d705c429-c1bc-4945-9c25-f93e5ee4a4a9" tvg-logo="https://medias.france.tv/n9Kg1KLkUJgtKUxjNPcmdLAORtU/400x0/filters:quality(85)/v/m/a/php2rsamv.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Le plus beau pays du monde opus 4 — Le plus beau pays du monde, Opus 4
-francetv://d705c429-c1bc-4945-9c25-f93e5ee4a4a9
-#EXTINF:-1 tvg-id="francetv-92872ab2-877d-42e3-af0e-449ac7621c2a" tvg-logo="https://medias.france.tv/5fLPl2bmDNfTmpq1EnRxOrsRP0A/400x0/filters:quality(85)/a/8/e/c554fe688d254f87a0a8a26d81533e8a.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",OnlyFans Managers, les nouveaux agents du X - Le documentaire
-francetv://92872ab2-877d-42e3-af0e-449ac7621c2a
 #EXTINF:-1 tvg-id="francetv-3587bfe8-0bd2-4665-b4d4-b630cb593110" tvg-logo="https://medias.france.tv/nYz4ajIHdkSOfkBIPOzzyOaqXYk/400x0/filters:quality(85)/4/4/5/5871c0b0606546e6a8670b03e4953544.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",Téléthon, tout pour la vie
 francetv://3587bfe8-0bd2-4665-b4d4-b630cb593110
+#EXTINF:-1 tvg-id="francetv-3bcff045-f49e-4c20-9842-4a5afaccf5a1" tvg-logo="https://medias.france.tv/n5Uk5n7YoIGjrgNpojqy1dS563M/400x0/filters:quality(85)/9/9/0/e806ebe8ff8d4377aa077c186ee06099.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",Enquête de santé — Les secrets d'une bonne digestion
+francetv://3bcff045-f49e-4c20-9842-4a5afaccf5a1
+#EXTINF:-1 tvg-id="francetv-ed4aee70-07f9-4f5e-99ec-7802686bfcb3" tvg-logo="https://medias.france.tv/tq1xw1u8QE0WaMTLK385v7DISug/400x0/filters:quality(85)/3/2/f/8937b54ebef6466383b50218c984df23.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",Les docs de La grande librairie — Stendhal
+francetv://ed4aee70-07f9-4f5e-99ec-7802686bfcb3
+#EXTINF:-1 tvg-id="francetv-e936c8bd-70e4-4fb9-9725-033d8cabae64" tvg-logo="https://medias.france.tv/c8NZsI1jsbgSfL7wWjE3XRTZgZI/400x0/filters:quality(85)/c/c/5/9389df2edd5542328a70f1fa750e55cc.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",En tension au Japon avec HugoDécrypte
+francetv://e936c8bd-70e4-4fb9-9725-033d8cabae64
 #EXTINF:-1 tvg-id="francetv-bd55783a-a2eb-4927-b4aa-8b3fe3f2799e" tvg-logo="https://medias.france.tv/rXT0-HL1vDF1-IlLRsgCQimIqG4/400x0/filters:quality(85)/7/d/f/60a219eb532840bbb21265dc97c5bfd7.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",13h15, le dimanche — Nicolas Sarkozy, l’ambition à tout prix
 francetv://bd55783a-a2eb-4927-b4aa-8b3fe3f2799e
+#EXTINF:-1 tvg-id="francetv-prog-documentaires_documentaires-societe_perrier-a-la-source-du-scandale" tvg-logo="https://medias.france.tv/I12R5oNs93MLzPyxEvhfN47yBxo/1600x1200/filters:quality(85)/1/6/b/36ed5a93483f42c0b523bf0a1115bb61.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",Perrier, à la source du scandale
+francetv://program/documentaires_documentaires-societe_perrier-a-la-source-du-scandale
 #EXTINF:-1 tvg-id="francetv-6424db0d-6a08-436a-a1d1-02c964b3e428" tvg-logo="https://medias.france.tv/rmjZt2p0vDZbhkE3eL8SBAPD0p0/400x0/filters:quality(85)/m/l/t/phpdzotlm.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",Sur le front — Bio : qui a vidé nos champs ?
 francetv://6424db0d-6a08-436a-a1d1-02c964b3e428
-#EXTINF:-1 tvg-id="francetv-prog-france-5_la-tragedie-du-sang-contamine" tvg-logo="https://medias.france.tv/RWNVftv3NuxswbUgAhtp2dm4_qg/400x0/filters:quality(85)/j/i/d/phpfmrdij.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",La tragédie du sang contaminé
-francetv://program/france-5_la-tragedie-du-sang-contamine
 #EXTINF:-1 tvg-id="francetv-prog-documentaires_documentaires-societe_zones-d-ombre" tvg-logo="https://medias.france.tv/deu8HBz4GwRa0XE-zqAvCXOkAgQ/1600x1200/filters:quality(85)/i/b/v/phperyvbi.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",Zones d'ombre, les meurtres non élucidés de Michel Fourniret
 francetv://program/documentaires_documentaires-societe_zones-d-ombre
-#EXTINF:-1 tvg-id="francetv-9c50c8f0-7c4f-47fd-8548-3723af3f0cbb" tvg-logo="https://medias.france.tv/3Fizdile8H1ibLYxX5afWsoVtNQ/400x0/filters:quality(85)/1/3/3/a5e4e4698abc4921b7abd55b9bce4331.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",Intelligence artificielle - L’ultime invention humaine ?
-francetv://9c50c8f0-7c4f-47fd-8548-3723af3f0cbb
+#EXTINF:-1 tvg-id="francetv-bdbf36e7-9fb2-4513-80d3-fbadd106deec" tvg-logo="https://medias.france.tv/lD3T7A1RPAxR0Cc038UZTmNh7ZE/400x0/filters:quality(85)/b/9/e/412a1aeddcc74324a48051ef6f455e9b.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",L'IA, mon confident mortel
+francetv://bdbf36e7-9fb2-4513-80d3-fbadd106deec
+#EXTINF:-1 tvg-id="francetv-prog-france-5_la-tragedie-du-sang-contamine" tvg-logo="https://medias.france.tv/RWNVftv3NuxswbUgAhtp2dm4_qg/400x0/filters:quality(85)/j/i/d/phpfmrdij.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",La tragédie du sang contaminé
+francetv://program/france-5_la-tragedie-du-sang-contamine
 #EXTINF:-1 tvg-id="francetv-d2ac4a1d-019a-4cef-9d18-1fc499e0c953" tvg-logo="https://medias.france.tv/LjwCf4LdSyilYMsflzlL-0xiZJI/400x0/filters:quality(85)/b/e/6/26efe9b5aabe45bca3e19fa23f8cd6eb.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",Demain La Havane
 francetv://d2ac4a1d-019a-4cef-9d18-1fc499e0c953
 #EXTINF:-1 tvg-id="francetv-0d9dcd58-e964-47f5-a89b-bcfe725ca476" tvg-logo="https://medias.france.tv/8iuWOpvzWPXXEDIl1XTgSMSJSSM/400x0/filters:quality(85)/j/d/j/phpg35jdj.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",GTA, le jeu no limit
@@ -2219,8 +2223,6 @@ francetv://0d9dcd58-e964-47f5-a89b-bcfe725ca476
 francetv://program/tv5-monde_l-ecole-des-xv
 #EXTINF:-1 tvg-id="francetv-f97923a1-1566-4430-9a83-d1a8ab22f9bd" tvg-logo="https://medias.france.tv/nB5qWienqL6oQvBIdNMBGYguYh4/400x0/filters:quality(85)/4/g/j/phpdlzjg4.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",Aux arts et cætera — Révélations, 200 ans de photographie
 francetv://f97923a1-1566-4430-9a83-d1a8ab22f9bd
-#EXTINF:-1 tvg-id="francetv-prog-slash_filme-ton-quartier" tvg-logo="https://medias.france.tv/WGCoxiP4x5i7mOTRWvj_joipMR4/400x533/filters:quality(85)/w/2/j/php84ij2w.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",Filme ton quartier
-francetv://program/slash_filme-ton-quartier
 #EXTINF:-1 tvg-id="francetv-cb7683b2-e1a0-439c-b1d4-79f24af3b42d" tvg-logo="https://medias.france.tv/ynfBahpkwCAqCjlvTTv_D5DbtIk/400x0/filters:quality(85)/b/8/a/0bdade9eebf842519891604bf5c0ba8b.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",13h15, le dimanche — Fractures sociales
 francetv://cb7683b2-e1a0-439c-b1d4-79f24af3b42d
 #EXTINF:-1 tvg-id="francetv-prog-france-3_verdun-300-jours-300-nuits" tvg-logo="https://medias.france.tv/Btz_XeS3ToPl1M6bnwT3PPp3FtU/400x533/filters:quality(85)/7/w/g/phptdvgw7.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",Verdun : 300 jours, 300 nuits
@@ -2235,92 +2237,176 @@ francetv://program/documentaires_documentaires-societe_narcorama-il-etait-une-fo
 francetv://50916937-481a-4632-aad8-d484df6486a9
 #EXTINF:-1 tvg-id="francetv-63171038-44f7-4033-89c9-d3387c497a03" tvg-logo="https://medias.france.tv/K5_V248YJXi8b4AtHfg6kr0HQ_k/400x0/filters:quality(85)/c/b/2/2a3639f1e09140f7b0b0657fde9ea2bc.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",Cap sur l’Élysée — RN, en marche vers la victoire ?
 francetv://63171038-44f7-4033-89c9-d3387c497a03
-#EXTINF:-1 tvg-id="francetv-2124a96d-c420-439f-80cc-f8d5e72b265a" tvg-logo="https://medias.france.tv/1Tu6cEIHf1w4t_3HKIb_SMeHkWk/400x0/filters:quality(85)/k/j/q/phpqroqjk.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",Lâche ton tel
-francetv://2124a96d-c420-439f-80cc-f8d5e72b265a
-#EXTINF:-1 tvg-id="francetv-d4b5da3b-b5f0-4d2b-9fa6-a8c8c307fe85" tvg-logo="https://medias.france.tv/_8xTX1edd1LXQahexoF3dVfPaKk/400x533/filters:quality(85)/y/l/o/phplwvoly.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - À la recherche des temps perdus",Science grand format — Les pyramides perdues des Rois soleil
-francetv://d4b5da3b-b5f0-4d2b-9fa6-a8c8c307fe85
-#EXTINF:-1 tvg-id="francetv-35c178b5-f058-478d-867f-b18a04f7bd6d" tvg-logo="https://medias.france.tv/YbRCCB4lG_-9-w3_c5572T6ySzk/400x0/filters:quality(85)/2/9/c/712cc87416084c3db12e1b481bd58c92.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - À la recherche des temps perdus",Charlemagne, de l'empereur au mythe planétaire
-francetv://35c178b5-f058-478d-867f-b18a04f7bd6d
-#EXTINF:-1 tvg-id="francetv-8b342920-cd61-49d6-ae55-3d471e41eb0b" tvg-logo="https://medias.france.tv/mIcF4rQYaNQq0pbO325ubltq278/1600x1200/filters:quality(85)/l/w/z/phpa16zwl.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - À la recherche des temps perdus",Les trésors enfouis du royaume de Shu
-francetv://8b342920-cd61-49d6-ae55-3d471e41eb0b
-#EXTINF:-1 tvg-id="francetv-f30d2eff-d476-481f-a3d2-2de5dee0fdf7" tvg-logo="https://medias.france.tv/NXd-rHC8k3VGXaBwQPWry2-cWQU/400x533/filters:quality(85)/o/s/w/phpb2lwso.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - À la recherche des temps perdus",Science grand format — Sur la piste des jardins de Babylone
-francetv://f30d2eff-d476-481f-a3d2-2de5dee0fdf7
-#EXTINF:-1 tvg-id="francetv-e7bb2eb0-f769-4e89-8b3e-c36d6ecd32d9" tvg-logo="https://medias.france.tv/5BINCcG60WjnH-r4b6RoO3TEEkQ/1600x1200/filters:quality(85)/n/l/u/php8eruln.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - À la recherche des temps perdus",Science grand format — Le phare d'Alexandrie : les derniers secrets
-francetv://e7bb2eb0-f769-4e89-8b3e-c36d6ecd32d9
-#EXTINF:-1 tvg-id="francetv-4b5f4256-e6f2-4af0-aa83-04c5f20cb119" tvg-logo="https://medias.france.tv/dTgTbR_fP4opDrVjtwaelx1r-1I/400x533/filters:quality(85)/w/d/e/phpcqpedw.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - À la recherche des temps perdus",Science grand format — Hélikè, la cité engloutie
-francetv://4b5f4256-e6f2-4af0-aa83-04c5f20cb119
-#EXTINF:-1 tvg-id="francetv-319e503e-634c-4774-9ed9-26b9d5996538" tvg-logo="https://medias.france.tv/QCaoUunKxwyxPQw4c5_1vcEi1Bg/400x533/filters:quality(85)/7/f/c/0990079e1df647bf8c8aacd70ebf0cf7.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - À la recherche des temps perdus",Camelot, enquête sur le château du roi Arthur
-francetv://319e503e-634c-4774-9ed9-26b9d5996538
-#EXTINF:-1 tvg-id="francetv-689a50d3-a3ed-4539-9521-80cb7eb0c933" tvg-logo="https://medias.france.tv/c6L-Idjh9Y_4fsWmNMbd0m4RT9E/400x533/filters:quality(85)/w/t/t/phpe3sttw.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - À la recherche des temps perdus",Science grand format — Le grand puzzle de Pompéi
-francetv://689a50d3-a3ed-4539-9521-80cb7eb0c933
-#EXTINF:-1 tvg-id="francetv-eae001bd-5fb8-45c7-97e2-50785ab20e7a" tvg-logo="https://medias.france.tv/z6CgyZ31I4H5uGKU-wBIsbdhgzU/400x533/filters:quality(85)/1/f/f/84a1bd3591af4d3cbd3f484dd02bbff1.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - À la recherche des temps perdus",Est-il vrai que... ? — Est-il vrai que nous étions des hommes des cavernes ?
-francetv://eae001bd-5fb8-45c7-97e2-50785ab20e7a
-#EXTINF:-1 tvg-id="francetv-prog-france-5_les-aventuriers-de-l-egypte-antique" tvg-logo="https://medias.france.tv/bx5QAZc7327C9i0C1K_9bj6CLnw/400x533/filters:quality(85)/4/7/0/d950491f7ddb4e48be9321f0746b1074.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - À la recherche des temps perdus",Les aventuriers de l'Egypte antique
-francetv://program/france-5_les-aventuriers-de-l-egypte-antique
-#EXTINF:-1 tvg-id="francetv-947bfd77-0e12-4c2f-9fb5-145c7e5ecf4b" tvg-logo="https://medias.france.tv/GoqhEVfchaOH4hCS70vtJWlVCHY/400x0/filters:quality(85)/1/a/f/ace817f38592491bb3c59404f0af2fa1.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - À la recherche des temps perdus",Sulawesi, l'île des premières images
-francetv://947bfd77-0e12-4c2f-9fb5-145c7e5ecf4b
-#EXTINF:-1 tvg-id="francetv-08c72d7d-20ed-485a-81b2-2b05d4877f24" tvg-logo="https://medias.france.tv/FaiRZDeJIjempeJxLOoYfoe6pU4/400x533/filters:quality(85)/d/v/p/phpealpvd.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - À la recherche des temps perdus",Science grand format — A la recherche des tombes royales mayas
-francetv://08c72d7d-20ed-485a-81b2-2b05d4877f24
-#EXTINF:-1 tvg-id="francetv-53f6aea9-50d5-479c-b427-d781e359dddc" tvg-logo="https://medias.france.tv/2njMDHSRI8ym4CW1pJ1XroU6-O8/400x533/filters:quality(85)/9/e/2/df675d13ccfb478eac6f2b6a5262c2e9.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - À la recherche des temps perdus",Les Saxons, grands rivaux des Francs
-francetv://53f6aea9-50d5-479c-b427-d781e359dddc
-#EXTINF:-1 tvg-id="francetv-prog-arte_les-grands-mythes" tvg-logo="https://medias.france.tv/cLzrWt6psw32fFs-pvVCbWC_q54/400x0/filters:quality(85)/a/a/5/4bed31f5a83148d4907af278f7f905aa.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - À la recherche des temps perdus",Les grands mythes - L'Iliade et l'Odyssée
-francetv://program/arte_les-grands-mythes
-#EXTINF:-1 tvg-id="francetv-b83d464e-59a0-4df6-a3c9-01c4f6ed1d55" tvg-logo="https://medias.france.tv/lWSjLKfosXhgkzVglu_pgXCLPm0/400x0/filters:quality(85)/1/n/l/phpaoaln1.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - À la recherche des temps perdus",Science grand format — Angkor et les mystères de l'empire khmer
-francetv://b83d464e-59a0-4df6-a3c9-01c4f6ed1d55
-#EXTINF:-1 tvg-id="francetv-7cec4d67-c0b3-4c4b-a9b6-1d302249403d" tvg-logo="https://medias.france.tv/saf0ZcDOHhNNGA8KsioBeWqZPKk/400x533/filters:quality(85)/4/2/7/3705387b885843989c9da56b47e20724.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - À la recherche des temps perdus",Schliemann et la redécouverte de Troie
-francetv://7cec4d67-c0b3-4c4b-a9b6-1d302249403d
-#EXTINF:-1 tvg-id="francetv-e099e1eb-759d-4292-a486-37d629790de0" tvg-logo="https://medias.france.tv/C2v_-JVbJlFlEGnTNriuY8UMVnU/400x0/filters:quality(85)/6/4/a/3030a0e3974348b097c03c23e9d02a46.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - À la recherche des temps perdus",Amérique : la nouvelle histoire des premiers hommes
-francetv://e099e1eb-759d-4292-a486-37d629790de0
-#EXTINF:-1 tvg-id="francetv-147c6873-db97-44b1-900a-a7b02c2f05c1" tvg-logo="https://medias.france.tv/GuL0pqN8VqfTBVdYVlR0Y2ihlvM/400x533/filters:quality(85)/8/r/1/phpkit1r8.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - À la recherche des temps perdus",Science grand format — Premières notes
-francetv://147c6873-db97-44b1-900a-a7b02c2f05c1
-#EXTINF:-1 tvg-id="francetv-e8d2d687-319a-4990-8047-33d5f2820c79" tvg-logo="https://medias.france.tv/da3cUEHCLXsuKoZokSRRau8ZPbY/400x0/filters:quality(85)/8/2/7/aac3eb427c3943b799b8d75122252728.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - À la recherche des temps perdus",Grotte Chauvet : Dans les pas des artistes de la Préhistoire
-francetv://e8d2d687-319a-4990-8047-33d5f2820c79
-#EXTINF:-1 tvg-id="francetv-8e93e2f1-54c7-4751-8dcf-a9ebb3ef1c8b" tvg-logo="https://medias.france.tv/Z1o2Ss4UpOlv0tCvaKa7DObNNvo/400x533/filters:quality(85)/w/w/s/phpwttsww.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - À la recherche des temps perdus",Science grand format — Le mystère du tombeau d'Alexandre le Grand
-francetv://8e93e2f1-54c7-4751-8dcf-a9ebb3ef1c8b
-#EXTINF:-1 tvg-id="francetv-7c28b429-09ad-4d49-b3be-9801abd41194" tvg-logo="https://medias.france.tv/NoVZ_95qcxRD87_7X7Nib42ReQY/400x533/filters:quality(85)/3/g/4/phpfs24g3.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - À la recherche des temps perdus",Science grand format — Le mystère des reines guerrières d'Assyrie
-francetv://7c28b429-09ad-4d49-b3be-9801abd41194
-#EXTINF:-1 tvg-id="francetv-7e8981c8-45c6-4a57-9f95-5aa8097c5cbb" tvg-logo="https://medias.france.tv/hJ_26NOvYmOZgnsfLfSnNLO0Qkk/400x533/filters:quality(85)/o/l/h/phpuz5hlo.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - À la recherche des temps perdus",Science grand format — Lutèce, sur les traces des Parisii
-francetv://7e8981c8-45c6-4a57-9f95-5aa8097c5cbb
-#EXTINF:-1 tvg-id="francetv-8f398b5e-01c9-4753-adab-93613b04f690" tvg-logo="https://medias.france.tv/QtFrCvRJ7uVuMiGf2a-Cvqt6GCk/400x0/filters:quality(85)/j/o/e/phpyoleoj.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - À la recherche des temps perdus",Science grand format — Le monde perdu des mammouths
-francetv://8f398b5e-01c9-4753-adab-93613b04f690
-#EXTINF:-1 tvg-id="francetv-8e96a071-37f4-487b-8e99-5c26c14c16c1" tvg-logo="https://medias.france.tv/X4r5wNh-xNE-zN9cXDFaOWJTOkU/400x533/filters:quality(85)/e/9/w/phpq1vw9e.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - À la recherche des temps perdus",Science grand format — Le temple égyptien de Dendérah
-francetv://8e96a071-37f4-487b-8e99-5c26c14c16c1
-#EXTINF:-1 tvg-id="francetv-11c9e53c-141a-4c3e-955b-8f3ec1cbb385" tvg-logo="https://medias.france.tv/l_TufEdt62Q6aRnpUCvFCyiWHGw/400x0/filters:quality(85)/7/5/b/0216cc57322e445ab058508f51e53b57.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Besoin de vitamine D ?",Côte d’Azur - La dolce vita en Méditerranée
-francetv://11c9e53c-141a-4c3e-955b-8f3ec1cbb385
-#EXTINF:-1 tvg-id="francetv-bdc550ee-ae4e-47c0-b1c5-a9b4050f7faf" tvg-logo="https://medias.france.tv/vZ3Nt5f_7mjYYYXf5q3T6o4-TSg/400x0/filters:quality(85)/k/2/1/phpfht12k.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Besoin de vitamine D ?",Nus & culottés — Objectif Ibiza
-francetv://bdc550ee-ae4e-47c0-b1c5-a9b4050f7faf
-#EXTINF:-1 tvg-id="francetv-4de933a0-b325-4118-a3fd-18f3803573e3" tvg-logo="https://medias.france.tv/PJUWUmQSsJEbwfruxeh1n6yqTvk/400x0/filters:quality(85)/2/z/k/phpbcwkz2.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Besoin de vitamine D ?",Sans modération — 1973 : la retraite au soleil, mode d'emploi
-francetv://4de933a0-b325-4118-a3fd-18f3803573e3
-#EXTINF:-1 tvg-id="francetv-af7b4f3a-0a14-423d-891c-e6e61fee04ab" tvg-logo="https://medias.france.tv/loOzeH6zAHznFGL-yODL2HgfHCA/400x0/filters:quality(85)/d/f/1/phpqbu1fd.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Besoin de vitamine D ?",Thalassa, aventures extrêmes — Brésil, au rythme de l'océan
-francetv://af7b4f3a-0a14-423d-891c-e6e61fee04ab
-#EXTINF:-1 tvg-id="francetv-56803e17-0884-4f7d-9a21-6f0214f7d587" tvg-logo="https://medias.france.tv/EBbQBBkhzH9Zs5EDeWt_EsYGcDc/400x0/filters:quality(85)/p/w/1/phpy031wp.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Besoin de vitamine D ?",Échappées belles — Martinique, l'Outre-mer au coeur
-francetv://56803e17-0884-4f7d-9a21-6f0214f7d587
-#EXTINF:-1 tvg-id="francetv-prog-france-5_les-merveilles-de-l-asie-du-sud-est" tvg-logo="https://medias.france.tv/nYxGm7z5p2bChBi1xGRds1y_l-o/400x533/filters:quality(85)/t/p/t/phpc2ctpt.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Besoin de vitamine D ?",Les merveilles de l'Asie du Sud-Est
-francetv://program/france-5_les-merveilles-de-l-asie-du-sud-est
-#EXTINF:-1 tvg-id="francetv-e0188857-c6b2-4daf-8a33-932f8609e203" tvg-logo="https://medias.france.tv/Hh4eOTFilr5R-soUkyuHYplbsVk/400x0/filters:quality(85)/y/0/6/phprdq60y.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Besoin de vitamine D ?",Échappées belles — Maroc, la Vallée des roses
-francetv://e0188857-c6b2-4daf-8a33-932f8609e203
-#EXTINF:-1 tvg-id="francetv-d3db347a-69a3-495f-9231-69dd2f8760c6" tvg-logo="https://medias.france.tv/7ybWTh-hCtQRtZ8zr7Dht_WgVGM/400x0/filters:quality(85)/6/y/t/phpn6ety6.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Besoin de vitamine D ?",Échappées belles — Les villages du Gard
-francetv://d3db347a-69a3-495f-9231-69dd2f8760c6
-#EXTINF:-1 tvg-id="francetv-prog-france-3_nouvelle-aquitaine_la-vie-a-velo" tvg-logo="https://medias.france.tv/ElQTW8ZfYd0PhbpIOVci4EPjU1c/400x0/filters:quality(85)/t/6/6/phpjza66t.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Besoin de vitamine D ?",La vie à vélo
-francetv://program/france-3_nouvelle-aquitaine_la-vie-a-velo
-#EXTINF:-1 tvg-id="francetv-867d8b2c-fe81-4cf3-8527-d93bbf89760f" tvg-logo="https://medias.france.tv/6Ck4n3ZxQOW-vs0ptE1GbMU6myw/400x0/filters:quality(85)/o/l/k/phpaolklo.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Besoin de vitamine D ?",Échappées belles — Week-end en Avignon
-francetv://867d8b2c-fe81-4cf3-8527-d93bbf89760f
-#EXTINF:-1 tvg-id="francetv-63b7bd51-e3dd-4e30-9e4d-82972754ed3a" tvg-logo="https://medias.france.tv/kv2C9CLuMdiJRmQk7SE-AcfMfuA/400x0/filters:quality(85)/a/j/w/phpns0wja.png" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Besoin de vitamine D ?",Les avions du bout du monde — Polynésie, le pilote des atolls
-francetv://63b7bd51-e3dd-4e30-9e4d-82972754ed3a
-#EXTINF:-1 tvg-id="francetv-2ca18cb3-250d-469a-b600-8a57e3754d8c" tvg-logo="https://medias.france.tv/lrIzYGWHacWcUsAu16pGMN0-Plk/400x0/filters:quality(85)/g/s/2/phpdhd2sg.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Besoin de vitamine D ?",Échappées belles — Corse, les gardiens du Cap
-francetv://2ca18cb3-250d-469a-b600-8a57e3754d8c
-#EXTINF:-1 tvg-id="francetv-prog-france-5_les-plus-beaux-treks" tvg-logo="https://medias.france.tv/Q7_EDhH_UvUmE-X839eOWJLm5WY/400x0/filters:quality(85)/b/g/f/phphkafgb.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Besoin de vitamine D ?",Les plus beaux treks d'Outre-mer
-francetv://program/france-5_les-plus-beaux-treks
-#EXTINF:-1 tvg-id="francetv-13bbc9d5-fc63-4278-ba2f-81042f29c75b" tvg-logo="https://medias.france.tv/X7UM0c1EvoLhpDt29HLwZRQo0VU/400x0/filters:quality(85)/8/l/p/phpdmdpl8.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Besoin de vitamine D ?",Échappées belles — Les Canaries, éternel printemps
-francetv://13bbc9d5-fc63-4278-ba2f-81042f29c75b
-#EXTINF:-1 tvg-id="francetv-1dbd1786-67dd-4a2a-8f35-20929c1a99a2" tvg-logo="https://medias.france.tv/umgBJtDb2JD-_ckXbcV7LkdnqiY/400x0/filters:quality(85)/d/3/f/fe7c0d1edc4144a0b51dc843611a544f10dffce1376105f22516514ac813df3d.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Besoin de vitamine D ?",Nus & culottés — Objectif Lot
-francetv://1dbd1786-67dd-4a2a-8f35-20929c1a99a2
-#EXTINF:-1 tvg-id="francetv-87beb674-b44a-40de-90c4-4fc59ea10cd8" tvg-logo="https://medias.france.tv/lK-OXYSkf2otUJiaqfg-vns6R9w/400x0/filters:quality(85)/u/j/9/phpymf9ju.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Besoin de vitamine D ?",Échappées belles — Belize, la perle des Caraïbes
-francetv://87beb674-b44a-40de-90c4-4fc59ea10cd8
-#EXTINF:-1 tvg-id="francetv-2471b9fb-b215-4870-9f02-059044e09198" tvg-logo="https://medias.france.tv/VlNkk9ZRzBHGPXnOX0JhvapAELc/400x0/filters:quality(85)/b/0/8/c2f4a7ba22434048809f446bd373780b.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Besoin de vitamine D ?",Entre cratères et rivages
-francetv://2471b9fb-b215-4870-9f02-059044e09198
-#EXTINF:-1 tvg-id="francetv-02abb92c-b2bb-4ed9-b9f6-ac957bf2033b" tvg-logo="https://medias.france.tv/hYEFDHX9ej_UEBPqkbEzYfC7oFQ/400x0/filters:quality(85)/p/o/o/phpx12oop.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Besoin de vitamine D ?",Échappées belles — Australie, en van sur la côte ouest
-francetv://02abb92c-b2bb-4ed9-b9f6-ac957bf2033b
+#EXTINF:-1 tvg-id="francetv-8534071b-07c8-4bad-a960-6c3c0b2b344f" tvg-logo="https://medias.france.tv/2iW9c2hhK3u8ImGvccCLZBQLu3Q/400x533/filters:quality(85)/s/0/t/phpe1dt0s.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Le tour du monde des bons petits plats",Échappées belles — Emilie-Romagne, le goût de l'Italie
+francetv://8534071b-07c8-4bad-a960-6c3c0b2b344f
+#EXTINF:-1 tvg-id="francetv-488b8776-3f00-4e8a-98fa-3c3cf74e7634" tvg-logo="https://medias.france.tv/XHbhF2aWLW4LXpbFQIHwKA3g2yg/400x0/filters:quality(85)/3/5/b/1bbab20b41ca48428b926b0b452b6b53.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Le tour du monde des bons petits plats",Voyage en cuisine — Japon : le mochi
+francetv://488b8776-3f00-4e8a-98fa-3c3cf74e7634
+#EXTINF:-1 tvg-id="francetv-654b9cb0-a207-4bf5-80d5-f1ec97afb102" tvg-logo="https://medias.france.tv/3np4IUU5u2pYeqYA3yOCdLWtnCo/400x533/filters:quality(85)/2/5/h/phplgth52.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Le tour du monde des bons petits plats",Le meilleur de... — Le meilleur du camembert rôti
+francetv://654b9cb0-a207-4bf5-80d5-f1ec97afb102
+#EXTINF:-1 tvg-id="francetv-1168c199-8d2b-49d9-bead-eb4c619010ba" tvg-logo="https://medias.france.tv/_3M-pT8W4aKFmGCI2rD52yK6jAA/400x533/filters:quality(85)/d/9/4/a974301ea65143209746773e0f77549d.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Le tour du monde des bons petits plats",La cuisine marocaine
+francetv://1168c199-8d2b-49d9-bead-eb4c619010ba
+#EXTINF:-1 tvg-id="francetv-12b92058-d5fd-44db-9098-dd424d0cfab9" tvg-logo="https://medias.france.tv/uRXxYaJUZ6CRutNZtrG5EXOEjwU/400x0/filters:quality(85)/7/e/d/d2d9ce62361a4fb1b78be585d3af2de7.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Le tour du monde des bons petits plats",Voyage en cuisine — Danemark : le smørrebrød
+francetv://12b92058-d5fd-44db-9098-dd424d0cfab9
+#EXTINF:-1 tvg-id="francetv-4bc4244d-ecb7-4c3a-b53e-484de94447c2" tvg-logo="https://medias.france.tv/IsxLmdEwj1jFDeP4MrDZJ3cCOL4/400x0/filters:quality(85)/y/f/7/php4y97fy.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Le tour du monde des bons petits plats",Échappées belles — La Thaïlande gourmande
+francetv://4bc4244d-ecb7-4c3a-b53e-484de94447c2
+#EXTINF:-1 tvg-id="francetv-b61dc2f6-8779-4e91-b2f0-510809d622cf" tvg-logo="https://medias.france.tv/KWbYVw8U2hYZvRECpLTvWjozKAI/400x0/filters:quality(85)/f/f/v/phplnyvff.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Le tour du monde des bons petits plats",Le meilleur de... — Le meilleur de la gaufre
+francetv://b61dc2f6-8779-4e91-b2f0-510809d622cf
+#EXTINF:-1 tvg-id="francetv-7377f515-1441-498b-b2b4-1493526281fa" tvg-logo="https://medias.france.tv/G-IYMvNkihnWTMtFLMAEDnS8K2A/400x0/filters:quality(85)/0/f/b/e48be2a53e664be58b4336d5bdefdbf0.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Le tour du monde des bons petits plats",Voyage en cuisine — Autriche : la sachertorte
+francetv://7377f515-1441-498b-b2b4-1493526281fa
+#EXTINF:-1 tvg-id="francetv-6629a1e6-87f1-425e-beb8-13e6939cd5e8" tvg-logo="https://medias.france.tv/qlGT_2JESNNkSoSSST5fmXGtbpk/400x0/filters:quality(85)/c/f/3/1a6d1f646a3144cb93ae0691588203fc.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Le tour du monde des bons petits plats",Voyage en cuisine — La pizza argentine : la fugazzeta
+francetv://6629a1e6-87f1-425e-beb8-13e6939cd5e8
+#EXTINF:-1 tvg-id="francetv-aa35cc90-aef7-490e-807d-3cc9916660dc" tvg-logo="https://medias.france.tv/kAaTsLNMFLCdVav_vVthfuA-bOI/400x533/filters:quality(85)/g/a/z/phpz1xzag.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Le tour du monde des bons petits plats",Le meilleur de... — Le meilleur de la crêpe
+francetv://aa35cc90-aef7-490e-807d-3cc9916660dc
+#EXTINF:-1 tvg-id="francetv-617079e4-bad9-467a-9fd9-ee6b8e90eea5" tvg-logo="https://medias.france.tv/YiZjnu9Sdxjamv75PkzVDImeYAA/400x533/filters:quality(85)/8/3/f/61879fbfd74d4072a74d25fb5d061f38.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Le tour du monde des bons petits plats",Les maîtres des champignons
+francetv://617079e4-bad9-467a-9fd9-ee6b8e90eea5
+#EXTINF:-1 tvg-id="francetv-2f9a7f8e-18f9-44ae-84ee-99cfadccc1cf" tvg-logo="https://medias.france.tv/_VW6w_sgVVtMAa3tsf0bEuTllEs/400x0/filters:quality(85)/i/v/b/php5jsbvi.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Le tour du monde des bons petits plats",France-Japon, l'amour food
+francetv://2f9a7f8e-18f9-44ae-84ee-99cfadccc1cf
+#EXTINF:-1 tvg-id="francetv-afa34689-d766-455b-bb80-6586fc203c18" tvg-logo="https://medias.france.tv/ZW-7-PBhnb1gDD5A9wByygGQTG8/400x0/filters:quality(85)/6/f/9/d17466ac66cb4e24a5d1bc81beb3d9f6.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Le tour du monde des bons petits plats",Voyage en cuisine — Le Paris-Brest
+francetv://afa34689-d766-455b-bb80-6586fc203c18
+#EXTINF:-1 tvg-id="francetv-66eb0140-e445-47c7-8e2d-e0dc8488b0bf" tvg-logo="https://medias.france.tv/7u7nvmCdoiaSVo4NYwsumKiJS6Q/400x533/filters:quality(85)/8/e/c/63a081acfd984797894fc4a3360e0ce8.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Le tour du monde des bons petits plats",Voyage en cuisine — Pérou : le ceviche
+francetv://66eb0140-e445-47c7-8e2d-e0dc8488b0bf
+#EXTINF:-1 tvg-id="francetv-prog-tv5-monde_ton-plat-mon-plat" tvg-logo="https://medias.france.tv/5gMAhq0Pr2XtfqQ8V5QIthYQpQw/400x0/filters:quality(85)/6/2/3/409514d8b921458b98d81f199ed36326.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Le tour du monde des bons petits plats",Ton plat, mon plat !
+francetv://program/tv5-monde_ton-plat-mon-plat
+#EXTINF:-1 tvg-id="francetv-c187e728-7e35-40d5-b91b-0dc3ee9f68b9" tvg-logo="https://medias.france.tv/WYKk2RxyvYlf8RmXhQkYo7vhki4/1600x1200/filters:quality(85)/q/c/s/phpgmbscq.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Le tour du monde des bons petits plats",Le meilleur de... — Le meilleur de la quiche lorraine !
+francetv://c187e728-7e35-40d5-b91b-0dc3ee9f68b9
+#EXTINF:-1 tvg-id="francetv-d837a0b6-3425-4cc4-8837-01bb6b6fb447" tvg-logo="https://medias.france.tv/cwS1IHaJXC0XOdfS9mITg-yNIt0/400x0/filters:quality(85)/8/4/8/76870d3bd4904ebcb84a0f385e94f848.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Le tour du monde des bons petits plats",Voyage en cuisine — Cambodge : le boeuf lôc lac
+francetv://d837a0b6-3425-4cc4-8837-01bb6b6fb447
+#EXTINF:-1 tvg-id="francetv-fd19fd2c-0a48-48fb-8cda-17426787fea3" tvg-logo="https://medias.france.tv/086Xj-mxx0Vv4eTlhAuHP1aMMjg/400x0/filters:quality(85)/b/b/5/1364afdf615f4ef895a9ce09c1a2c5bb.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Le tour du monde des bons petits plats",Voyage en cuisine — Catalogne : l'escudella i carn d'olla
+francetv://fd19fd2c-0a48-48fb-8cda-17426787fea3
+#EXTINF:-1 tvg-id="francetv-9d007cab-1387-4c07-9450-0a6bdef9fba7" tvg-logo="https://medias.france.tv/rPlHkJit5r7P7M2B7OxN7jlVvZY/400x533/filters:quality(85)/8/f/b/a28627fa471e463ab3010112b8c76bf8.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Le tour du monde des bons petits plats",Voyage en cuisine — Andalousie : l’aubergine abunuelada
+francetv://9d007cab-1387-4c07-9450-0a6bdef9fba7
+#EXTINF:-1 tvg-id="francetv-4480c7d5-d025-47d8-a193-f5033d2fdf06" tvg-logo="https://medias.france.tv/eTVDj4h9Rg_bSMjMjsz7ScB8fL8/400x533/filters:quality(85)/2/4/c/a456e6ed390f434ba93d412f5a292c42.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Le tour du monde des bons petits plats",Voyage en cuisine — Corée du Sud : le poulet frit
+francetv://4480c7d5-d025-47d8-a193-f5033d2fdf06
+#EXTINF:-1 tvg-id="francetv-648c8917-83e8-4f24-84e0-d908913c3009" tvg-logo="https://medias.france.tv/ZFdw1h7Ea3_QHSnvdzwsdtEmsbY/400x533/filters:quality(85)/f/6/6/c5950b038efd44ae9b7a6879c7b8c66f.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Le tour du monde des bons petits plats",La cuisine provençale
+francetv://648c8917-83e8-4f24-84e0-d908913c3009
+#EXTINF:-1 tvg-id="francetv-4c760e25-beaf-4ecf-b105-dfc51afec832" tvg-logo="https://medias.france.tv/jmwFGFYZ49gZiE5zPiY8KxV7JtI/400x0/filters:quality(85)/4/e/d/d0951bd3dbbe49668f78a909b9306de4.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Le tour du monde des bons petits plats",Voyage en cuisine — Pérou : la soupe de quinoa
+francetv://4c760e25-beaf-4ecf-b105-dfc51afec832
+#EXTINF:-1 tvg-id="francetv-prog-slash_passion-pizza" tvg-logo="https://medias.france.tv/xoBBVKewyEMBEbnuiso1WP-KTzU/400x533/filters:quality(85)/h/c/e/phpekvech.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Le tour du monde des bons petits plats",Passion Pizza
+francetv://program/slash_passion-pizza
+#EXTINF:-1 tvg-id="francetv-9ee30bf9-492b-41ec-9a35-2c9e7638114b" tvg-logo="https://medias.france.tv/DtenqUQwnv0qVAnPnHdNks-LQSo/400x0/filters:quality(85)/d/q/c/phph5ccqd.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Le tour du monde des bons petits plats",La cuisine normande refait son trou
+francetv://9ee30bf9-492b-41ec-9a35-2c9e7638114b
+#EXTINF:-1 tvg-id="francetv-e7ecd838-cecd-41eb-92dd-caea8b4c7802" tvg-logo="https://medias.france.tv/IRJhcM3hCuyv5VUBBxKXaX79YYU/400x0/filters:quality(85)/4/9/6/060b5f64000f404586600be05120c694.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Le tour du monde des bons petits plats",Voyage en cuisine — Texas : la pecan pie
+francetv://e7ecd838-cecd-41eb-92dd-caea8b4c7802
+#EXTINF:-1 tvg-id="francetv-f958c528-23a2-4af0-bb26-d27c900f174f" tvg-logo="https://medias.france.tv/7zq0BGjZTsdj0G-qrjzG6oHJPXY/400x0/filters:quality(85)/d/4/8/8bebba08b48e442986d930a252ba684d.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Le tour du monde des bons petits plats",Voyage en cuisine — Irlande : la seafood chowder
+francetv://f958c528-23a2-4af0-bb26-d27c900f174f
+#EXTINF:-1 tvg-id="francetv-prog-tv5-monde_etonnantes-passions" tvg-logo="https://medias.france.tv/qe1ck9hlLTvBZmFvMZXDRQjlLB8/400x0/filters:quality(85)/a/a/5/cd39244c77144d50b0add0ee6d9265aa.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les documentaires qui font du bien",ETONNANTES PASSIONS
+francetv://program/tv5-monde_etonnantes-passions
+#EXTINF:-1 tvg-id="francetv-70721363-645a-4b07-b4af-9b40452afa2c" tvg-logo="https://medias.france.tv/0u8McyTGI_OEGrG9qwfxGbWHpZY/400x533/filters:quality(85)/0/2/6/9cf156478e0c41c79d3b8b18412fe620.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les documentaires qui font du bien",Twist — Slow down : comment vivre sans stress ?
+francetv://70721363-645a-4b07-b4af-9b40452afa2c
+#EXTINF:-1 tvg-id="francetv-070ad9bd-a000-4b6f-a1ce-def40d7b3122" tvg-logo="https://medias.france.tv/2P1WLZAuO0zJvSq0xkYDmcMURrE/1600x1200/filters:quality(85)/f/u/i/phpx7kiuf.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les documentaires qui font du bien",L'école dehors, notre meilleure année
+francetv://070ad9bd-a000-4b6f-a1ce-def40d7b3122
+#EXTINF:-1 tvg-id="francetv-9a070104-a9f4-4608-bbcb-2e056b56f07b" tvg-logo="https://medias.france.tv/I4tUgm0fUjAYgMso8qXuVJNTI9c/400x533/filters:quality(85)/2/f/3/91d7d6a0735740a281e01f5d0ed493f2.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les documentaires qui font du bien",Les cycloptimistes
+francetv://9a070104-a9f4-4608-bbcb-2e056b56f07b
+#EXTINF:-1 tvg-id="francetv-23ba87eb-1bea-429d-a6e3-5d1b9d23e7c0" tvg-logo="https://medias.france.tv/HbAUZoM1KNkIXyu0M_FtgmCuzX0/400x533/filters:quality(85)/0/s/u/phpj5uus0.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les documentaires qui font du bien",L'humour à la française
+francetv://23ba87eb-1bea-429d-a6e3-5d1b9d23e7c0
+#EXTINF:-1 tvg-id="francetv-2c157e47-5f8d-41a1-8db7-24bca1f1e458" tvg-logo="https://medias.france.tv/ruTWUifjb5abL1XAXlzRek7jR04/400x0/filters:quality(85)/3/2/d/14eef539acd34e5fa5f6044a38922d23.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les documentaires qui font du bien",Mon stage chez les vieux - Le documentaire
+francetv://2c157e47-5f8d-41a1-8db7-24bca1f1e458
+#EXTINF:-1 tvg-id="francetv-611696eb-15ed-415c-91cd-9bc9bf4c6972" tvg-logo="https://medias.france.tv/JntOe1_qqJi67eJp-gaWyYE4YF4/400x533/filters:quality(85)/w/a/r/phpg1graw.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les documentaires qui font du bien",Les secrets de Vézelay
+francetv://611696eb-15ed-415c-91cd-9bc9bf4c6972
+#EXTINF:-1 tvg-id="francetv-9b6cb47b-a41f-4b0f-b76a-921c345e4007" tvg-logo="https://medias.france.tv/ZTCiZBa4E1Mx0Fr27G8hzJTYw9A/400x533/filters:quality(85)/2/6/4/c7b99cbc11f449a589c71cef1f67f462.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les documentaires qui font du bien",360° Reportage — Islande : le tricot, une affaire d'hommes
+francetv://9b6cb47b-a41f-4b0f-b76a-921c345e4007
+#EXTINF:-1 tvg-id="francetv-bce416e6-9c58-4ac1-9850-4f831cf27dd1" tvg-logo="https://medias.france.tv/lX2Kv7jOT6uZkgIv-ZaXYcQjH-Y/400x533/filters:quality(85)/2/2/h/phpadbh22.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les documentaires qui font du bien",20h30 l'été — Une fille au sommet
+francetv://bce416e6-9c58-4ac1-9850-4f831cf27dd1
+#EXTINF:-1 tvg-id="francetv-b78ba9b9-2553-47b6-bb68-f0a8dab882ae" tvg-logo="https://medias.france.tv/KvxqT71q2rBS_49TqkUB9Ak13gg/400x0/filters:quality(85)/d/9/2/560d308230df4d05ab1ba9d40cddd29d.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les documentaires qui font du bien",360° Reportage — Ghana, les cercueils célèbrent la vie
+francetv://b78ba9b9-2553-47b6-bb68-f0a8dab882ae
+#EXTINF:-1 tvg-id="francetv-prog-societe_documentaires-societe_amour-coquillages-et-pareos" tvg-logo="https://medias.france.tv/-C1z3JefdDwvbZvguWOPd_cuUHg/400x533/filters:quality(85)/z/d/h/phpiohhdz.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les documentaires qui font du bien",Amour, coquillages et paréos
+francetv://program/societe_documentaires-societe_amour-coquillages-et-pareos
+#EXTINF:-1 tvg-id="francetv-a7ad43a3-6fcd-4cc7-9c01-1bae36a8c845" tvg-logo="https://medias.france.tv/AQXBu15NMzG2OdL_sAu8kkHQLt8/400x533/filters:quality(85)/2/y/i/php4tsiy2.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les documentaires qui font du bien",13h15, le samedi — Une maison partagée
+francetv://a7ad43a3-6fcd-4cc7-9c01-1bae36a8c845
+#EXTINF:-1 tvg-id="francetv-1fdaf3ec-6220-43de-bd34-f3e6b182cb46" tvg-logo="https://medias.france.tv/dvvRzsuMx1RDfwbxhZzsE913uNw/400x533/filters:quality(85)/t/q/y/phps0gyqt.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les documentaires qui font du bien",13h15, le samedi — La traversée de Dominique
+francetv://1fdaf3ec-6220-43de-bd34-f3e6b182cb46
+#EXTINF:-1 tvg-id="francetv-aa2f0640-9772-47fb-8473-4cc61ebbba93" tvg-logo="https://medias.france.tv/8oFJiYb9aWkcPZH6NnwAQ5FJ_qQ/400x533/filters:quality(85)/e/0/a/289b1de5dbf84933aacaab4787bc76703765c22baec5af353d1b17544f255a0e.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les documentaires qui font du bien",Sans modération — Les conseils de longévité de Charles, 85 ans
+francetv://aa2f0640-9772-47fb-8473-4cc61ebbba93
+#EXTINF:-1 tvg-id="francetv-12a9b65e-7d5a-11f1-847c-957ddefc544d" tvg-logo="https://medias.france.tv/SwUl3hlQW9X0-Of6pJ4Oo0-3oQI/400x0/filters:quality(85)/d/e/4/phpptx4ed.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les documentaires qui font du bien",Les vieux briscards du foot
+francetv://12a9b65e-7d5a-11f1-847c-957ddefc544d
+#EXTINF:-1 tvg-id="francetv-165173aa-cda9-4a23-876c-4a57c9d832ef" tvg-logo="https://medias.france.tv/GEvLeZ4_mG43t9KqCr5xVtpCLQE/400x533/filters:quality(85)/m/o/8/phpsvi8om.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les documentaires qui font du bien",Enquête de santé — Les pouvoirs insoupçonnés de la nature
+francetv://165173aa-cda9-4a23-876c-4a57c9d832ef
+#EXTINF:-1 tvg-id="francetv-91452fea-8158-4a58-b75a-9061541479eb" tvg-logo="https://medias.france.tv/bePC2ZlZWxTXe4zB_xSocYk26QA/400x0/filters:quality(85)/8/b/b/8011085e71c24d40a7551349d1df1bb8.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les documentaires qui font du bien",Twist — Des âmes sœurs ? Pourquoi les animaux nous font du bien
+francetv://91452fea-8158-4a58-b75a-9061541479eb
+#EXTINF:-1 tvg-id="francetv-b8faf9c3-69d6-4859-ba54-31e96864aa11" tvg-logo="https://medias.france.tv/ByNER1HmSUh13bh3oobwwi-g3BM/400x533/filters:quality(85)/f/4/d/8a84d09587544c0bb956e90554c3dd4f.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les documentaires qui font du bien",ARTE Regards — Suisse : des citadins bénévoles dans les alpages
+francetv://b8faf9c3-69d6-4859-ba54-31e96864aa11
+#EXTINF:-1 tvg-id="francetv-a1714d81-d13d-4a62-8a1c-2c8624f7e11c" tvg-logo="https://medias.france.tv/oQ4J46kxyt57v4tuo5pPp5aqVjU/400x533/filters:quality(85)/d/4/o/phpat9o4d.png" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les documentaires qui font du bien",20h30 le vendredi — Jérôme, des rêves et des ailes
+francetv://a1714d81-d13d-4a62-8a1c-2c8624f7e11c
+#EXTINF:-1 tvg-id="francetv-b5b6611b-0181-467c-993f-cb554d90567b" tvg-logo="https://medias.france.tv/CCoM5dp93RefxbcDQGHe_wjmjtg/400x533/filters:quality(85)/6/g/r/php361rg6.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les documentaires qui font du bien",13h15, le samedi — Les accordéonistes
+francetv://b5b6611b-0181-467c-993f-cb554d90567b
+#EXTINF:-1 tvg-id="francetv-prog-documentaires_documentaires-societe_au-battement-pres" tvg-logo="https://medias.france.tv/s0CFkeXfe0lPd6J8Kcx6l1bO1sA/400x533/filters:quality(85)/h/2/e/phpzrge2h.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les documentaires qui font du bien",Du cœur au don d’organes
+francetv://program/documentaires_documentaires-societe_au-battement-pres
+#EXTINF:-1 tvg-id="francetv-354946c9-03fa-443e-a8b7-c2719bd097ca" tvg-logo="https://medias.france.tv/tU73Z6tsC2yT1Rjv_COulZWYHS4/400x533/filters:quality(85)/p/e/e/phpavmeep.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les documentaires qui font du bien",13h15, le samedi — La ferme de Charlotte
+francetv://354946c9-03fa-443e-a8b7-c2719bd097ca
+#EXTINF:-1 tvg-id="francetv-436b50b1-9e09-42d8-bb71-91291c1ce6ee" tvg-logo="https://medias.france.tv/3y8O9m_LwY0Sb8kvSEzlY_OukCQ/400x533/filters:quality(85)/2/5/c/phpu3pc52.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les documentaires qui font du bien",J'irai au bout de tes rêves — Avec Maëlle & Jean-Paul
+francetv://436b50b1-9e09-42d8-bb71-91291c1ce6ee
+#EXTINF:-1 tvg-id="francetv-1f36df4d-efa3-4df2-bd61-8dda3685fc43" tvg-logo="https://medias.france.tv/V-WI6m13X2quJ57xd2YT-TVmIfk/400x533/filters:quality(85)/o/q/g/phpntngqo.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les documentaires qui font du bien",Échappées belles — Le grand air du Cantal
+francetv://1f36df4d-efa3-4df2-bd61-8dda3685fc43
+#EXTINF:-1 tvg-id="francetv-15cd535f-ffaf-4066-80f3-aa52686cdf60" tvg-logo="https://medias.france.tv/Bsz4DBE046i2D5n2ZX8ElvR3plA/400x533/filters:quality(85)/c/2/0/f3c35ae9af554087827ef86743eec02c.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les documentaires qui font du bien",Amours trisomiques, l'amour des siens
+francetv://15cd535f-ffaf-4066-80f3-aa52686cdf60
+#EXTINF:-1 tvg-id="francetv-prog-documentaires_documentaires-environnement_la-magie-des-arbres" tvg-logo="https://medias.france.tv/BYq8Ss0iB2YM1o35-giSVUKcYwM/400x533/filters:quality(85)/2/h/6/phptd06h2.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les documentaires qui font du bien",La magie des arbres
+francetv://program/documentaires_documentaires-environnement_la-magie-des-arbres
+#EXTINF:-1 tvg-id="francetv-b2dd594b-0715-4d05-8bd2-e757dc3e1013" tvg-logo="https://medias.france.tv/KpkpxeIalVwm0rtz_u4Obv5Atcs/400x533/filters:quality(85)/2/4/2/2c0dcafc8fe94bc29a37cb912599f242.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les documentaires qui font du bien",L'amitié : de l'intégration sociale au bien-être mental
+francetv://b2dd594b-0715-4d05-8bd2-e757dc3e1013
+#EXTINF:-1 tvg-id="francetv-fc310b3f-1b7d-4414-a2c4-439194667852" tvg-logo="https://medias.france.tv/meYfvPcpNYW6mTxi1AVo5aM0Kb0/400x533/filters:quality(85)/2/f/8/cbd946e42d3b48e9a24dd7c0fbcf68f2.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",Les chats errants de Rome
+francetv://fc310b3f-1b7d-4414-a2c4-439194667852
+#EXTINF:-1 tvg-id="francetv-d6884a36-7540-40b8-b899-595a9ecc5719" tvg-logo="https://medias.france.tv/N1P8Lo83OIIrr12U1vG26THG2og/400x533/filters:quality(85)/w/u/t/php3dhtuw.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",Sur la piste du casoar
+francetv://d6884a36-7540-40b8-b899-595a9ecc5719
+#EXTINF:-1 tvg-id="francetv-prog-arte_la-vie-secrete-des-jardins-britanniques" tvg-logo="https://medias.france.tv/qP9b7_vj4Wkjns7xkp0VCkFSFkw/400x0/filters:quality(85)/7/a/f/ea2c53caf5624c53b484b1cbcea03fa7.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",La vie secrète des jardins britanniques
+francetv://program/arte_la-vie-secrete-des-jardins-britanniques
+#EXTINF:-1 tvg-id="francetv-prog-france-5_merveilles-de-la-vie-sous-marine" tvg-logo="https://medias.france.tv/qTM1Sy04o3-a7B75vy7APpSbbjc/400x0/filters:quality(85)/1/r/j/phpp3pjr1.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",Merveilles de la vie sous-marine
+francetv://program/france-5_merveilles-de-la-vie-sous-marine
+#EXTINF:-1 tvg-id="francetv-be2472db-d25a-4e95-9997-3c369b4512ba" tvg-logo="https://medias.france.tv/XecTZNUZcFCmHoRnM2jc2nsrzus/400x0/filters:quality(85)/5/f/c/5c91388eeaa94f5182b73d8dc273acf5.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",Le caniche
+francetv://be2472db-d25a-4e95-9997-3c369b4512ba
+#EXTINF:-1 tvg-id="francetv-prog-arte_la-fabuleuse-aventure-des-amphibiens" tvg-logo="https://medias.france.tv/tjJm4iyE61Ubkm63r8iFJxNHA0k/400x533/filters:quality(85)/7/l/x/phpxngxl7.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",La fabuleuse aventure des amphibiens
+francetv://program/arte_la-fabuleuse-aventure-des-amphibiens
+#EXTINF:-1 tvg-id="francetv-80dff93d-d043-4a92-a2bf-6400a25e61cb" tvg-logo="https://medias.france.tv/64fOOH-cTHr9XcDnFl7Kq4M2jlI/400x0/filters:quality(85)/c/4/1/98e160ebd9494d56b40594521fcb514c.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",360° Reportage — Le retour des loutres
+francetv://80dff93d-d043-4a92-a2bf-6400a25e61cb
+#EXTINF:-1 tvg-id="francetv-prog-tv5-monde_histoires-de-chiens-suisses" tvg-logo="https://medias.france.tv/uO_UpdEGoMs10UgYrTCB2boozrE/400x0/filters:quality(85)/1/5/c/8e8398a5acd640ffae8efb7598e91c51.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",Histoires de chiens suisses
+francetv://program/tv5-monde_histoires-de-chiens-suisses
+#EXTINF:-1 tvg-id="francetv-4c4e0b62-1cb0-4213-9102-0cd6330d1400" tvg-logo="https://medias.france.tv/1X6P_aLQG5xhK3vI4-23lDrkjaQ/400x0/filters:quality(85)/d/3/5/09a24b7663844819880a70b5f445253d.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",Scandinavie : le retour des renards polaires
+francetv://4c4e0b62-1cb0-4213-9102-0cd6330d1400
+#EXTINF:-1 tvg-id="francetv-98bc1bdd-27cd-4ec0-8ff8-6e628c78d2ad" tvg-logo="https://medias.france.tv/k2sQmY0doir2AQOyrgHmDmB3Iqc/400x533/filters:quality(85)/a/1/f/0a30d876128f4bc780bc663964257f1a.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",Profession guide animalier
+francetv://98bc1bdd-27cd-4ec0-8ff8-6e628c78d2ad
+#EXTINF:-1 tvg-id="francetv-cedc74be-9304-4f82-ab65-3dded5faa99d" tvg-logo="https://medias.france.tv/Sx289xjt2FRbbeVeJsdwI-BySJA/400x533/filters:quality(85)/6/e/b/22385e697c3c44cdb20c25abb5bc4be6.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",Transylvanie, un bestiaire fantastique
+francetv://cedc74be-9304-4f82-ab65-3dded5faa99d
+#EXTINF:-1 tvg-id="francetv-0ce374b5-c6f5-4afd-89bf-c35b1469896a" tvg-logo="https://medias.france.tv/5xml5p9B8PKp3PycLbtDHlnAvLI/400x0/filters:quality(85)/b/1/8/bc4e926d91b548aca5e6de0da67aa81b.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",Chroniques de l'arbre mort
+francetv://0ce374b5-c6f5-4afd-89bf-c35b1469896a
+#EXTINF:-1 tvg-id="francetv-41af0b69-e45f-4cb3-a3c0-665fbd21d8ea" tvg-logo="https://medias.france.tv/wJuBfumYwLYwoOZZzoWtt2xKI98/400x0/filters:quality(85)/2/e/d/774af3d3a742468c98cfac140f463de2.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",Dans le sanctuaire des îles Galápagos
+francetv://41af0b69-e45f-4cb3-a3c0-665fbd21d8ea
+#EXTINF:-1 tvg-id="francetv-d08aaa0f-6beb-4fe9-a948-5e25a0d2d6b0" tvg-logo="https://medias.france.tv/UQqOK-nzEJEpEBEQwRi3RG6lZL0/400x533/filters:quality(85)/3/2/7/576e82b54dd945c5b83080acf9906723.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",Costa Rica, le royaume des colibris
+francetv://d08aaa0f-6beb-4fe9-a948-5e25a0d2d6b0
+#EXTINF:-1 tvg-id="francetv-45c5f993-653f-4035-8ee2-04ebe2563445" tvg-logo="https://medias.france.tv/VspG3e3SEqgpgrnfYqEBWTeiTSM/400x0/filters:quality(85)/p/5/y/phpcgiy5p.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",20h30 le vendredi — Le fantôme du Mercantour
+francetv://45c5f993-653f-4035-8ee2-04ebe2563445
+#EXTINF:-1 tvg-id="francetv-65238a3b-4e87-445c-b7a3-02a7ef6e9c2f" tvg-logo="https://medias.france.tv/FIr8-BR1O5_LBh63O-6CEUyr4Tc/400x0/filters:quality(85)/9/7/f/2a607e43e8fe45beb8ef5de672b1bf79.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",Inde : Le monde merveilleux des grenouilles
+francetv://65238a3b-4e87-445c-b7a3-02a7ef6e9c2f
+#EXTINF:-1 tvg-id="francetv-prog-documentaires_le-brame-du-cerf" tvg-logo="https://medias.france.tv/yDHogSgd9lJY-KUtviEEnCZa5lA/400x0/filters:quality(85)/r/t/t/phpkhgttr.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",Le brame du cerf
+francetv://program/documentaires_le-brame-du-cerf
+#EXTINF:-1 tvg-id="francetv-prog-arte_a-la-reconquete-des-rocheuses" tvg-logo="https://medias.france.tv/f1jfX_5z7Bt2__USSELVu2Hh9p0/400x0/filters:quality(85)/3/2/3/201b3134f9fe44ffa74b90f97d40e323.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",À la reconquête des Rocheuses
+francetv://program/arte_a-la-reconquete-des-rocheuses
+#EXTINF:-1 tvg-id="francetv-prog-france-5_sur-la-piste-des-chiens-sauvages-d-afrique" tvg-logo="https://medias.france.tv/uMJ-uwIFz3QhUkogbkyjeSjbA0E/400x0/filters:quality(85)/h/4/i/phpphji4h.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",Sur la piste des chiens sauvages d'Afrique
+francetv://program/france-5_sur-la-piste-des-chiens-sauvages-d-afrique
+#EXTINF:-1 tvg-id="francetv-2571c6d2-1796-4a6e-abf9-433fbb88e9fb" tvg-logo="https://medias.france.tv/7bFyj8phHRF93L5LJr1sB0dIC4U/400x533/filters:quality(85)/p/p/a/phpptwapp.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",La forêt des lynx
+francetv://2571c6d2-1796-4a6e-abf9-433fbb88e9fb
+#EXTINF:-1 tvg-id="francetv-9f8fc06c-ff4c-4d48-8c7e-2b921cfd4d31" tvg-logo="https://medias.france.tv/LweqT8PppVmWylVbWb0mXLzv4jk/400x0/filters:quality(85)/3/2/9/6f905cba717b4f3795b9218e6e1f3923.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",Merveilles de la nature — Yakushima, la forêt enchantée
+francetv://9f8fc06c-ff4c-4d48-8c7e-2b921cfd4d31
+#EXTINF:-1 tvg-id="francetv-75221bc5-4868-4b60-9ddd-867e31bd6503" tvg-logo="https://medias.france.tv/oPePWvy452q05aSitg2rIMc0s94/400x533/filters:quality(85)/1/6/0/2c7448fd0ee142878f23fd4badd29061.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",Méduses : Les souveraines des océans
+francetv://75221bc5-4868-4b60-9ddd-867e31bd6503
+#EXTINF:-1 tvg-id="francetv-prog-documentaires_les-mondes-minuscules" tvg-logo="https://medias.france.tv/7MjgOswml7AfWuUZwjL6YCyOuNs/400x0/filters:quality(85)/n/g/x/phplrjxgn.png" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",Les Mondes Minuscules
+francetv://program/documentaires_les-mondes-minuscules
+#EXTINF:-1 tvg-id="francetv-897c3ff5-84d0-4b95-ae3c-ac5d566f0b41" tvg-logo="https://medias.france.tv/XJzczi_AozmNaBM87zyK878GENs/400x533/filters:quality(85)/v/f/9/phpuls9fv.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",13h15, le samedi — Gardien du monde sauvage
+francetv://897c3ff5-84d0-4b95-ae3c-ac5d566f0b41
+#EXTINF:-1 tvg-id="francetv-0a2c73e3-dbb7-4888-b1ad-daa3c53c7980" tvg-logo="https://medias.france.tv/P3P_jY0QjskNcri6yjSxigo74_I/400x533/filters:quality(85)/a/9/5/ceb6c1207f16473ebce9c21c5f5fe59a.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",Hokkaïdo, le pôle japonais
+francetv://0a2c73e3-dbb7-4888-b1ad-daa3c53c7980
+#EXTINF:-1 tvg-id="francetv-48dfe593-8879-45ed-94b2-3f4b7ae24a31" tvg-logo="https://medias.france.tv/1qRBhkNdlInuQ8f2eme-lXtbpyg/400x0/filters:quality(85)/c/3/c/c99018856d1c4cc895f5476fa4e25c3c.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",L'année de l'ours
+francetv://48dfe593-8879-45ed-94b2-3f4b7ae24a31
+#EXTINF:-1 tvg-id="francetv-1c4166fb-a4a0-4313-8b51-fc94a3fe9361" tvg-logo="https://medias.france.tv/-HX2ZFvbD-aV8pyTrXLQCWrjPwg/400x533/filters:quality(85)/d/z/f/phpz7nfzd.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",Les abeilles, sentinelles de la planète
+francetv://1c4166fb-a4a0-4313-8b51-fc94a3fe9361
+#EXTINF:-1 tvg-id="francetv-560e7539-dc62-4846-be55-24e2b42a8753" tvg-logo="https://medias.france.tv/hYujOK_s8fUyTYcBylTn0Tuqr6I/400x0/filters:quality(85)/c/e/b/4c0fbed38600417e9ce3d33fa5f0cbec.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",Super poulet
+francetv://560e7539-dc62-4846-be55-24e2b42a8753
+#EXTINF:-1 tvg-id="francetv-prog-france-3_bourgogne-franche-comte_en-terre-animale" tvg-logo="https://medias.france.tv/4zZGFViEdd3eSZmvz2PqsYdhBFs/400x0/filters:quality(85)/u/4/z/phpwilz4u.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",En terre animale
+francetv://program/france-3_bourgogne-franche-comte_en-terre-animale
+#EXTINF:-1 tvg-id="francetv-a1aa73a6-235e-4f5a-8730-20a26a1fc42d" tvg-logo="https://medias.france.tv/xabnX5FFJgGMiPn7VcbTstJhMTs/400x533/filters:quality(85)/d/2/2/323f179365a748e6bebeac450d0ef22d.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",Escargots : Le grand voyage du petit-gris
+francetv://a1aa73a6-235e-4f5a-8730-20a26a1fc42d
+#EXTINF:-1 tvg-id="francetv-2527c4b2-e280-4312-af5e-1b14cab93e14" tvg-logo="https://medias.france.tv/VnU629qflihSHYRrzJ2xs3OiEiI/400x533/filters:quality(85)/9/9/4/023373f737d543b3b674fd3236ea0499.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",Corbeaux & corneilles : la nature nous observe !
+francetv://2527c4b2-e280-4312-af5e-1b14cab93e14
+#EXTINF:-1 tvg-id="francetv-1bcafb5f-4119-44b4-a307-57a40448b2d1" tvg-logo="https://medias.france.tv/QB_ff9DtuhqE_PnRXN_xsGEMNSo/400x533/filters:quality(85)/8/9/9/c0451fde80f04732883d364fc8c3a998.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Au cœur du monde animal",Chili, les messagers invisibles du désert d'Atacama
+francetv://1bcafb5f-4119-44b4-a307-57a40448b2d1
 #EXTINF:-1 tvg-id="francetv-70721363-645a-4b07-b4af-9b40452afa2c" tvg-logo="https://medias.france.tv/0u8McyTGI_OEGrG9qwfxGbWHpZY/400x533/filters:quality(85)/0/2/6/9cf156478e0c41c79d3b8b18412fe620.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Une fenêtre sur le monde et la société",Twist — Slow down : comment vivre sans stress ?
 francetv://70721363-645a-4b07-b4af-9b40452afa2c
 #EXTINF:-1 tvg-id="francetv-prog-france-5_la-tragedie-du-sang-contamine" tvg-logo="https://medias.france.tv/RWNVftv3NuxswbUgAhtp2dm4_qg/400x0/filters:quality(85)/j/i/d/phpfmrdij.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Une fenêtre sur le monde et la société",La tragédie du sang contaminé
@@ -2417,54 +2503,6 @@ francetv://cdd4272e-d93a-11ed-8028-51666bb397a4
 francetv://4ef2525c-dbbc-11ee-8d7c-a32b834a1ddb
 #EXTINF:-1 tvg-id="francetv-fb9b2196-f7fb-4bf0-a24e-e69e2cd1f817" tvg-logo="https://medias.france.tv/VVCQLznjDF9Loi2nkEbxkIJIHr4/400x0/filters:quality(85)/z/x/x/php7cexxz.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Dans l'œil du photographe",Littoral — Photographes du bout d'un monde
 francetv://fb9b2196-f7fb-4bf0-a24e-e69e2cd1f817
-#EXTINF:-1 tvg-id="francetv-6fd3b540-61ae-4274-8507-ed688e1fc2b3" tvg-logo="https://medias.france.tv/4eDmBURfUAjENaVns__Sz6aD2AE/400x0/filters:quality(85)/5/9/b/5faac79851214f0496fad84c341e3b95.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Surprenante nature !",Les herbiers marins - Précieuses sources de vie
-francetv://6fd3b540-61ae-4274-8507-ed688e1fc2b3
-#EXTINF:-1 tvg-id="francetv-a478196c-411c-4369-ba39-a922867ce248" tvg-logo="https://medias.france.tv/BkYedewRAi0zaDgTStAuPYSC8AI/400x0/filters:quality(85)/l/c/h/php2rahcl.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Surprenante nature !",Voir l'automne, une saison en France
-francetv://a478196c-411c-4369-ba39-a922867ce248
-#EXTINF:-1 tvg-id="francetv-prog-tv5-monde_nature-en-symbiose" tvg-logo="https://medias.france.tv/hTOV0JTdmR-BsMg8Bjj6FWq76yk/400x0/filters:quality(85)/9/6/1/fd906619727f46778232278aa4aa9169.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Surprenante nature !",Nature en symbiose
-francetv://program/tv5-monde_nature-en-symbiose
-#EXTINF:-1 tvg-id="francetv-4e438ca2-3c29-4ae4-beb6-94111661238c" tvg-logo="https://medias.france.tv/gxy-jVlNZM2unxcxpfOfHCVNYtk/400x0/filters:quality(85)/c/8/6/466344c5a61c4a4baf642e8aaf04868c.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Surprenante nature !",Déserts de pierre, oasis de vie sauvage
-francetv://4e438ca2-3c29-4ae4-beb6-94111661238c
-#EXTINF:-1 tvg-id="francetv-9199d413-2fc5-4123-948a-b80646db198c" tvg-logo="https://medias.france.tv/sh93yiygj5kCqK0Q3DS8TqUc1i0/400x0/filters:quality(85)/0/0/a/54c909c4f46d44949fbbf83d25b89a00.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Surprenante nature !",13h15, le samedi — Le retour des castors
-francetv://9199d413-2fc5-4123-948a-b80646db198c
-#EXTINF:-1 tvg-id="francetv-4ef0d5cf-84f5-4ad8-baac-4a2dd8de8f97" tvg-logo="https://medias.france.tv/gcv7iyznNX2oDNCpvuVmnmWfXZE/400x0/filters:quality(85)/1/c/6/6fabdba91aa744a08e85b0faef1d76c1.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Surprenante nature !",La créativité animale en question
-francetv://4ef0d5cf-84f5-4ad8-baac-4a2dd8de8f97
-#EXTINF:-1 tvg-id="francetv-05d92ced-337e-4bf3-a4c0-6dd2da6145d6" tvg-logo="https://medias.france.tv/YGIhCd14bAgfVTconB2ox3I1kJI/400x0/filters:quality(85)/9/5/d/bcd21a020899451aa3fcdd8e827f4d59.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Surprenante nature !",Au royaume des champignons
-francetv://05d92ced-337e-4bf3-a4c0-6dd2da6145d6
-#EXTINF:-1 tvg-id="francetv-prog-arte_merveilles-de-la-nature" tvg-logo="https://medias.france.tv/cBEXMQbafPJWBMopKkKjFVd4ySk/400x0/filters:quality(85)/4/3/4/158facafe9a74d4187c8f07ce67c9434.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Surprenante nature !",Merveilles de la nature
-francetv://program/arte_merveilles-de-la-nature
-#EXTINF:-1 tvg-id="francetv-prog-documentaires_les-mondes-minuscules" tvg-logo="https://medias.france.tv/7MjgOswml7AfWuUZwjL6YCyOuNs/400x0/filters:quality(85)/n/g/x/phplrjxgn.png" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Surprenante nature !",Les Mondes Minuscules
-francetv://program/documentaires_les-mondes-minuscules
-#EXTINF:-1 tvg-id="francetv-0a2c73e3-dbb7-4888-b1ad-daa3c53c7980" tvg-logo="https://medias.france.tv/P3P_jY0QjskNcri6yjSxigo74_I/400x533/filters:quality(85)/a/9/5/ceb6c1207f16473ebce9c21c5f5fe59a.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Surprenante nature !",Hokkaïdo, le pôle japonais
-francetv://0a2c73e3-dbb7-4888-b1ad-daa3c53c7980
-#EXTINF:-1 tvg-id="francetv-1c4166fb-a4a0-4313-8b51-fc94a3fe9361" tvg-logo="https://medias.france.tv/-HX2ZFvbD-aV8pyTrXLQCWrjPwg/400x533/filters:quality(85)/d/z/f/phpz7nfzd.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Surprenante nature !",Les abeilles, sentinelles de la planète
-francetv://1c4166fb-a4a0-4313-8b51-fc94a3fe9361
-#EXTINF:-1 tvg-id="francetv-897c3ff5-84d0-4b95-ae3c-ac5d566f0b41" tvg-logo="https://medias.france.tv/XJzczi_AozmNaBM87zyK878GENs/400x533/filters:quality(85)/v/f/9/phpuls9fv.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Surprenante nature !",13h15, le samedi — Gardien du monde sauvage
-francetv://897c3ff5-84d0-4b95-ae3c-ac5d566f0b41
-#EXTINF:-1 tvg-id="francetv-5bd87213-36f5-41dc-bae1-8ab0b9686156" tvg-logo="https://medias.france.tv/qm-J5Ml-AVEWbmL_EEaId3rwIkw/400x0/filters:quality(85)/7/b/8/53e62b5bce354e69bce636b4b850b8b7.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Surprenante nature !",L'océan vu du coeur
-francetv://5bd87213-36f5-41dc-bae1-8ab0b9686156
-#EXTINF:-1 tvg-id="francetv-560e7539-dc62-4846-be55-24e2b42a8753" tvg-logo="https://medias.france.tv/hYujOK_s8fUyTYcBylTn0Tuqr6I/400x0/filters:quality(85)/c/e/b/4c0fbed38600417e9ce3d33fa5f0cbec.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Surprenante nature !",Super poulet
-francetv://560e7539-dc62-4846-be55-24e2b42a8753
-#EXTINF:-1 tvg-id="francetv-ac9e9289-682a-4711-9c37-ecb9e14c6393" tvg-logo="https://medias.france.tv/IdhQMQFLQf4fh4LvXuSCHbRGqgc/400x0/filters:quality(85)/6/2/0/9937f668713c4489a2bf82106a965026.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Surprenante nature !",Marmottes, la guerre des clans
-francetv://ac9e9289-682a-4711-9c37-ecb9e14c6393
-#EXTINF:-1 tvg-id="francetv-9926dcf8-4554-409e-994b-fc7959a176f1" tvg-logo="https://medias.france.tv/6EI1fGnE4CVJYSOekM3o_jsbcIw/400x0/filters:quality(85)/6/6/5/a4e8c4fced194ec5aa76717f45090566.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Surprenante nature !",Des prairies sous-marines pour les lamantins
-francetv://9926dcf8-4554-409e-994b-fc7959a176f1
-#EXTINF:-1 tvg-id="francetv-ae0872b1-47a7-463b-bab9-fd6a6cce6d92" tvg-logo="https://medias.france.tv/qY7Og3v_XZNaQ3geLqRs2MVXUv4/400x533/filters:quality(85)/e/8/6/683e7301a9f94e0c9159f4f36146468e.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Surprenante nature !",Les chiens peuvent-ils parler ?
-francetv://ae0872b1-47a7-463b-bab9-fd6a6cce6d92
-#EXTINF:-1 tvg-id="francetv-41af0b69-e45f-4cb3-a3c0-665fbd21d8ea" tvg-logo="https://medias.france.tv/wJuBfumYwLYwoOZZzoWtt2xKI98/400x0/filters:quality(85)/2/e/d/774af3d3a742468c98cfac140f463de2.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Surprenante nature !",Dans le sanctuaire des îles Galápagos
-francetv://41af0b69-e45f-4cb3-a3c0-665fbd21d8ea
-#EXTINF:-1 tvg-id="francetv-af7b4f3a-0a14-423d-891c-e6e61fee04ab" tvg-logo="https://medias.france.tv/loOzeH6zAHznFGL-yODL2HgfHCA/400x0/filters:quality(85)/d/f/1/phpqbu1fd.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Surprenante nature !",Thalassa, aventures extrêmes — Brésil, au rythme de l'océan
-francetv://af7b4f3a-0a14-423d-891c-e6e61fee04ab
-#EXTINF:-1 tvg-id="francetv-406f08ce-a94d-41ea-b630-d7283a51c9bd" tvg-logo="https://medias.france.tv/hFqWfJ-iDlsSkvoJFYQ_-1zeD7k/400x533/filters:quality(85)/l/2/q/phpxstq2l.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Surprenante nature !",La France en Vrai - Pays de la Loire — Les sentinelles de la Loire
-francetv://406f08ce-a94d-41ea-b630-d7283a51c9bd
-#EXTINF:-1 tvg-id="francetv-f1b75c76-0a87-473d-b1a2-191051579a29" tvg-logo="https://medias.france.tv/7ZoTcQS19ANq11fbfxNb6ccA5hg/400x533/filters:quality(85)/m/z/s/phpaqcszm.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Surprenante nature !",Thalassa, aventures extrêmes — Bahamas, le royaume des requins
-francetv://f1b75c76-0a87-473d-b1a2-191051579a29
-#EXTINF:-1 tvg-id="francetv-9ba09550-645b-4ac5-9200-916b06f1ba89" tvg-logo="https://medias.france.tv/Wq8jF_cDyf75HINL3Rt2rv_IlTQ/400x0/filters:quality(85)/e/c/1/64338f17d15348b78a2c41c1822bd1ce.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Surprenante nature !",Botswana, vivre avec les lions
-francetv://9ba09550-645b-4ac5-9200-916b06f1ba89
-#EXTINF:-1 tvg-id="francetv-75221bc5-4868-4b60-9ddd-867e31bd6503" tvg-logo="https://medias.france.tv/oPePWvy452q05aSitg2rIMc0s94/400x533/filters:quality(85)/1/6/0/2c7448fd0ee142878f23fd4badd29061.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Surprenante nature !",Méduses : Les souveraines des océans
-francetv://75221bc5-4868-4b60-9ddd-867e31bd6503
-#EXTINF:-1 tvg-id="francetv-1e3ddfec-8469-4c4b-80c3-40d978f6bcba" tvg-logo="https://medias.france.tv/OkUVoL4vD8hzO6I73Tm7emicRSk/400x0/filters:quality(85)/k/j/v/php4zkvjk.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Surprenante nature !",Thalassa, aventures extrêmes — Patagonie, sur la route des baleines
-francetv://1e3ddfec-8469-4c4b-80c3-40d978f6bcba
 #EXTINF:-1 tvg-id="francetv-073150a9-4b86-4ff4-98e5-8c65dc0b1c8d" tvg-logo="https://medias.france.tv/_4ZSrkiSFWQUgyFxCSub4Le1kVo/400x0/filters:quality(85)/6/c/3/9cad87d4baee47a88cfe163d1e3fa3c6.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Le fil de l'Histoire",La case du siècle — La grippe espagnole, la grande tueuse
 francetv://073150a9-4b86-4ff4-98e5-8c65dc0b1c8d
 #EXTINF:-1 tvg-id="francetv-prog-france-3_verdun-300-jours-300-nuits" tvg-logo="https://medias.france.tv/Btz_XeS3ToPl1M6bnwT3PPp3FtU/400x533/filters:quality(85)/7/w/g/phptdvgw7.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Le fil de l'Histoire",Verdun : 300 jours, 300 nuits
@@ -2749,6 +2787,8 @@ francetv://program/france-2_13h15-le-samedi
 francetv://program/france-2_13h15-le-dimanche
 #EXTINF:-1 tvg-id="francetv-prog-films_films-drame_l-amour-ouf" tvg-logo="https://medias.france.tv/9kq6FDV1Ju95e6qHb8uFLDb35X0/1600x1200/filters:quality(85)/x/v/t/phplbjtvx.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - La sélection cinéma",L'amour ouf
 francetv://program/films_films-drame_l-amour-ouf
+#EXTINF:-1 tvg-id="francetv-3875d86f-aeca-40bb-9124-ff1293a76c76" tvg-logo="https://medias.france.tv/sja2OtCQigjywARfpXcokZu329s/400x0/filters:quality(85)/7/a/3/68a04f88a1b94104b65d95c9261673a7.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - La sélection cinéma",Dans la brume
+francetv://3875d86f-aeca-40bb-9124-ff1293a76c76
 #EXTINF:-1 tvg-id="francetv-a318e39e-f541-4ba6-8f0f-424f535cd7b5" tvg-logo="https://medias.france.tv/8Qwb5lijNOMwKr7dB3fi4Myk1To/1600x1200/filters:quality(85)/w/u/8/phpyig8uw.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - La sélection cinéma",Mères et filles
 francetv://a318e39e-f541-4ba6-8f0f-424f535cd7b5
 #EXTINF:-1 tvg-id="francetv-d1e69f6f-b0ca-4f7e-a0ec-a4ff699d7bf7" tvg-logo="https://medias.france.tv/SHjhx2WB7bu8N7w_wYybjzF5gjQ/1600x1200/filters:quality(85)/y/w/i/phpoaxiwy.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - La sélection cinéma",Le Consentement
@@ -2805,6 +2845,8 @@ francetv://a318e39e-f541-4ba6-8f0f-424f535cd7b5
 francetv://program/films_films-drame_l-amour-ouf
 #EXTINF:-1 tvg-id="francetv-cd5dfd32-fbc4-4595-b3c4-6693bd3c8a49" tvg-logo="https://medias.france.tv/FHMahcNcxdJ-tc6cnWB-OgQeEHM/400x533/filters:quality(85)/7/7/2/c28f21f54d474d25a49eff254b53d277.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Casting 5 étoiles",Pris de court
 francetv://cd5dfd32-fbc4-4595-b3c4-6693bd3c8a49
+#EXTINF:-1 tvg-id="francetv-3875d86f-aeca-40bb-9124-ff1293a76c76" tvg-logo="https://medias.france.tv/sja2OtCQigjywARfpXcokZu329s/400x0/filters:quality(85)/7/a/3/68a04f88a1b94104b65d95c9261673a7.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Casting 5 étoiles",Dans la brume
+francetv://3875d86f-aeca-40bb-9124-ff1293a76c76
 #EXTINF:-1 tvg-id="francetv-3c68193b-b61f-418c-b826-27a6d06258f3" tvg-logo="https://medias.france.tv/1J5vCDtkKDB9RQRojdFo6oi_Kto/400x0/filters:quality(85)/3/8/a/93b0e3aa8c61472aab83f35e976a1a83.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Casting 5 étoiles",Un amour impossible
 francetv://3c68193b-b61f-418c-b826-27a6d06258f3
 #EXTINF:-1 tvg-id="francetv-a3091f08-0447-40f3-92fb-9808452c438d" tvg-logo="https://medias.france.tv/xtgOEm9Vaskhdbg0bEtHEI5xEbU/400x0/filters:quality(85)/y/d/e/phpmqbedy.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Casting 5 étoiles",Sur la route de Madison
@@ -2839,6 +2881,8 @@ francetv://424d2ce2-66b3-4264-83f0-3bca0ba8461f
 francetv://7f780118-7804-4f25-b059-d8d34364d720
 #EXTINF:-1 tvg-id="francetv-3f99adfe-936b-4097-b409-f4a018bbe16c" tvg-logo="https://medias.france.tv/X0glfnjyZbv59uybWtdLzHwe4ag/400x0/filters:quality(85)/1/4/1/ba4a21bba47f4cf3909cc012ab8ff141.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Casting 5 étoiles",La clef
 francetv://3f99adfe-936b-4097-b409-f4a018bbe16c
+#EXTINF:-1 tvg-id="francetv-b163ef63-1bb2-445c-98aa-54207518c927" tvg-logo="https://medias.france.tv/TMfnvVn7NjmjOsyXZPXwUdMMqlQ/400x0/filters:quality(85)/0/4/e/b9e3bdd34fea45d0a1db48fd0f5a8e40.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Des films couronnés de succès",L'Enfant d'en haut
+francetv://b163ef63-1bb2-445c-98aa-54207518c927
 #EXTINF:-1 tvg-id="francetv-3056ab29-86e7-42b7-87b0-e48747e6f87e" tvg-logo="https://medias.france.tv/IpTDWuQ-2RJGpSdYAChkZxMc7OU/400x533/filters:quality(85)/0/f/1/a61b47dabaeb4287a27acf023cefb1f0.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Des films couronnés de succès",Flow
 francetv://3056ab29-86e7-42b7-87b0-e48747e6f87e
 #EXTINF:-1 tvg-id="francetv-56bf8aed-bbbd-49e8-a6cc-03a441d36191" tvg-logo="https://medias.france.tv/yZhwuPy4MWwb2Eq260Pmuz8nQRo/400x0/filters:quality(85)/a/4/2/24a8cf8a3a8a45f4ae83acdd6623f24a.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Des films couronnés de succès",La Prière
@@ -3015,6 +3059,8 @@ francetv://0c94cad7-0c9a-4a34-bab2-8778daba95b7
 francetv://e0a9d8f6-fcbb-4b29-86de-8a87d387b67a
 #EXTINF:-1 tvg-id="francetv-34e2ffa9-cce5-4230-af53-43f2c694b5c9" tvg-logo="https://medias.france.tv/FqbGOP4lDDax_2632Wxh4pT1x1Y/400x0/filters:quality(85)/s/y/p/phpg7upys.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Des films qui remuent",The Apprentice
 francetv://34e2ffa9-cce5-4230-af53-43f2c694b5c9
+#EXTINF:-1 tvg-id="francetv-b163ef63-1bb2-445c-98aa-54207518c927" tvg-logo="https://medias.france.tv/TMfnvVn7NjmjOsyXZPXwUdMMqlQ/400x0/filters:quality(85)/0/4/e/b9e3bdd34fea45d0a1db48fd0f5a8e40.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Des films qui remuent",L'Enfant d'en haut
+francetv://b163ef63-1bb2-445c-98aa-54207518c927
 #EXTINF:-1 tvg-id="francetv-4669fa28-a080-412c-88f5-3f9218735cea" tvg-logo="https://medias.france.tv/RzV3v8J4MeJxmjeW2iQabwGacJ8/400x0/filters:quality(85)/y/p/f/phpdjofpy.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Des films qui remuent",How to Have Sex
 francetv://4669fa28-a080-412c-88f5-3f9218735cea
 #EXTINF:-1 tvg-id="francetv-f89c850f-ad63-4392-8706-bb63828cdc8d" tvg-logo="https://medias.france.tv/LMu5h1HPO0V2CuxoSUMATVdNxwM/400x0/filters:quality(85)/c/a/3/0f0fed9cb6d04b9fa3f1f78a2b21c3ac.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Des films qui remuent",Le bal des folles
@@ -3053,6 +3099,8 @@ francetv://e992b450-bd12-4c5f-be25-e481fb7d1bef
 francetv://7799cb1d-ae4b-4f32-a9d5-479ebb440382
 #EXTINF:-1 tvg-id="francetv-1b40b227-557b-427f-8745-7347f5197d51" tvg-logo="https://medias.france.tv/FrwVd3iWlKv5nkcGZ4kPjaSxoO8/400x0/filters:quality(85)/c/4/6/b609588d48b24fbf9f59a5142202c64c.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Attention, films sous tension !",La Nuit venue
 francetv://1b40b227-557b-427f-8745-7347f5197d51
+#EXTINF:-1 tvg-id="francetv-3875d86f-aeca-40bb-9124-ff1293a76c76" tvg-logo="https://medias.france.tv/sja2OtCQigjywARfpXcokZu329s/400x0/filters:quality(85)/7/a/3/68a04f88a1b94104b65d95c9261673a7.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Attention, films sous tension !",Dans la brume
+francetv://3875d86f-aeca-40bb-9124-ff1293a76c76
 #EXTINF:-1 tvg-id="francetv-d08311d0-c720-4fe9-9ee8-30928689fbc0" tvg-logo="https://medias.france.tv/fbFtvsXc0OgD_tTCbZX5BcaZXP8/400x0/filters:quality(85)/5/a/7/7197558cbc8a4a65abdb6e4c447927a5.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Attention, films sous tension !",Coup de chaud
 francetv://d08311d0-c720-4fe9-9ee8-30928689fbc0
 #EXTINF:-1 tvg-id="francetv-afc92f7f-c5ec-44d9-b4a0-85b319edd326" tvg-logo="https://medias.france.tv/ckRFCVDdHQD4l56ukFVqMLQzk5s/400x0/filters:quality(85)/0/4/e/ed7a35b725a44175a8e933e7abe1fe40.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Attention, films sous tension !",Dark Water
@@ -5617,12 +5665,12 @@ francetv://program/enfants_six-huit-ans_la-cuisine-de-willy
 francetv://program/france-4_les-dalton
 #EXTINF:-1 tvg-id="francetv-prog-enfants_six-huit-ans_jean-michel-super-caribou" tvg-logo="https://medias.france.tv/Eep4H0rNAd9FNIlyQG8WgQGVR-E/400x533/filters:quality(85)/g/x/k/phpcdykxg.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Enfants - Comédie",Jean-Michel, super caribou
 francetv://program/enfants_six-huit-ans_jean-michel-super-caribou
+#EXTINF:-1 tvg-id="francetv-prog-enfants_trois-cinq-ans_bebes-lemmings" tvg-logo="https://medias.france.tv/060OFUDRN1QLxkfuUxtk0qD3bG8/400x0/filters:quality(85)/n/s/4/php8ln4sn.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Enfants - Comédie",Bébés Lemmings
+francetv://program/enfants_trois-cinq-ans_bebes-lemmings
 #EXTINF:-1 tvg-id="francetv-prog-france-3_grizzy-et-les-lemmings" tvg-logo="https://medias.france.tv/_J-ARh_Axg1gj3pf9b77m2Fpayk/400x533/filters:quality(85)/j/q/e/phpe3teqj.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Enfants - Comédie",Grizzy et les lemmings
 francetv://program/france-3_grizzy-et-les-lemmings
 #EXTINF:-1 tvg-id="francetv-prog-enfants_six-huit-ans_la-famille-weasy" tvg-logo="https://medias.france.tv/CPtLH5N4F9x7lqtVeqayXjWxSsU/1600x1200/filters:quality(85)/z/e/v/phpigkvez.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Enfants - Comédie",La famille Weasy
 francetv://program/enfants_six-huit-ans_la-famille-weasy
-#EXTINF:-1 tvg-id="francetv-prog-enfants_trois-cinq-ans_bebes-lemmings" tvg-logo="https://medias.france.tv/060OFUDRN1QLxkfuUxtk0qD3bG8/400x0/filters:quality(85)/n/s/4/php8ln4sn.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Enfants - Comédie",Bébés Lemmings
-francetv://program/enfants_trois-cinq-ans_bebes-lemmings
 #EXTINF:-1 tvg-id="francetv-prog-france-3_shaun-le-mouton" tvg-logo="https://medias.france.tv/vbppAKfpf1TtICsNS1VkXzPpcDw/400x0/filters:quality(85)/m/5/j/phpum2j5m.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Enfants - Comédie",Shaun le mouton
 francetv://program/france-3_shaun-le-mouton
 #EXTINF:-1 tvg-id="francetv-prog-france-4_copains-perdus" tvg-logo="https://medias.france.tv/cOPcX54TA-Y_mLH5VlVW0PfDoDI/400x0/filters:quality(85)/p/2/b/phppusb2p.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Enfants - Comédie",Copains Perdus
