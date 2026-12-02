@@ -1963,7 +1963,7 @@ https://video1.getstreamhosting.com:1936/8306/8306/playlist.m3u8
 #EXTINF:-1 tvg-id="AfrocultureTV.ci@SD" group-title="Culture - Documentaires",Afroculture TV
 https://streamtv.cmediahosthosting.net:3836/live/myafroculturelive.m3u8
 #EXTINF:-1 tvg-id="BAMTV.be@SD" group-title="Culture - Documentaires",BAM-TV
-https://belafrikamediatv.vedge.infomaniak.com/livecast/ik:belafrikamediatv/manifest.m3u8
+https://bamlive.tv/hls/bamtv.m3u8
 #EXTINF:-1 tvg-id="JOSTVHD.cg@SD" group-title="Culture - Documentaires",JOS TV HD
 https://stream.berosat.live:19360/jos-tv-stream/jos-tv-stream.m3u8
 #EXTINF:-1 tvg-id="KajouTV.us@SD" group-title="Culture - Documentaires",Kajou TV (720p) [Not 24/7]
@@ -2103,7 +2103,7 @@ https://stream.hc2tv.bj/2/live/stream.m3u8
 #EXTINF:-1 tvg-id="IciRDI.ca@SD" group-title="Info - Info",ICI RDI (720p)
 https://rcavlive.akamaized.net/hls/live/704026/canrdi/master.m3u8
 #EXTINF:-1 tvg-id="ICONETV.bj@SD" group-title="Info - Info",ICONE TV
-https://lecteur.iconetv.bj/hls/stream.m3u8
+https://lecteur.iconetv.bj/hls/live/streamafrika.m3u8
 #EXTINF:-1 tvg-id="LaVoixduRoutierTV.bj@SD" group-title="Info - Info",La Voix du Routier TV
 https://webtv.lavoixduroutiertv.bj/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Medi1TVAfrique.ma@SD" group-title="Info - Info",Medi1TV Afrique (1080p)
@@ -8811,7 +8811,7 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/LcJCpc01pm6Q/M
 
 # === France TV backup (URLs alternatives — auto-multi-sources) ===
 #EXTINF:-1 tvg-id="TMC.fr@HD" group-title="France TV backup - Autres",TMC HD (1080p) [Geo-blocked] [iptv-org-fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/aDpyReMfkrG/ieVRJJf3Kae1oJNU.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/NZdF3bka5wD/AGGJ6ce1ngNst8sR.m3u8
 
 # === France TV backup (URLs alternatives — auto-multi-sources) ===
 #EXTINF:-1 tvg-id="France24.fr@French" group-title="France TV backup - Autres",France 24 (1080p) [iptv-org-fr]
@@ -8979,6 +8979,10 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/franc
 # === France TV backup (URLs alternatives — auto-multi-sources) ===
 #EXTINF:-1 tvg-id="France24.fr@French" group-title="France TV backup - Autres",France 24 (1080p) [iptv-org-fr]
 https://freem3u.xyz/api/live/play.m3u8?vid=10007
+
+# === Ajouts FR multi-sources : Documentaire ===
+#EXTINF:-1 tvg-id="ChineMerveille.cn@SD" group-title="Documentaire - Documentaires",Chine Merveille (1080p)
+https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8
 
 # ===== DOSSIERS MIX FR (import automatique de mixfr-dossiers.txt, ne pas editer ici) =====
 # --- dossier: Zone 18@ ---
