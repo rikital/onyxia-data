@@ -19131,6 +19131,8 @@ francetv://program/france-3_grantchester
 francetv://program/france-3_face-a-face
 #EXTINF:-1 tvg-id="francetv-prog-france-3_meurtres-a" tvg-logo="https://medias.france.tv/OGh5UX-rpdqLeliCRCxjbAYpiCU/400x533/filters:quality(85)/h/e/q/phpp0iqeh.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",Meurtres à...
 francetv://program/france-3_meurtres-a
+#EXTINF:-1 tvg-id="francetv-prog-france-3_auvergne-rhone-alpes_des-voix-dans-nos-tetes" tvg-logo="https://medias.france.tv/atba4OIJWZBcBkV7ecJQS7Ni_Po/400x533/filters:quality(85)/r/q/e/phpsyueqr.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",Des voix dans nos têtes
+francetv://program/france-3_auvergne-rhone-alpes_des-voix-dans-nos-tetes
 #EXTINF:-1 tvg-id="francetv-prog-france-3_bourgogne-franche-comte_a-vif-lutter-contre-les-violences-conjugales" tvg-logo="https://medias.france.tv/XcF4lzMWb3R4Bxo0_qMJVqDnbjc/400x533/filters:quality(85)/i/m/t/phpndutmi.png" tvg-country="FR" tvg-type="series" group-title="Replay France 3",À VIF ! dans l'urgence des Violences Intra-Familiales
 francetv://program/france-3_bourgogne-franche-comte_a-vif-lutter-contre-les-violences-conjugales
 #EXTINF:-1 tvg-id="francetv-prog-slash_filme-ton-quartier" tvg-logo="https://medias.france.tv/WGCoxiP4x5i7mOTRWvj_joipMR4/400x533/filters:quality(85)/w/2/j/php84ij2w.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",Filme ton quartier
@@ -19149,8 +19151,6 @@ francetv://4dadc8d4-4aea-420a-8952-42fd124f1302
 francetv://program/france-3_verdun-300-jours-300-nuits
 #EXTINF:-1 tvg-id="francetv-8b012b2b-3250-4c56-9a2a-9eebe1ceaf8f" tvg-logo="https://medias.france.tv/abpnqkquYuflO24DBPAUNGzfuAc/400x533/filters:quality(85)/v/s/z/phpz2dzsv.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",Ouragan Hugo, l'épreuve du vent
 francetv://8b012b2b-3250-4c56-9a2a-9eebe1ceaf8f
-#EXTINF:-1 tvg-id="francetv-prog-france-3_auvergne-rhone-alpes_des-voix-dans-nos-tetes" tvg-logo="https://medias.france.tv/atba4OIJWZBcBkV7ecJQS7Ni_Po/400x533/filters:quality(85)/r/q/e/phpsyueqr.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",Des voix dans nos têtes
-francetv://program/france-3_auvergne-rhone-alpes_des-voix-dans-nos-tetes
 #EXTINF:-1 tvg-id="francetv-prog-documentaires_documentaires-societe_cap-sur-l-elysee-la-serie-documentaire-sur-l-election-presidentielle" tvg-logo="https://medias.france.tv/DXAegfB_iu492zLvR225tOQZCJw/400x533/filters:quality(85)/n/d/k/phpbhpkdn.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",Cap sur l’Élysée
 francetv://program/documentaires_documentaires-societe_cap-sur-l-elysee-la-serie-documentaire-sur-l-election-presidentielle
 #EXTINF:-1 tvg-id="francetv-4aa68ca2-ffed-42f7-b43b-1b047f406714" tvg-logo="https://medias.france.tv/5RvsJxaJWofiRnx1izETWnHyf9Y/1600x1200/filters:quality(85)/o/m/o/phpcakomo.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",Fenua Vice
@@ -19719,8 +19719,12 @@ francetv://program/franceinfo_a-suivre-avec-claire-elisabeth-beaufort
 francetv://program/franceinfo_le-23h
 #EXTINF:-1 tvg-id="francetv-prog-franceinfo_l-heure-des-outre-mer" tvg-logo="https://medias.france.tv/tiOt_wYlt2KRrjsg0hTUudaesP0/400x0/filters:quality(85)/b/n/0/php0vh0nb.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",L'heure des Outre-mer
 francetv://program/franceinfo_l-heure-des-outre-mer
+#EXTINF:-1 tvg-id="francetv-cb2df7ea-ee5b-11f1-96f6-6dcd43e8ddfd" tvg-logo="https://medias.france.tv/WI8wHXhub3YU5vHiZQ38xp-UTyA/400x0/filters:quality(85)/8/9/e/81ecb443e5c14de7ba4bf73e24b84e98.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",Le JT en LSF — JT en LSF - 02/12/2026 Le fil info 14H
+francetv://cb2df7ea-ee5b-11f1-96f6-6dcd43e8ddfd
 #EXTINF:-1 tvg-id="francetv-eb69132c-ee3e-11f1-869f-957ddefc544d" tvg-logo="https://medias.france.tv/raukca_8E71eCDr4ZyQNzxIFWzE/400x0/filters:quality(85)/2/2/f/82d4de0b01974cd4bcf30adc5654df22.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",Le JT en LSF — JT en LSF - 02/12/2026 Le fil info 11H
 francetv://eb69132c-ee3e-11f1-869f-957ddefc544d
+#EXTINF:-1 tvg-id="francetv-91f00708-2470-4a1f-8f95-8509ef447ab0" tvg-logo="https://medias.france.tv/kZwCyvfdvHnY9WF7WzUQ2RbNRgI/400x0/filters:quality(85)/5/7/0/b24b7b158110494d8b7c34aa823f5075.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",Le fil info matin — Émission du mercredi 2 décembre 2026
+francetv://91f00708-2470-4a1f-8f95-8509ef447ab0
 #EXTINF:-1 tvg-id="francetv-6ec7dfe6-f60d-4ec8-8275-0eed2e07db38" tvg-logo="https://medias.france.tv/-z8vBOuiNmWikIDH4m1wONN_Zps/400x0/filters:quality(85)/9/9/1/65ada9455fdc40f49e91abf3a1b22199.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",L'info s'éclaire — Émission du mercredi 2 décembre 2026
 francetv://6ec7dfe6-f60d-4ec8-8275-0eed2e07db38
 #EXTINF:-1 tvg-id="francetv-c6e2e1d8-c02b-45a4-9fc9-7b4f9e51777d" tvg-logo="https://medias.france.tv/24XZ4Li6zJdYWUp6w2KAUjNu0rs/400x0/filters:quality(85)/9/3/6/6be1f48276724795af0512ad4667f639.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",La matinale info semaine — Émission du mercredi 2 décembre 2026
@@ -19755,10 +19759,6 @@ francetv://e91137ca-f5fa-4efb-a4c2-15dcae0e0c07
 francetv://19ed69a1-11c8-45ce-89da-4eef3cffdf92
 #EXTINF:-1 tvg-id="francetv-93359da3-3d9b-4e07-8bb5-0aa240eb3938" tvg-logo="https://medias.france.tv/rsjuRvxrVxOkJZeDeN_W-TwkJ-c/400x0/filters:quality(85)/4/5/d/ebb340388cbe457898f8d0af32d1dd54.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",Le 7.40 franceinfo
 francetv://93359da3-3d9b-4e07-8bb5-0aa240eb3938
-#EXTINF:-1 tvg-id="francetv-2782291c-974a-43b3-9380-76681e495d54" tvg-logo="https://medias.france.tv/dr3-zMkwypHE_1SaV3yed8eVTHE/400x0/filters:quality(85)/f/9/a/474ef873755b4cfd902927235f47aa9f.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",La matinale info semaine — Émission du mardi 1 décembre 2026
-francetv://2782291c-974a-43b3-9380-76681e495d54
-#EXTINF:-1 tvg-id="francetv-57f7bbcb-64f0-4d78-b046-4cb8eb7f773e" tvg-logo="https://medias.france.tv/oHvDpOCza8K_cVWdf8_Dt3hEF8U/400x0/filters:quality(85)/6/8/c/63956eed46904256bac15aa652567c86.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",Le 23h info
-francetv://57f7bbcb-64f0-4d78-b046-4cb8eb7f773e
 #EXTINF:-1 tvg-id="francetv-prog-franceinfo_23h-info" tvg-logo="https://medias.france.tv/JAy_FcYcn8ebyeEKceOXVngduyM/400x0/filters:quality(85)/5/p/d/phpshrdp5.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",23h info
 francetv://program/franceinfo_23h-info
 #EXTINF:-1 tvg-id="francetv-prog-france-2_a-l-origine" tvg-logo="https://medias.france.tv/-hG3bIIpBUA2WgtmYLRD3dspYfQ/400x0/filters:quality(85)/b/u/m/phpgupmub.png" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",A l'origine
@@ -21049,7 +21049,7 @@ francetv://0fe59a62-094e-4fea-a72c-d8cd0a8bdfab
 francetv://659466e0-9b5b-43fc-9880-5c15222c3618
 #EXTINF:-1 tvg-id="francetv-prog-documentaires_documentaires-societe_perrier-a-la-source-du-scandale" tvg-logo="https://medias.france.tv/I12R5oNs93MLzPyxEvhfN47yBxo/1600x1200/filters:quality(85)/1/6/b/36ed5a93483f42c0b523bf0a1115bb61.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Perrier, à la source du scandale
 francetv://program/documentaires_documentaires-societe_perrier-a-la-source-du-scandale
-#EXTINF:-1 tvg-id="francetv-e936c8bd-70e4-4fb9-9725-033d8cabae64" tvg-logo="https://medias.france.tv/c8NZsI1jsbgSfL7wWjE3XRTZgZI/400x0/filters:quality(85)/c/c/5/9389df2edd5542328a70f1fa750e55cc.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",En tension au Japon avec HugoDécrypte
+#EXTINF:-1 tvg-id="francetv-e936c8bd-70e4-4fb9-9725-033d8cabae64" tvg-logo="https://medias.france.tv/kvfWmoSw2oyql8y8tbvCrwduio8/400x0/filters:quality(85)/0/5/d/261eef23dc3745618c711c9511cdfd50.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",En tension au Japon avec HugoDécrypte
 francetv://e936c8bd-70e4-4fb9-9725-033d8cabae64
 #EXTINF:-1 tvg-id="francetv-3587bfe8-0bd2-4665-b4d4-b630cb593110" tvg-logo="https://medias.france.tv/fCTTc9rn_BMl8MORabzhYYbE1i0/400x0/filters:quality(85)/0/9/7/03473a36027843f1b67c1f0f2dda5790.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Téléthon, tout pour la vie
 francetv://3587bfe8-0bd2-4665-b4d4-b630cb593110
@@ -21075,7 +21075,7 @@ francetv://3587bfe8-0bd2-4665-b4d4-b630cb593110
 francetv://3bcff045-f49e-4c20-9842-4a5afaccf5a1
 #EXTINF:-1 tvg-id="francetv-ed4aee70-07f9-4f5e-99ec-7802686bfcb3" tvg-logo="https://medias.france.tv/B07xKjDjLNBITT5vrCCyABe4Q7w/400x0/filters:quality(85)/6/0/d/9398f04be07048d5aa0e051e3d479d06.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",Les docs de La grande librairie — Stendhal
 francetv://ed4aee70-07f9-4f5e-99ec-7802686bfcb3
-#EXTINF:-1 tvg-id="francetv-e936c8bd-70e4-4fb9-9725-033d8cabae64" tvg-logo="https://medias.france.tv/c8NZsI1jsbgSfL7wWjE3XRTZgZI/400x0/filters:quality(85)/c/c/5/9389df2edd5542328a70f1fa750e55cc.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",En tension au Japon avec HugoDécrypte
+#EXTINF:-1 tvg-id="francetv-e936c8bd-70e4-4fb9-9725-033d8cabae64" tvg-logo="https://medias.france.tv/kvfWmoSw2oyql8y8tbvCrwduio8/400x0/filters:quality(85)/0/5/d/261eef23dc3745618c711c9511cdfd50.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",En tension au Japon avec HugoDécrypte
 francetv://e936c8bd-70e4-4fb9-9725-033d8cabae64
 #EXTINF:-1 tvg-id="francetv-bd55783a-a2eb-4927-b4aa-8b3fe3f2799e" tvg-logo="https://medias.france.tv/rXT0-HL1vDF1-IlLRsgCQimIqG4/400x0/filters:quality(85)/7/d/f/60a219eb532840bbb21265dc97c5bfd7.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",13h15, le dimanche — Nicolas Sarkozy, l’ambition à tout prix
 francetv://bd55783a-a2eb-4927-b4aa-8b3fe3f2799e
@@ -22129,12 +22129,18 @@ francetv://c8380a50-a673-4b8e-958e-77c2d3f1dc6b
 francetv://267f4a4f-1f93-41ff-b18d-0e56eff7282f
 #EXTINF:-1 tvg-id="francetv-ca8b16fd-e5d2-46dc-91d1-9f0ccd170a5b" tvg-logo="https://medias.france.tv/ZJJLZ2eOl_EafnhMVAuxwdieyHk/1600x1200/filters:quality(85)/u/g/o/php8psogu.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Courts métrages",Libre court — Le dernier quart d'heure
 francetv://ca8b16fd-e5d2-46dc-91d1-9f0ccd170a5b
+#EXTINF:-1 tvg-id="francetv-36468d17-e98a-11f1-96e3-6dcd43e8ddfd" tvg-logo="https://medias.france.tv/erEPyoAOVRXrsuABPloFwwePFlQ/400x0/filters:quality(85)/7/3/c/9e47d6a3ebff4df482cfc845c0654c37.png" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Découvrir un film",Un amour ouf en 457 mots
+francetv://36468d17-e98a-11f1-96e3-6dcd43e8ddfd
+#EXTINF:-1 tvg-id="francetv-dfc0dcb4-ed8d-11f1-96f0-6dcd43e8ddfd" tvg-logo="https://medias.france.tv/rcdK4nbK49pWo4CC1Jp-cdFqsD8/400x0/filters:quality(85)/e/c/7/4fe5d149d1f441a7be52a885c14487ce.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Découvrir un film",Elle ne se laisse pas faire face aux gestes déplacés d'un crooner
+francetv://dfc0dcb4-ed8d-11f1-96f0-6dcd43e8ddfd
+#EXTINF:-1 tvg-id="francetv-e12366c6-ed8d-11f1-afef-57a09c50f7ce" tvg-logo="https://medias.france.tv/qTG8oj6kC4ldp_cUaHtRmI7WGeA/400x0/filters:quality(85)/9/d/e/8ed0d888c8e9420abe8edcefa7c5fed9.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Découvrir un film",Robert De Niro et un jeune DiCaprio dans "Blessures secrètes"
+francetv://e12366c6-ed8d-11f1-afef-57a09c50f7ce
+#EXTINF:-1 tvg-id="francetv-86a7e962-d1e8-11f1-88ae-19616fa871f9" tvg-logo="https://medias.france.tv/zNTgUAamI7vzrAcorWrxDXk6MpA/400x0/filters:quality(85)/d/b/f/3abb0f7f72244e3fb78c7bafc92cbfbd.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Découvrir un film",Bastien Bouillon soigne un chagrin d'amour
+francetv://86a7e962-d1e8-11f1-88ae-19616fa871f9
 #EXTINF:-1 tvg-id="francetv-ba1292ce-d860-11f1-88c9-19616fa871f9" tvg-logo="https://medias.france.tv/CAYbGe8vWGoXdqLqAH7zrGB0X4w/400x0/filters:quality(85)/c/6/5/0df1d1a31f8249e1adeadcf4b0b0656c.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Découvrir un film",Isabella Rossellini chante "Blue Velvet"
 francetv://ba1292ce-d860-11f1-88c9-19616fa871f9
 #EXTINF:-1 tvg-id="francetv-8b8ef7c0-d2a8-11f1-af8c-57a09c50f7ce" tvg-logo="https://medias.france.tv/j8gANW5N2WCxHwz3p50DKadBCgY/400x0/filters:quality(85)/1/a/2/1ed501f202a54439b3b5e4a3ac69a2a1.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Découvrir un film",Son maître veut l'humilier, elle refuse
 francetv://8b8ef7c0-d2a8-11f1-af8c-57a09c50f7ce
-#EXTINF:-1 tvg-id="francetv-86a7e962-d1e8-11f1-88ae-19616fa871f9" tvg-logo="https://medias.france.tv/zNTgUAamI7vzrAcorWrxDXk6MpA/400x0/filters:quality(85)/d/b/f/3abb0f7f72244e3fb78c7bafc92cbfbd.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Découvrir un film",Bastien Bouillon soigne un chagrin d'amour
-francetv://86a7e962-d1e8-11f1-88ae-19616fa871f9
 #EXTINF:-1 tvg-id="francetv-61e4be20-acfe-11f1-87b7-19616fa871f9" tvg-logo="https://medias.france.tv/wc-kqHi8K3X5iwm-pBBZ3xuv0Lo/400x0/filters:quality(85)/c/9/d/23976ec2da4045ff9da20d669a002d9c.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Découvrir un film",La belle chanson d'Isabelle Huppert
 francetv://61e4be20-acfe-11f1-87b7-19616fa871f9
 #EXTINF:-1 tvg-id="francetv-bf5087fe-aabc-11f1-8519-957ddefc544d" tvg-logo="https://medias.france.tv/sGznmXSW8S2z1g-spvNvsVClAFY/400x0/filters:quality(85)/b/1/6/c3bf272d2cf7422891dc3cf21c2b561b.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Découvrir un film",Son patient refuse de se faire soigner
@@ -24055,6 +24061,8 @@ francetv://program/france-2_20h30-le-dimanche
 francetv://program/france-3_samedi-d-en-rire
 #EXTINF:-1 tvg-id="francetv-prog-france-2_les-enfants-de-la-tele" tvg-logo="https://medias.france.tv/3QsAo7ZiJ9NRMERZWm2DwZzOVZ4/400x0/filters:quality(85)/i/v/p/php0kgpvi.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Divertissement - C'est le week-end tous les jours",Les enfants de la télé
 francetv://program/france-2_les-enfants-de-la-tele
+#EXTINF:-1 tvg-id="francetv-899c16c6-ee39-11f1-869f-957ddefc544d" tvg-logo="https://medias.france.tv/fJaeqZH7P06bP2tG5XVRlR4bl08/400x533/filters:quality(85)/2/c/3/d588421a75624616b1a80596eaab03c2.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Divertissement - Anecdotes et confidences",Tous différents ! — "J'aime bien nos différences"
+francetv://899c16c6-ee39-11f1-869f-957ddefc544d
 #EXTINF:-1 tvg-id="francetv-7d0bf8a6-d145-11f1-af89-57a09c50f7ce" tvg-logo="https://medias.france.tv/LTbGDRmfuCQm4_6H9H3gx_bP_b4/400x533/filters:quality(85)/5/4/9/fa1994c9d4a8463bafde4ca2a2665945.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Divertissement - Anecdotes et confidences",20h30 le dimanche — Qu'aurait fait Angèle sans la musique ?
 francetv://7d0bf8a6-d145-11f1-af89-57a09c50f7ce
 #EXTINF:-1 tvg-id="francetv-f736dcec-ceb9-11f1-9693-6dcd43e8ddfd" tvg-logo="https://medias.france.tv/wrtMW02IcHQf4Il3WjlZ5BQcttg/400x533/filters:quality(85)/e/f/f/2415dec97c8f4b738df4970b5ad72ffe.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Divertissement - Anecdotes et confidences",Beau geste — Gilles Lellouche revient sur le tournage du "Grand Bain"
