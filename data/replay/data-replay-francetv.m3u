@@ -839,6 +839,10 @@ francetv://program/franceinfo_a-suivre-avec-claire-elisabeth-beaufort
 francetv://program/franceinfo_le-23h
 #EXTINF:-1 tvg-id="francetv-prog-franceinfo_l-heure-des-outre-mer" tvg-logo="https://medias.france.tv/tiOt_wYlt2KRrjsg0hTUudaesP0/400x0/filters:quality(85)/b/n/0/php0vh0nb.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",L'heure des Outre-mer
 francetv://program/franceinfo_l-heure-des-outre-mer
+#EXTINF:-1 tvg-id="francetv-31f1a154-4cd7-4366-a3bd-77e6078b7bc4" tvg-logo="https://medias.france.tv/Lb49tU8ggr5OWFWIErgQ6F8KeWI/400x0/filters:quality(85)/2/9/e/6136f3e758514c7aa092575ab148de92.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",Le Scan info — Émission du mercredi 2 décembre 2026
+francetv://31f1a154-4cd7-4366-a3bd-77e6078b7bc4
+#EXTINF:-1 tvg-id="francetv-37883262-ee74-11f1-96f6-6dcd43e8ddfd" tvg-logo="https://medias.france.tv/puwLw8dPezcrWqWitrex-l4NvhY/400x0/filters:quality(85)/f/c/c/c3d3883cf5f54a288de49c413d272ccf.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",Le JT en LSF — JT en LSF - 02/12/2026 - Le fil info après-midi
+francetv://37883262-ee74-11f1-96f6-6dcd43e8ddfd
 #EXTINF:-1 tvg-id="francetv-cb2df7ea-ee5b-11f1-96f6-6dcd43e8ddfd" tvg-logo="https://medias.france.tv/WI8wHXhub3YU5vHiZQ38xp-UTyA/400x0/filters:quality(85)/8/9/e/81ecb443e5c14de7ba4bf73e24b84e98.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",Le JT en LSF — JT en LSF - 02/12/2026 Le fil info 14H
 francetv://cb2df7ea-ee5b-11f1-96f6-6dcd43e8ddfd
 #EXTINF:-1 tvg-id="francetv-eb69132c-ee3e-11f1-869f-957ddefc544d" tvg-logo="https://medias.france.tv/raukca_8E71eCDr4ZyQNzxIFWzE/400x0/filters:quality(85)/2/2/f/82d4de0b01974cd4bcf30adc5654df22.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",Le JT en LSF — JT en LSF - 02/12/2026 Le fil info 11H
@@ -875,10 +879,6 @@ francetv://55a43cf0-ed75-11f1-8907-19616fa871f9
 francetv://c51c06d1-3950-4761-972d-da5038fab593
 #EXTINF:-1 tvg-id="francetv-e91137ca-f5fa-4efb-a4c2-15dcae0e0c07" tvg-logo="https://medias.france.tv/SrRCtAqZ99hfdk9bqU2J4qzpG-c/400x0/filters:quality(85)/2/2/e/6b19810e5cee4c4ab469c41e88623e22.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",L'info s'éclaire — Émission du mardi 1 décembre 2026
 francetv://e91137ca-f5fa-4efb-a4c2-15dcae0e0c07
-#EXTINF:-1 tvg-id="francetv-19ed69a1-11c8-45ce-89da-4eef3cffdf92" tvg-logo="https://medias.france.tv/eYj_t2bFoGS-TLG4l9UBKQLWjIA/400x0/filters:quality(85)/c/8/5/3d1b94dd89bc4da08f623475f70c958c.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",La matinale info semaine — Émission du mardi 1 décembre 2026
-francetv://19ed69a1-11c8-45ce-89da-4eef3cffdf92
-#EXTINF:-1 tvg-id="francetv-93359da3-3d9b-4e07-8bb5-0aa240eb3938" tvg-logo="https://medias.france.tv/rsjuRvxrVxOkJZeDeN_W-TwkJ-c/400x0/filters:quality(85)/4/5/d/ebb340388cbe457898f8d0af32d1dd54.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",Le 7.40 franceinfo
-francetv://93359da3-3d9b-4e07-8bb5-0aa240eb3938
 #EXTINF:-1 tvg-id="francetv-prog-franceinfo_23h-info" tvg-logo="https://medias.france.tv/JAy_FcYcn8ebyeEKceOXVngduyM/400x0/filters:quality(85)/5/p/d/phpshrdp5.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",23h info
 francetv://program/franceinfo_23h-info
 #EXTINF:-1 tvg-id="francetv-prog-france-2_a-l-origine" tvg-logo="https://medias.france.tv/-hG3bIIpBUA2WgtmYLRD3dspYfQ/400x0/filters:quality(85)/b/u/m/phpgupmub.png" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",A l'origine
@@ -3403,8 +3403,8 @@ francetv://8b58baeb-3a22-47d1-a04e-af7102caff1e
 francetv://0c962807-19f8-456d-9f89-9c85583d9abf
 #EXTINF:-1 tvg-id="francetv-b3617fff-05ee-4ee5-95ae-0152804da372" tvg-logo="https://medias.france.tv/x5S4hxFg0XrGCY0iXoUIzq0lLP0/400x0/filters:quality(85)/3/9/0/98d157acac904c14b84824f82b1ea093.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Ces affaires qui ont marqué la France",Au bout de l'enquête, la fin du crime parfait ? — Affaire Toni Musulin, le convoyeur qui valait 11 millions (1/2)
 francetv://b3617fff-05ee-4ee5-95ae-0152804da372
-#EXTINF:-1 tvg-id="francetv-be12a776-7a44-4a6f-b18a-26535d63fd80" tvg-logo="https://medias.france.tv/TIS46rQTHS6RYCEQumimkh7Kt7g/400x0/filters:quality(85)/r/x/q/phpsdwqxr.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Ces affaires qui ont marqué la France",13h15, le samedi — Les aveux de Cédric Jubillar
-francetv://be12a776-7a44-4a6f-b18a-26535d63fd80
+#EXTINF:-1 tvg-id="francetv-182a031e-d47e-44ee-9f3e-144453dcc4a4" tvg-logo="https://medias.france.tv/TIS46rQTHS6RYCEQumimkh7Kt7g/400x0/filters:quality(85)/r/x/q/phpsdwqxr.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Ces affaires qui ont marqué la France",13h15, le samedi — Les aveux de Cédric Jubillar
+francetv://182a031e-d47e-44ee-9f3e-144453dcc4a4
 #EXTINF:-1 tvg-id="francetv-prog-france-3_1975-1995-le-choix-des-armes" tvg-logo="https://medias.france.tv/hVvxCr1CvCqWN-uQNd8Gi6Clzh4/400x533/filters:quality(85)/g/o/y/phpf1uyog.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Ces affaires qui ont marqué la France",1975-1995 : le choix des armes
 francetv://program/france-3_1975-1995-le-choix-des-armes
 #EXTINF:-1 tvg-id="francetv-6eb71f6e-8ae5-11ee-aa91-654dc2e0df6d" tvg-logo="https://medias.france.tv/Fq577ZIa2tJ5Dc2ZJmbtgeps1Rk/400x0/filters:quality(85)/a/l/a/php0j9ala.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Ces affaires qui ont marqué la France",Violette Nozière, la criminelle qui a inspiré les surréalistes
@@ -4713,14 +4713,12 @@ francetv://1930a2bb-6344-4173-bec3-16a4ff83c18b
 francetv://program/france-3_championnats-de-france-de-bmx
 #EXTINF:-1 tvg-id="francetv-prog-france-3_occitanie_route-d-occitanie" tvg-logo="https://medias.france.tv/XNKUSVX7-PCXh5spPaKx6eoS9Gc/400x0/filters:quality(85)/6/f/n/phph1gnf6.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - La tête dans le guidon",La Route d'Occitanie CIC
 francetv://program/france-3_occitanie_route-d-occitanie
-#EXTINF:-1 tvg-id="francetv-6c154a66-4b55-4df1-8605-b4e195cd759d" tvg-logo="https://medias.france.tv/cD8ZrsTBZy9LJTIXtiIKX3wkIp4/400x0/filters:quality(85)/1/1/2/aff2642acc494f65b981733784d8d211.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Divertissement - Notre sélection",Beau geste — Sandrine Bonnaire
-francetv://6c154a66-4b55-4df1-8605-b4e195cd759d
-#EXTINF:-1 tvg-id="francetv-prog-france-4_mama-awards" tvg-logo="https://medias.france.tv/RG_uDTmPKbEED3r-UzUkdSHw8Eo/400x533/filters:quality(85)/z/n/t/phpzo5tnz.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Divertissement - Notre sélection",2026 MAMA AWARDS
-francetv://program/france-4_mama-awards
 #EXTINF:-1 tvg-id="francetv-prog-france-2_100-logique-la-reponse-est-sous-vos-yeux" tvg-logo="https://medias.france.tv/qkke1DF8AgJ7iNfeE4GjjeV-4rY/400x533/filters:quality(85)/l/o/i/phpxoaiol.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Divertissement - Notre sélection",100 % logique : la réponse est sous vos yeux
 francetv://program/france-2_100-logique-la-reponse-est-sous-vos-yeux
 #EXTINF:-1 tvg-id="francetv-prog-france-2_quelle-epoque" tvg-logo="https://medias.france.tv/3K96_4N0gaS8bhbc2NvxfXJKRoI/400x0/filters:quality(85)/g/n/y/phplb6yng.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Divertissement - Notre sélection",Quelle époque !
 francetv://program/france-2_quelle-epoque
+#EXTINF:-1 tvg-id="francetv-c7936350-96c0-4e73-9406-600daadb5c3a" tvg-logo="https://medias.france.tv/XwckoTikUohc8uhO6IrIjrd_0j4/400x0/filters:quality(85)/2/0/d/20a2a3e7631e4d89b68775c80fbf3d02.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Divertissement - Notre sélection",Beau geste — Vincent Lacoste
+francetv://c7936350-96c0-4e73-9406-600daadb5c3a
 #EXTINF:-1 tvg-id="francetv-df5a7100-b571-44bb-8135-b43cb7908b49" tvg-logo="https://medias.france.tv/pXD3KOZL71-QZdMYQvu6y_BS1rQ/400x0/filters:quality(85)/c/q/5/phpfeh5qc.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Divertissement - Notre sélection",50 ans de Numéro Un - Les Carpentier : épisode 2
 francetv://df5a7100-b571-44bb-8135-b43cb7908b49
 #EXTINF:-1 tvg-id="francetv-prog-france-2_n-oubliez-pas-les-paroles" tvg-logo="https://medias.france.tv/yCW7doHIH_0ze_zY7KTRAmBZfXM/400x533/filters:quality(85)/w/n/a/phprm2anw.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Divertissement - Notre sélection",N'oubliez pas les paroles
@@ -4731,8 +4729,6 @@ francetv://292eef7b-b6f8-426a-bf73-c85aa1f7a3ca
 francetv://program/france-2_un-dimanche-a-la-campagne
 #EXTINF:-1 tvg-id="francetv-prog-france-3_la-boite-a-secrets" tvg-logo="https://medias.france.tv/7eBnFe_quFsqn1OJSmXmzE8pyvM/400x533/filters:quality(85)/s/j/x/php2nlxjs.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Divertissement - Notre sélection",La boîte à secrets
 francetv://program/france-3_la-boite-a-secrets
-#EXTINF:-1 tvg-id="francetv-09cb984e-5ebd-425b-a68b-5c3546bc2615" tvg-logo="https://medias.france.tv/DYKPKybE6mIEWIyJMTd9ze3Igws/400x0/filters:quality(85)/0/b/e/d095c7489701404d93407e59701e0eb0.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Divertissement - Notre sélection",Beau geste — Catherine Frot
-francetv://09cb984e-5ebd-425b-a68b-5c3546bc2615
 #EXTINF:-1 tvg-id="francetv-78ea3201-c4e4-4fc6-bd69-29ae81410203" tvg-logo="https://medias.france.tv/kRue5AQ6v5sKTLD3vKbBCMkD6jg/400x0/filters:quality(85)/u/o/u/phpmpfuou.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Divertissement - Notre sélection",La grande galerie francophone — Sophie Marceau / Hervé Di Rosa
 francetv://78ea3201-c4e4-4fc6-bd69-29ae81410203
 #EXTINF:-1 tvg-id="francetv-prog-jeux-et-divertissements_mot-de-passe" tvg-logo="https://medias.france.tv/2g-sk5V-CrN3U2Lv67Z0zpKNK-4/400x0/filters:quality(85)/t/3/9/phpsma93t.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Divertissement - Notre sélection",Mot de passe
@@ -4869,7 +4865,7 @@ francetv://program/tv5-monde_pilotes-de-brousse
 francetv://program/france-5_echappees-belles
 #EXTINF:-1 tvg-id="francetv-prog-france-5_les-100-lieux-qu-il-faut-voir" tvg-logo="https://medias.france.tv/rR-SDhzb8dyvpAccHVyaQGogWDU/400x0/filters:quality(85)/d/6/5/php5j456d.png" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Divertissement - Voyages et aventures",Les 100 lieux qu'il faut voir
 francetv://program/france-5_les-100-lieux-qu-il-faut-voir
-#EXTINF:-1 tvg-id="francetv-prog-arte_invitation-au-voyage" tvg-logo="https://medias.france.tv/g675jEDzwIHU1KkVxSCfibo0NjQ/400x533/filters:quality(85)/4/b/1/2d954c8d031144a09a9154c21e5451b4.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Divertissement - Voyages et aventures",Invitation au voyage
+#EXTINF:-1 tvg-id="francetv-prog-arte_invitation-au-voyage" tvg-logo="https://medias.france.tv/GSkfDTJmAydLm72i0jtV9f-aveo/400x533/filters:quality(85)/a/e/5/fae572969ce64dad8d5bd830718f75ea.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Divertissement - Voyages et aventures",Invitation au voyage
 francetv://program/arte_invitation-au-voyage
 #EXTINF:-1 tvg-id="francetv-prog-france-5_thalassa-aventures-extremes" tvg-logo="https://medias.france.tv/8-VIP5YRuWzirQsxRaHCuiO0HRM/400x533/filters:quality(85)/e/f/c/phpz8mcfe.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Divertissement - Voyages et aventures",Thalassa, aventures extrêmes
 francetv://program/france-5_thalassa-aventures-extremes
