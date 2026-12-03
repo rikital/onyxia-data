@@ -19741,6 +19741,8 @@ m6play://gulli/21385
 m6play://m6replay/9651
 #EXTINF:-1 tvg-id="m6plus-10015" tvg-logo="https://images.6play.fr/v1/images/4261296/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Podcasts",Le Journal Inattendu
 m6play://m6replay/10015
+#EXTINF:-1 tvg-id="francetv-34020303-cfb1-4cdc-ba28-8e9d36278a3a" tvg-logo="https://medias.france.tv/HuTH1GBHeRUHzTniSVRssL1qxHY/400x0/filters:quality(85)/f/b/0/773d169e61f14392ac0c194db25090bf.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Envoyé spécial — Émission du jeudi 3 décembre 2026
+francetv://34020303-cfb1-4cdc-ba28-8e9d36278a3a
 #EXTINF:-1 tvg-id="francetv-37dae58a-5c9c-46f7-9523-fcfe6a11257e" tvg-logo="https://medias.france.tv/K9_B9fjPUHAe0U1GKu2R5BwH8lk/400x0/filters:quality(85)/0/e/5/4c2bbf66bdca44f8b865cb3489ce75e0.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Capitaine Marleau à Saint-Tropez
 francetv://37dae58a-5c9c-46f7-9523-fcfe6a11257e
 #EXTINF:-1 tvg-id="francetv-c42242a5-9683-4c48-9a17-1cbd87418be4" tvg-logo="https://medias.france.tv/NZqo3L9ac4fbp4rSwKZbXgnXv3I/400x0/filters:quality(85)/x/s/c/php8qqcsx.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",L'amour ouf
@@ -23039,6 +23041,8 @@ francetv://bf5087fe-aabc-11f1-8519-957ddefc544d
 francetv://cb1aa7a4-aabc-11f1-8519-957ddefc544d
 #EXTINF:-1 tvg-id="francetv-c478740e-2839-11f1-835a-957ddefc544d" tvg-logo="https://medias.france.tv/2fP1wGstPaXhtCxLcQS-4je2jVs/400x0/filters:quality(85)/9/6/9/7e27f61b04594007aa89c17b1fd05969.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Découvrir un film","L'avenir" : Son mari lui fait une annonce difficile
 francetv://c478740e-2839-11f1-835a-957ddefc544d
+#EXTINF:-1 tvg-id="francetv-34020303-cfb1-4cdc-ba28-8e9d36278a3a" tvg-logo="https://medias.france.tv/HuTH1GBHeRUHzTniSVRssL1qxHY/400x0/filters:quality(85)/f/b/0/773d169e61f14392ac0c194db25090bf.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Notre sélection",Envoyé spécial — Émission du jeudi 3 décembre 2026
+francetv://34020303-cfb1-4cdc-ba28-8e9d36278a3a
 #EXTINF:-1 tvg-id="francetv-prog-documentaires_documentaires-societe_perrier-a-la-source-du-scandale" tvg-logo="https://medias.france.tv/I12R5oNs93MLzPyxEvhfN47yBxo/1600x1200/filters:quality(85)/1/6/b/36ed5a93483f42c0b523bf0a1115bb61.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Notre sélection",Perrier, à la source du scandale
 francetv://program/documentaires_documentaires-societe_perrier-a-la-source-du-scandale
 #EXTINF:-1 tvg-id="francetv-3587bfe8-0bd2-4665-b4d4-b630cb593110" tvg-logo="https://medias.france.tv/fCTTc9rn_BMl8MORabzhYYbE1i0/400x0/filters:quality(85)/0/9/7/03473a36027843f1b67c1f0f2dda5790.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Notre sélection",Téléthon, tout pour la vie
@@ -23081,8 +23085,14 @@ francetv://program/documentaires_documentaires-voyage_partenaires-particuliers-u
 francetv://program/tv5-monde_talents-extraordinaires
 #EXTINF:-1 tvg-id="francetv-da2d7fba-ed3a-4414-8f70-fd78eae48779" tvg-logo="https://medias.france.tv/-eY6NukLHQxFkJnvENkRyFD2eDg/400x0/filters:quality(85)/8/a/2/8feb2b20c35a4f48bb0f8b907cfe62a8.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Lumière sur le handicap",Tous différents !
 francetv://da2d7fba-ed3a-4414-8f70-fd78eae48779
+#EXTINF:-1 tvg-id="francetv-191f88be-b015-4428-bd50-81debe3ad000" tvg-logo="https://medias.france.tv/l79mGnhQKPEBo2WqeJxjqBOc2QM/400x0/filters:quality(85)/g/b/s/phpfncsbg.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Lumière sur le handicap",Side to Side
+francetv://191f88be-b015-4428-bd50-81debe3ad000
+#EXTINF:-1 tvg-id="francetv-de4b025f-8f2c-4f23-9b1f-a26c118f1401" tvg-logo="https://medias.france.tv/zxtlfVPuXujN3UhD44UEncAswbM/400x0/filters:quality(85)/e/1/3/a79fe7762f02483aa6a7ccff8a60731e.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Lumière sur le handicap",Oser Gausa
+francetv://de4b025f-8f2c-4f23-9b1f-a26c118f1401
 #EXTINF:-1 tvg-id="francetv-d5e45df7-4ace-4975-8551-482296b5d453" tvg-logo="https://medias.france.tv/cm5SuCmEseQCHYB17WF5NwjRVYY/400x0/filters:quality(85)/1/1/5/bdb3dedf837c43898a224e0a8a340511.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Lumière sur le handicap",Mieux, ou bien ? — Handicap : à quand l'inclusion ?
 francetv://d5e45df7-4ace-4975-8551-482296b5d453
+#EXTINF:-1 tvg-id="francetv-a3a3b4da-f548-4717-9a75-8d549d12043b" tvg-logo="https://medias.france.tv/oF5Gh93vTjrCANRaDRF6We8F1Qs/400x0/filters:quality(85)/a/c/1/ffecabee7678425d8c9f1e19ee7761ca.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Lumière sur le handicap",La Cordée de l'après
+francetv://a3a3b4da-f548-4717-9a75-8d549d12043b
 #EXTINF:-1 tvg-id="francetv-659466e0-9b5b-43fc-9880-5c15222c3618" tvg-logo="https://medias.france.tv/xPp5qCJ0jcY7IR1YoG-vvD88ppI/400x0/filters:quality(85)/5/1/4/fc9eee512797431f8332b800c74cf415.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Lumière sur le handicap",Tous différents ! le Doc
 francetv://659466e0-9b5b-43fc-9880-5c15222c3618
 #EXTINF:-1 tvg-id="francetv-a9c24d72-ca3f-453c-bbca-a7381de86123" tvg-logo="https://medias.france.tv/zQsDwfN52tySu38uyQstBJdUsFc/400x0/filters:quality(85)/d/u/e/phpg9reud.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Lumière sur le handicap",NoA Week-end — Philippe Croizon, l'aventurier sans limites
