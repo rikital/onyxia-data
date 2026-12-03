@@ -1,10 +1,10 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="francetv-da2d7fba-ed3a-4414-8f70-fd78eae48779" tvg-logo="https://medias.france.tv/-eY6NukLHQxFkJnvENkRyFD2eDg/400x0/filters:quality(85)/8/a/2/8feb2b20c35a4f48bb0f8b907cfe62a8.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Tous différents !
-francetv://da2d7fba-ed3a-4414-8f70-fd78eae48779
 #EXTINF:-1 tvg-id="francetv-37dae58a-5c9c-46f7-9523-fcfe6a11257e" tvg-logo="https://medias.france.tv/K9_B9fjPUHAe0U1GKu2R5BwH8lk/400x0/filters:quality(85)/0/e/5/4c2bbf66bdca44f8b865cb3489ce75e0.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Capitaine Marleau à Saint-Tropez
 francetv://37dae58a-5c9c-46f7-9523-fcfe6a11257e
 #EXTINF:-1 tvg-id="francetv-c42242a5-9683-4c48-9a17-1cbd87418be4" tvg-logo="https://medias.france.tv/NZqo3L9ac4fbp4rSwKZbXgnXv3I/400x0/filters:quality(85)/x/s/c/php8qqcsx.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",L'amour ouf
 francetv://c42242a5-9683-4c48-9a17-1cbd87418be4
+#EXTINF:-1 tvg-id="francetv-da2d7fba-ed3a-4414-8f70-fd78eae48779" tvg-logo="https://medias.france.tv/-eY6NukLHQxFkJnvENkRyFD2eDg/400x0/filters:quality(85)/8/a/2/8feb2b20c35a4f48bb0f8b907cfe62a8.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Tous différents !
+francetv://da2d7fba-ed3a-4414-8f70-fd78eae48779
 #EXTINF:-1 tvg-id="francetv-c7936350-96c0-4e73-9406-600daadb5c3a" tvg-logo="https://medias.france.tv/XwckoTikUohc8uhO6IrIjrd_0j4/400x0/filters:quality(85)/2/0/d/20a2a3e7631e4d89b68775c80fbf3d02.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Beau geste — Vincent Lacoste
 francetv://c7936350-96c0-4e73-9406-600daadb5c3a
 #EXTINF:-1 tvg-id="francetv-prog-france-2_noir-comme-neige" tvg-logo="https://medias.france.tv/t8fnFG-GysTsmEGOUV8XKKWjmTc/400x0/filters:quality(85)/f/s/t/php5oatsf.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Noir comme neige
@@ -1421,24 +1421,26 @@ francetv://program/france-3_les-temoins-d-outre-mer
 francetv://program/france-o_passion-outre-mer
 #EXTINF:-1 tvg-id="francetv-37dae58a-5c9c-46f7-9523-fcfe6a11257e" tvg-logo="https://medias.france.tv/K9_B9fjPUHAe0U1GKu2R5BwH8lk/400x0/filters:quality(85)/0/e/5/4c2bbf66bdca44f8b865cb3489ce75e0.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Capitaine Marleau à Saint-Tropez
 francetv://37dae58a-5c9c-46f7-9523-fcfe6a11257e
+#EXTINF:-1 tvg-id="francetv-abd9816f-9669-4aec-9c84-63f8159ba70d" tvg-logo="https://medias.france.tv/Klz-oNWEgAGpkIasUF-prH8G-Dc/400x0/filters:quality(85)/d/4/5/32874eb9c10e4958be2a9b09ad06d54d.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Brigade du fleuve — Sacrifices
+francetv://abd9816f-9669-4aec-9c84-63f8159ba70d
 #EXTINF:-1 tvg-id="francetv-prog-france-3_tom-et-lola" tvg-logo="https://medias.france.tv/Rpa0p_14G4ONTmnms18w_rxZw2Q/400x533/filters:quality(85)/e/c/w/phptl2wce.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Tom et Lola
 francetv://program/france-3_tom-et-lola
 #EXTINF:-1 tvg-id="francetv-prog-slash_fake-it" tvg-logo="https://medias.france.tv/wg87yeKRPTSfQwLu3-ccI_WksOQ/1600x1200/filters:quality(85)/4/c/e/c78368b4ca134f51a7a351c0d0d37ec4.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Fake It Mythos de Noël
 francetv://program/slash_fake-it
-#EXTINF:-1 tvg-id="francetv-prog-slash_p-tain-de-soiree" tvg-logo="https://medias.france.tv/5gn2yJtnxOev-fNu3pZlQ2BU-FQ/400x533/filters:quality(85)/u/g/d/phpnqqdgu.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",P*tain de soirée
-francetv://program/slash_p-tain-de-soiree
+#EXTINF:-1 tvg-id="francetv-prog-france-3_tandem" tvg-logo="https://medias.france.tv/nrRKFLkhEJYoDekokDkGFOL0JFM/400x533/filters:quality(85)/d/i/q/phpctoqid.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Tandem
+francetv://program/france-3_tandem
 #EXTINF:-1 tvg-id="francetv-prog-france-2_astrid-et-raphaelle" tvg-logo="https://medias.france.tv/mwh6heJQbq4Z0zb9IwH_vnNWShM/400x0/filters:quality(85)/5/6/b/php9jrb65.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Astrid et Raphaëlle
 francetv://program/france-2_astrid-et-raphaelle
-#EXTINF:-1 tvg-id="francetv-prog-arte_mix-tape" tvg-logo="https://medias.france.tv/cNjGvb5u7bvJKNBopCnl0dv9oWM/400x0/filters:quality(85)/2/6/6/8c27ebd47cd249bb9d46023b3c245662.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Mix Tape
-francetv://program/arte_mix-tape
+#EXTINF:-1 tvg-id="francetv-prog-arte_westend-girl" tvg-logo="https://medias.france.tv/ln73PWvaMD4jtQG19ZcCifR7go8/400x0/filters:quality(85)/3/1/0/7df108c40fe54f8f83443a7732dea013.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Westend Girl
+francetv://program/arte_westend-girl
 #EXTINF:-1 tvg-id="francetv-prog-series-et-fictions_saint-pierre" tvg-logo="https://medias.france.tv/WZcXp2xtUMdrPuJiQBJZMsWAW70/400x0/filters:quality(85)/g/c/u/php9vhucg.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Saint-Pierre
 francetv://program/series-et-fictions_saint-pierre
 #EXTINF:-1 tvg-id="francetv-prog-series-et-fictions_series-drame_les-disparus-des-argonnes" tvg-logo="https://medias.france.tv/OxnTOqA6arPHcYmXBqClhaCoWO0/400x0/filters:quality(85)/r/7/n/phpepqn7r.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Les disparus des Argonnes
 francetv://program/series-et-fictions_series-drame_les-disparus-des-argonnes
+#EXTINF:-1 tvg-id="francetv-prog-slash_p-tain-de-soiree" tvg-logo="https://medias.france.tv/5gn2yJtnxOev-fNu3pZlQ2BU-FQ/400x533/filters:quality(85)/u/g/d/phpnqqdgu.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",P*tain de soirée
+francetv://program/slash_p-tain-de-soiree
 #EXTINF:-1 tvg-id="francetv-prog-france-2_noir-comme-neige" tvg-logo="https://medias.france.tv/t8fnFG-GysTsmEGOUV8XKKWjmTc/400x0/filters:quality(85)/f/s/t/php5oatsf.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Noir comme neige
 francetv://program/france-2_noir-comme-neige
-#EXTINF:-1 tvg-id="francetv-7026ab0a-4da4-485c-b411-3020ae8b03e0" tvg-logo="https://medias.france.tv/dVlzyne1GtnEmipfo4On8u3RCRs/400x0/filters:quality(85)/9/m/a/phpleuam9.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Meurtres à... — Meurtres à Tournai
-francetv://7026ab0a-4da4-485c-b411-3020ae8b03e0
 #EXTINF:-1 tvg-id="francetv-prog-france-3_un-si-grand-soleil" tvg-logo="https://medias.france.tv/27N4_cBk6G_uY6Iez0bmOWi7TJc/400x0/filters:quality(85)/f/f/c/91776b5b284146b59965c9234ff5bcff.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Une si longue avance",Un si grand soleil
 francetv://program/france-3_un-si-grand-soleil
 #EXTINF:-1 tvg-id="francetv-d8056b16-c289-4304-b680-1dfce8b67011" tvg-logo="https://medias.france.tv/QSjLcmKYnoq_o4eCrBXtD0hHdQE/400x0/filters:quality(85)/0/2/1/76571afb19ce49d983a7c3fb271a3120.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Une si longue avance",Un si grand soleil — Épisode du lundi 30 novembre 2026
@@ -2177,32 +2179,32 @@ francetv://program/enfants_six-huit-ans_tinka
 francetv://program/enfants_neuf-douze-ans_zombie-lars
 #EXTINF:-1 tvg-id="francetv-prog-enfants_six-huit-ans_fifi-brindacier" tvg-logo="https://medias.france.tv/SsNfFOkY2h0PcAc0PDQCiWMHXUA/400x0/filters:quality(85)/i/q/z/phpxlazqi.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Séries Okoo",Fifi Brindacier
 francetv://program/enfants_six-huit-ans_fifi-brindacier
+#EXTINF:-1 tvg-id="francetv-86d7bd71-3461-4632-8a90-7744d75c67aa" tvg-logo="https://medias.france.tv/IDWGMBonOgaTPwnM84t4CbQr8Mc/400x0/filters:quality(85)/5/9/1/9f94a37fdbfa473985906afee7ee2195.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Science grand format — Le souffle de la Terre
+francetv://86d7bd71-3461-4632-8a90-7744d75c67aa
 #EXTINF:-1 tvg-id="francetv-0fe59a62-094e-4fea-a72c-d8cd0a8bdfab" tvg-logo="https://medias.france.tv/2PqjbUxUvyISG15XXWqTF6gFksQ/400x0/filters:quality(85)/7/5/d/229cde7e26e24833b4fd2bd2909cfd57.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Des Racines et Des Ailes — En pays toulousain : de la Garonne au canal du Midi
 francetv://0fe59a62-094e-4fea-a72c-d8cd0a8bdfab
 #EXTINF:-1 tvg-id="francetv-659466e0-9b5b-43fc-9880-5c15222c3618" tvg-logo="https://medias.france.tv/xPp5qCJ0jcY7IR1YoG-vvD88ppI/400x0/filters:quality(85)/5/1/4/fc9eee512797431f8332b800c74cf415.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Tous différents ! le Doc
 francetv://659466e0-9b5b-43fc-9880-5c15222c3618
-#EXTINF:-1 tvg-id="francetv-prog-documentaires_documentaires-societe_perrier-a-la-source-du-scandale" tvg-logo="https://medias.france.tv/I12R5oNs93MLzPyxEvhfN47yBxo/1600x1200/filters:quality(85)/1/6/b/36ed5a93483f42c0b523bf0a1115bb61.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Perrier, à la source du scandale
-francetv://program/documentaires_documentaires-societe_perrier-a-la-source-du-scandale
 #EXTINF:-1 tvg-id="francetv-e936c8bd-70e4-4fb9-9725-033d8cabae64" tvg-logo="https://medias.france.tv/kvfWmoSw2oyql8y8tbvCrwduio8/400x0/filters:quality(85)/0/5/d/261eef23dc3745618c711c9511cdfd50.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",En tension au Japon avec HugoDécrypte
 francetv://e936c8bd-70e4-4fb9-9725-033d8cabae64
 #EXTINF:-1 tvg-id="francetv-3587bfe8-0bd2-4665-b4d4-b630cb593110" tvg-logo="https://medias.france.tv/fCTTc9rn_BMl8MORabzhYYbE1i0/400x0/filters:quality(85)/0/9/7/03473a36027843f1b67c1f0f2dda5790.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Téléthon, tout pour la vie
 francetv://3587bfe8-0bd2-4665-b4d4-b630cb593110
+#EXTINF:-1 tvg-id="francetv-prog-documentaires_documentaires-societe_perrier-a-la-source-du-scandale" tvg-logo="https://medias.france.tv/I12R5oNs93MLzPyxEvhfN47yBxo/1600x1200/filters:quality(85)/1/6/b/36ed5a93483f42c0b523bf0a1115bb61.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Perrier, à la source du scandale
+francetv://program/documentaires_documentaires-societe_perrier-a-la-source-du-scandale
 #EXTINF:-1 tvg-id="francetv-prog-documentaires_documentaires-societe_zones-d-ombre" tvg-logo="https://medias.france.tv/deu8HBz4GwRa0XE-zqAvCXOkAgQ/1600x1200/filters:quality(85)/i/b/v/phperyvbi.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Zones d'ombre, les meurtres non élucidés de Michel Fourniret
 francetv://program/documentaires_documentaires-societe_zones-d-ombre
-#EXTINF:-1 tvg-id="francetv-3bcff045-f49e-4c20-9842-4a5afaccf5a1" tvg-logo="https://medias.france.tv/n5Uk5n7YoIGjrgNpojqy1dS563M/400x0/filters:quality(85)/9/9/0/e806ebe8ff8d4377aa077c186ee06099.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Enquête de santé — Les secrets d'une bonne digestion
-francetv://3bcff045-f49e-4c20-9842-4a5afaccf5a1
 #EXTINF:-1 tvg-id="francetv-0d9dcd58-e964-47f5-a89b-bcfe725ca476" tvg-logo="https://medias.france.tv/8iuWOpvzWPXXEDIl1XTgSMSJSSM/400x0/filters:quality(85)/j/d/j/phpg35jdj.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",GTA, le jeu no limit
 francetv://0d9dcd58-e964-47f5-a89b-bcfe725ca476
+#EXTINF:-1 tvg-id="francetv-3bcff045-f49e-4c20-9842-4a5afaccf5a1" tvg-logo="https://medias.france.tv/n5Uk5n7YoIGjrgNpojqy1dS563M/400x0/filters:quality(85)/9/9/0/e806ebe8ff8d4377aa077c186ee06099.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Enquête de santé — Les secrets d'une bonne digestion
+francetv://3bcff045-f49e-4c20-9842-4a5afaccf5a1
 #EXTINF:-1 tvg-id="francetv-35c178b5-f058-478d-867f-b18a04f7bd6d" tvg-logo="https://medias.france.tv/YbRCCB4lG_-9-w3_c5572T6ySzk/400x0/filters:quality(85)/2/9/c/712cc87416084c3db12e1b481bd58c92.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Charlemagne, de l'empereur au mythe planétaire
 francetv://35c178b5-f058-478d-867f-b18a04f7bd6d
-#EXTINF:-1 tvg-id="francetv-6424db0d-6a08-436a-a1d1-02c964b3e428" tvg-logo="https://medias.france.tv/rmjZt2p0vDZbhkE3eL8SBAPD0p0/400x0/filters:quality(85)/m/l/t/phpdzotlm.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Sur le front — Bio : qui a vidé nos champs ?
-francetv://6424db0d-6a08-436a-a1d1-02c964b3e428
 #EXTINF:-1 tvg-id="francetv-7ade2347-085c-4fe2-852a-b38cd05f6e01" tvg-logo="https://medias.france.tv/ayv72sgh0CNRGTa-pasO5lV2ZPY/400x0/filters:quality(85)/d/2/3/e0ef54fc81f24b7096c00db3efb2a32d.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Échappées belles — La Sardaigne, fascinante et sauvage
 francetv://7ade2347-085c-4fe2-852a-b38cd05f6e01
+#EXTINF:-1 tvg-id="francetv-6424db0d-6a08-436a-a1d1-02c964b3e428" tvg-logo="https://medias.france.tv/rmjZt2p0vDZbhkE3eL8SBAPD0p0/400x0/filters:quality(85)/m/l/t/phpdzotlm.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Sur le front — Bio : qui a vidé nos champs ?
+francetv://6424db0d-6a08-436a-a1d1-02c964b3e428
 #EXTINF:-1 tvg-id="francetv-0ab27057-2657-40fa-8491-fc6ed72d081d" tvg-logo="https://medias.france.tv/FaIDVItG7Da9nZYQKElcyykHg7o/400x0/filters:quality(85)/l/4/7/phpmg274l.png" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Charlie Chaplin, le génie de la liberté
 francetv://0ab27057-2657-40fa-8491-fc6ed72d081d
-#EXTINF:-1 tvg-id="francetv-prog-france-5_mysteres-du-systeme-solaire" tvg-logo="https://medias.france.tv/B-G2DFzQgpt8Sp-08JAOp9ZLfUI/400x0/filters:quality(85)/d/c/q/phpbuyqcd.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Mystères du système solaire
-francetv://program/france-5_mysteres-du-systeme-solaire
 #EXTINF:-1 tvg-id="francetv-3587bfe8-0bd2-4665-b4d4-b630cb593110" tvg-logo="https://medias.france.tv/fCTTc9rn_BMl8MORabzhYYbE1i0/400x0/filters:quality(85)/0/9/7/03473a36027843f1b67c1f0f2dda5790.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",Téléthon, tout pour la vie
 francetv://3587bfe8-0bd2-4665-b4d4-b630cb593110
 #EXTINF:-1 tvg-id="francetv-3bcff045-f49e-4c20-9842-4a5afaccf5a1" tvg-logo="https://medias.france.tv/n5Uk5n7YoIGjrgNpojqy1dS563M/400x0/filters:quality(85)/9/9/0/e806ebe8ff8d4377aa077c186ee06099.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",Enquête de santé — Les secrets d'une bonne digestion
