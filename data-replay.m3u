@@ -19815,12 +19815,16 @@ m6play://gulli/21385
 m6play://m6replay/9651
 #EXTINF:-1 tvg-id="m6plus-10015" tvg-logo="https://images.6play.fr/v1/images/4261296/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Podcasts",Le Journal Inattendu
 m6play://m6replay/10015
-#EXTINF:-1 tvg-id="francetv-d86f750b-b96e-4a42-b889-07a4caa8fd28" tvg-logo="https://medias.france.tv/HuTH1GBHeRUHzTniSVRssL1qxHY/400x0/filters:quality(85)/f/b/0/773d169e61f14392ac0c194db25090bf.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Envoyé spécial — Émission du jeudi 3 décembre 2026
-francetv://d86f750b-b96e-4a42-b889-07a4caa8fd28
+#EXTINF:-1 tvg-id="francetv-prog-france-2_telethon" tvg-logo="https://medias.france.tv/0VXQNReXv2bZm1AOgJWD2KqrjBQ/400x533/filters:quality(85)/2/6/b/3e74fcded6494b0b9740836d32632b62.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Téléthon
+francetv://program/france-2_telethon
+#EXTINF:-1 tvg-id="francetv-prog-france-2_astrid-et-raphaelle" tvg-logo="https://medias.france.tv/mwh6heJQbq4Z0zb9IwH_vnNWShM/400x0/filters:quality(85)/5/6/b/php9jrb65.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Astrid et Raphaëlle
+francetv://program/france-2_astrid-et-raphaelle
 #EXTINF:-1 tvg-id="francetv-cf141e72-8593-4da2-b89a-27c9ca7cfcf3" tvg-logo="https://medias.france.tv/0el7EbwYj11qzaYtYBtzDZasVBA/400x0/filters:quality(85)/8/9/6/111d50249527445ba2afef8ce2990698.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Complément d'enquête — Dette : qui a coulé la France ?
 francetv://cf141e72-8593-4da2-b89a-27c9ca7cfcf3
 #EXTINF:-1 tvg-id="francetv-37dae58a-5c9c-46f7-9523-fcfe6a11257e" tvg-logo="https://medias.france.tv/K9_B9fjPUHAe0U1GKu2R5BwH8lk/400x0/filters:quality(85)/0/e/5/4c2bbf66bdca44f8b865cb3489ce75e0.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Capitaine Marleau à Saint-Tropez
 francetv://37dae58a-5c9c-46f7-9523-fcfe6a11257e
+#EXTINF:-1 tvg-id="francetv-d86f750b-b96e-4a42-b889-07a4caa8fd28" tvg-logo="https://medias.france.tv/HuTH1GBHeRUHzTniSVRssL1qxHY/400x0/filters:quality(85)/f/b/0/773d169e61f14392ac0c194db25090bf.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Envoyé spécial — Émission du jeudi 3 décembre 2026
+francetv://d86f750b-b96e-4a42-b889-07a4caa8fd28
 #EXTINF:-1 tvg-id="francetv-c42242a5-9683-4c48-9a17-1cbd87418be4" tvg-logo="https://medias.france.tv/NZqo3L9ac4fbp4rSwKZbXgnXv3I/400x0/filters:quality(85)/x/s/c/php8qqcsx.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",L'amour ouf
 francetv://c42242a5-9683-4c48-9a17-1cbd87418be4
 #EXTINF:-1 tvg-id="francetv-da2d7fba-ed3a-4414-8f70-fd78eae48779" tvg-logo="https://medias.france.tv/-eY6NukLHQxFkJnvENkRyFD2eDg/400x0/filters:quality(85)/8/a/2/8feb2b20c35a4f48bb0f8b907cfe62a8.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Tous différents !
@@ -19829,14 +19833,8 @@ francetv://da2d7fba-ed3a-4414-8f70-fd78eae48779
 francetv://c7936350-96c0-4e73-9406-600daadb5c3a
 #EXTINF:-1 tvg-id="francetv-prog-france-2_noir-comme-neige" tvg-logo="https://medias.france.tv/t8fnFG-GysTsmEGOUV8XKKWjmTc/400x0/filters:quality(85)/f/s/t/php5oatsf.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Noir comme neige
 francetv://program/france-2_noir-comme-neige
-#EXTINF:-1 tvg-id="francetv-prog-france-2_un-dimanche-a-la-campagne" tvg-logo="https://medias.france.tv/byhiE8YdjN6gKpqLtIaabKiEO9U/400x533/filters:quality(85)/5/b/c/50ec46b8a7874b40a3f754f3e2209cb5.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Un dimanche à la campagne
-francetv://program/france-2_un-dimanche-a-la-campagne
-#EXTINF:-1 tvg-id="francetv-88188528-20fb-4539-b5ed-d1a053de9a5b" tvg-logo="https://medias.france.tv/X1Yl_MrusIhbFLJaMI7x9rkxrx0/400x0/filters:quality(85)/4/9/8/6884bb12cc3a43cdaf384082fa473894.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",100 % logique : la réponse est sous vos yeux — Émission du samedi 28 novembre 2026
-francetv://88188528-20fb-4539-b5ed-d1a053de9a5b
 #EXTINF:-1 tvg-id="francetv-b4f0ceeb-c59c-4c77-9699-eb8da7b40b32" tvg-logo="https://medias.france.tv/1uPAhZET_Zqtcw_3_X2XKRCjxuc/400x0/filters:quality(85)/m/q/p/phpxggpqm.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Les rencontres du Papotin — Jamel Debbouze
 francetv://b4f0ceeb-c59c-4c77-9699-eb8da7b40b32
-#EXTINF:-1 tvg-id="francetv-prog-france-2_astrid-et-raphaelle" tvg-logo="https://medias.france.tv/mwh6heJQbq4Z0zb9IwH_vnNWShM/400x0/filters:quality(85)/5/6/b/php9jrb65.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Astrid et Raphaëlle
-francetv://program/france-2_astrid-et-raphaelle
 #EXTINF:-1 tvg-id="francetv-d705c429-c1bc-4945-9c25-f93e5ee4a4a9" tvg-logo="https://medias.france.tv/n9Kg1KLkUJgtKUxjNPcmdLAORtU/400x0/filters:quality(85)/v/m/a/php2rsamv.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Le plus beau pays du monde opus 4 — Le plus beau pays du monde, Opus 4
 francetv://d705c429-c1bc-4945-9c25-f93e5ee4a4a9
 #EXTINF:-1 tvg-id="francetv-prog-series-et-fictions_series-drame_les-disparus-des-argonnes" tvg-logo="https://medias.france.tv/OxnTOqA6arPHcYmXBqClhaCoWO0/400x0/filters:quality(85)/r/7/n/phpepqn7r.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Les disparus des Argonnes
@@ -19885,6 +19883,8 @@ francetv://program/france-2_affaire-conclue-tout-le-monde-a-quelque-chose-a-vend
 francetv://program/france-2_affaire-conclue-la-vie-des-objets
 #EXTINF:-1 tvg-id="francetv-prog-france-2_quelle-epoque" tvg-logo="https://medias.france.tv/3K96_4N0gaS8bhbc2NvxfXJKRoI/400x0/filters:quality(85)/g/n/y/phplb6yng.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Quelle époque !
 francetv://program/france-2_quelle-epoque
+#EXTINF:-1 tvg-id="francetv-prog-france-2_un-dimanche-a-la-campagne" tvg-logo="https://medias.france.tv/YAKpzAd3EXKMxQN5awfFx1_q7io/400x533/filters:quality(85)/5/i/u/php12iui5.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Un dimanche à la campagne
+francetv://program/france-2_un-dimanche-a-la-campagne
 #EXTINF:-1 tvg-id="francetv-prog-france-2_les-rencontres-du-papotin" tvg-logo="https://medias.france.tv/GCOkJBTIELZNh3OBsCvtJ-m0GQg/400x533/filters:quality(85)/e/o/d/phpmnadoe.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Les rencontres du Papotin
 francetv://program/france-2_les-rencontres-du-papotin
 #EXTINF:-1 tvg-id="francetv-prog-france-2_beau-geste" tvg-logo="https://medias.france.tv/cNsZLdu1r9iYFWPt58vGREUHPkY/400x533/filters:quality(85)/r/a/l/phpgzdlar.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Beau geste
@@ -19973,6 +19973,8 @@ francetv://program/france-2_tout-le-monde-veut-prendre-sa-place
 francetv://program/france-2_n-oubliez-pas-les-paroles
 #EXTINF:-1 tvg-id="francetv-prog-france-2_les-enfants-de-la-tele" tvg-logo="https://medias.france.tv/3QsAo7ZiJ9NRMERZWm2DwZzOVZ4/400x0/filters:quality(85)/i/v/p/php0kgpvi.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Les enfants de la télé
 francetv://program/france-2_les-enfants-de-la-tele
+#EXTINF:-1 tvg-id="francetv-prog-france-2_telethon" tvg-logo="https://medias.france.tv/0VXQNReXv2bZm1AOgJWD2KqrjBQ/400x533/filters:quality(85)/2/6/b/3e74fcded6494b0b9740836d32632b62.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",Téléthon
+francetv://program/france-2_telethon
 #EXTINF:-1 tvg-id="francetv-prog-documentaires_documentaires-societe_perrier-a-la-source-du-scandale" tvg-logo="https://medias.france.tv/I12R5oNs93MLzPyxEvhfN47yBxo/1600x1200/filters:quality(85)/1/6/b/36ed5a93483f42c0b523bf0a1115bb61.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",Perrier, à la source du scandale
 francetv://program/documentaires_documentaires-societe_perrier-a-la-source-du-scandale
 #EXTINF:-1 tvg-id="francetv-prog-france-3_tom-et-lola" tvg-logo="https://medias.france.tv/Rpa0p_14G4ONTmnms18w_rxZw2Q/400x533/filters:quality(85)/e/c/w/phptl2wce.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",Tom et Lola
@@ -22029,35 +22031,35 @@ francetv://program/enfants_neuf-douze-ans_zombie-lars
 francetv://program/enfants_six-huit-ans_fifi-brindacier
 #EXTINF:-1 tvg-id="francetv-86d7bd71-3461-4632-8a90-7744d75c67aa" tvg-logo="https://medias.france.tv/IDWGMBonOgaTPwnM84t4CbQr8Mc/400x0/filters:quality(85)/5/9/1/9f94a37fdbfa473985906afee7ee2195.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Science grand format — Le souffle de la Terre
 francetv://86d7bd71-3461-4632-8a90-7744d75c67aa
-#EXTINF:-1 tvg-id="francetv-0fe59a62-094e-4fea-a72c-d8cd0a8bdfab" tvg-logo="https://medias.france.tv/2PqjbUxUvyISG15XXWqTF6gFksQ/400x0/filters:quality(85)/7/5/d/229cde7e26e24833b4fd2bd2909cfd57.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Des Racines et Des Ailes — En pays toulousain : de la Garonne au canal du Midi
-francetv://0fe59a62-094e-4fea-a72c-d8cd0a8bdfab
-#EXTINF:-1 tvg-id="francetv-659466e0-9b5b-43fc-9880-5c15222c3618" tvg-logo="https://medias.france.tv/xPp5qCJ0jcY7IR1YoG-vvD88ppI/400x0/filters:quality(85)/5/1/4/fc9eee512797431f8332b800c74cf415.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Tous différents ! le Doc
-francetv://659466e0-9b5b-43fc-9880-5c15222c3618
-#EXTINF:-1 tvg-id="francetv-e936c8bd-70e4-4fb9-9725-033d8cabae64" tvg-logo="https://medias.france.tv/kvfWmoSw2oyql8y8tbvCrwduio8/400x0/filters:quality(85)/0/5/d/261eef23dc3745618c711c9511cdfd50.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",En tension au Japon avec HugoDécrypte
-francetv://e936c8bd-70e4-4fb9-9725-033d8cabae64
 #EXTINF:-1 tvg-id="francetv-3587bfe8-0bd2-4665-b4d4-b630cb593110" tvg-logo="https://medias.france.tv/nYz4ajIHdkSOfkBIPOzzyOaqXYk/400x0/filters:quality(85)/4/4/5/5871c0b0606546e6a8670b03e4953544.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Téléthon, tout pour la vie
 francetv://3587bfe8-0bd2-4665-b4d4-b630cb593110
+#EXTINF:-1 tvg-id="francetv-prog-documentaires_documentaires-societe_vies-de-famille" tvg-logo="https://medias.france.tv/-4YgYlwx7cOBBVRAinmthZVnP94/400x533/filters:quality(85)/f/c/j/php6gvjcf.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Vies de famille
+francetv://program/documentaires_documentaires-societe_vies-de-famille
+#EXTINF:-1 tvg-id="francetv-e936c8bd-70e4-4fb9-9725-033d8cabae64" tvg-logo="https://medias.france.tv/kvfWmoSw2oyql8y8tbvCrwduio8/400x0/filters:quality(85)/0/5/d/261eef23dc3745618c711c9511cdfd50.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",En tension au Japon avec HugoDécrypte
+francetv://e936c8bd-70e4-4fb9-9725-033d8cabae64
+#EXTINF:-1 tvg-id="francetv-659466e0-9b5b-43fc-9880-5c15222c3618" tvg-logo="https://medias.france.tv/xPp5qCJ0jcY7IR1YoG-vvD88ppI/400x0/filters:quality(85)/5/1/4/fc9eee512797431f8332b800c74cf415.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Tous différents ! le Doc
+francetv://659466e0-9b5b-43fc-9880-5c15222c3618
+#EXTINF:-1 tvg-id="francetv-0fe59a62-094e-4fea-a72c-d8cd0a8bdfab" tvg-logo="https://medias.france.tv/2PqjbUxUvyISG15XXWqTF6gFksQ/400x0/filters:quality(85)/7/5/d/229cde7e26e24833b4fd2bd2909cfd57.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Des Racines et Des Ailes — En pays toulousain : de la Garonne au canal du Midi
+francetv://0fe59a62-094e-4fea-a72c-d8cd0a8bdfab
 #EXTINF:-1 tvg-id="francetv-prog-documentaires_documentaires-societe_perrier-a-la-source-du-scandale" tvg-logo="https://medias.france.tv/I12R5oNs93MLzPyxEvhfN47yBxo/1600x1200/filters:quality(85)/1/6/b/36ed5a93483f42c0b523bf0a1115bb61.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Perrier, à la source du scandale
 francetv://program/documentaires_documentaires-societe_perrier-a-la-source-du-scandale
 #EXTINF:-1 tvg-id="francetv-prog-documentaires_documentaires-societe_zones-d-ombre" tvg-logo="https://medias.france.tv/deu8HBz4GwRa0XE-zqAvCXOkAgQ/1600x1200/filters:quality(85)/i/b/v/phperyvbi.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Zones d'ombre, les meurtres non élucidés de Michel Fourniret
 francetv://program/documentaires_documentaires-societe_zones-d-ombre
-#EXTINF:-1 tvg-id="francetv-0d9dcd58-e964-47f5-a89b-bcfe725ca476" tvg-logo="https://medias.france.tv/8iuWOpvzWPXXEDIl1XTgSMSJSSM/400x0/filters:quality(85)/j/d/j/phpg35jdj.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",GTA, le jeu no limit
-francetv://0d9dcd58-e964-47f5-a89b-bcfe725ca476
 #EXTINF:-1 tvg-id="francetv-3bcff045-f49e-4c20-9842-4a5afaccf5a1" tvg-logo="https://medias.france.tv/n5Uk5n7YoIGjrgNpojqy1dS563M/400x0/filters:quality(85)/9/9/0/e806ebe8ff8d4377aa077c186ee06099.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Enquête de santé — Les secrets d'une bonne digestion
 francetv://3bcff045-f49e-4c20-9842-4a5afaccf5a1
+#EXTINF:-1 tvg-id="francetv-0d9dcd58-e964-47f5-a89b-bcfe725ca476" tvg-logo="https://medias.france.tv/8iuWOpvzWPXXEDIl1XTgSMSJSSM/400x0/filters:quality(85)/j/d/j/phpg35jdj.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",GTA, le jeu no limit
+francetv://0d9dcd58-e964-47f5-a89b-bcfe725ca476
 #EXTINF:-1 tvg-id="francetv-35c178b5-f058-478d-867f-b18a04f7bd6d" tvg-logo="https://medias.france.tv/YbRCCB4lG_-9-w3_c5572T6ySzk/400x0/filters:quality(85)/2/9/c/712cc87416084c3db12e1b481bd58c92.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Charlemagne, de l'empereur au mythe planétaire
 francetv://35c178b5-f058-478d-867f-b18a04f7bd6d
-#EXTINF:-1 tvg-id="francetv-7ade2347-085c-4fe2-852a-b38cd05f6e01" tvg-logo="https://medias.france.tv/lyn5MEOYBRWvoumKqQWlKQ-jiQw/400x0/filters:quality(85)/3/0/6/27e7b10c242849afab97a8439e2c7603.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Échappées belles — La Sardaigne, fascinante et sauvage
-francetv://7ade2347-085c-4fe2-852a-b38cd05f6e01
 #EXTINF:-1 tvg-id="francetv-6424db0d-6a08-436a-a1d1-02c964b3e428" tvg-logo="https://medias.france.tv/rmjZt2p0vDZbhkE3eL8SBAPD0p0/400x0/filters:quality(85)/m/l/t/phpdzotlm.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Sur le front — Bio : qui a vidé nos champs ?
 francetv://6424db0d-6a08-436a-a1d1-02c964b3e428
-#EXTINF:-1 tvg-id="francetv-0ab27057-2657-40fa-8491-fc6ed72d081d" tvg-logo="https://medias.france.tv/FaIDVItG7Da9nZYQKElcyykHg7o/400x0/filters:quality(85)/l/4/7/phpmg274l.png" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Charlie Chaplin, le génie de la liberté
-francetv://0ab27057-2657-40fa-8491-fc6ed72d081d
+#EXTINF:-1 tvg-id="francetv-7ade2347-085c-4fe2-852a-b38cd05f6e01" tvg-logo="https://medias.france.tv/lyn5MEOYBRWvoumKqQWlKQ-jiQw/400x0/filters:quality(85)/3/0/6/27e7b10c242849afab97a8439e2c7603.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Échappées belles — La Sardaigne, fascinante et sauvage
+francetv://7ade2347-085c-4fe2-852a-b38cd05f6e01
 #EXTINF:-1 tvg-id="francetv-3587bfe8-0bd2-4665-b4d4-b630cb593110" tvg-logo="https://medias.france.tv/nYz4ajIHdkSOfkBIPOzzyOaqXYk/400x0/filters:quality(85)/4/4/5/5871c0b0606546e6a8670b03e4953544.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",Téléthon, tout pour la vie
 francetv://3587bfe8-0bd2-4665-b4d4-b630cb593110
 #EXTINF:-1 tvg-id="francetv-3bcff045-f49e-4c20-9842-4a5afaccf5a1" tvg-logo="https://medias.france.tv/n5Uk5n7YoIGjrgNpojqy1dS563M/400x0/filters:quality(85)/9/9/0/e806ebe8ff8d4377aa077c186ee06099.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",Enquête de santé — Les secrets d'une bonne digestion
 francetv://3bcff045-f49e-4c20-9842-4a5afaccf5a1
-#EXTINF:-1 tvg-id="francetv-ed4aee70-07f9-4f5e-99ec-7802686bfcb3" tvg-logo="https://medias.france.tv/tq1xw1u8QE0WaMTLK385v7DISug/400x0/filters:quality(85)/3/2/f/8937b54ebef6466383b50218c984df23.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",Les docs de La grande librairie — Stendhal
+#EXTINF:-1 tvg-id="francetv-ed4aee70-07f9-4f5e-99ec-7802686bfcb3" tvg-logo="https://medias.france.tv/kwvYR8ZKSsXCyyHVZOrclxEb9vA/400x0/filters:quality(85)/7/9/5/36c43a7cd11d4c1eb2b9af88191ed597.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",Les docs de La grande librairie — Stendhal
 francetv://ed4aee70-07f9-4f5e-99ec-7802686bfcb3
 #EXTINF:-1 tvg-id="francetv-843d3304-ea1e-43ee-8efd-3eaeab5a5e1f" tvg-logo="https://medias.france.tv/WlJHqHPhrDi34bgGFFAJDDdfRUs/400x0/filters:quality(85)/d/n/z/phpkn4znd.png" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",La France en vrai - Grand Est — Drogues, l'urgence d'une autre politique
 francetv://843d3304-ea1e-43ee-8efd-3eaeab5a5e1f
@@ -23121,14 +23123,16 @@ francetv://bf5087fe-aabc-11f1-8519-957ddefc544d
 francetv://cb1aa7a4-aabc-11f1-8519-957ddefc544d
 #EXTINF:-1 tvg-id="francetv-c478740e-2839-11f1-835a-957ddefc544d" tvg-logo="https://medias.france.tv/2fP1wGstPaXhtCxLcQS-4je2jVs/400x0/filters:quality(85)/9/6/9/7e27f61b04594007aa89c17b1fd05969.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Découvrir un film","L'avenir" : Son mari lui fait une annonce difficile
 francetv://c478740e-2839-11f1-835a-957ddefc544d
-#EXTINF:-1 tvg-id="francetv-cf141e72-8593-4da2-b89a-27c9ca7cfcf3" tvg-logo="https://medias.france.tv/0el7EbwYj11qzaYtYBtzDZasVBA/400x0/filters:quality(85)/8/9/6/111d50249527445ba2afef8ce2990698.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Notre sélection",Complément d'enquête — Dette : qui a coulé la France ?
-francetv://cf141e72-8593-4da2-b89a-27c9ca7cfcf3
 #EXTINF:-1 tvg-id="francetv-d86f750b-b96e-4a42-b889-07a4caa8fd28" tvg-logo="https://medias.france.tv/HuTH1GBHeRUHzTniSVRssL1qxHY/400x0/filters:quality(85)/f/b/0/773d169e61f14392ac0c194db25090bf.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Notre sélection",Envoyé spécial — Émission du jeudi 3 décembre 2026
 francetv://d86f750b-b96e-4a42-b889-07a4caa8fd28
-#EXTINF:-1 tvg-id="francetv-prog-documentaires_documentaires-societe_perrier-a-la-source-du-scandale" tvg-logo="https://medias.france.tv/I12R5oNs93MLzPyxEvhfN47yBxo/1600x1200/filters:quality(85)/1/6/b/36ed5a93483f42c0b523bf0a1115bb61.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Notre sélection",Perrier, à la source du scandale
-francetv://program/documentaires_documentaires-societe_perrier-a-la-source-du-scandale
+#EXTINF:-1 tvg-id="francetv-cf141e72-8593-4da2-b89a-27c9ca7cfcf3" tvg-logo="https://medias.france.tv/0el7EbwYj11qzaYtYBtzDZasVBA/400x0/filters:quality(85)/8/9/6/111d50249527445ba2afef8ce2990698.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Notre sélection",Complément d'enquête — Dette : qui a coulé la France ?
+francetv://cf141e72-8593-4da2-b89a-27c9ca7cfcf3
+#EXTINF:-1 tvg-id="francetv-prog-france-2_telethon" tvg-logo="https://medias.france.tv/0VXQNReXv2bZm1AOgJWD2KqrjBQ/400x533/filters:quality(85)/2/6/b/3e74fcded6494b0b9740836d32632b62.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Notre sélection",Téléthon
+francetv://program/france-2_telethon
 #EXTINF:-1 tvg-id="francetv-3587bfe8-0bd2-4665-b4d4-b630cb593110" tvg-logo="https://medias.france.tv/nYz4ajIHdkSOfkBIPOzzyOaqXYk/400x0/filters:quality(85)/4/4/5/5871c0b0606546e6a8670b03e4953544.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Notre sélection",Téléthon, tout pour la vie
 francetv://3587bfe8-0bd2-4665-b4d4-b630cb593110
+#EXTINF:-1 tvg-id="francetv-prog-documentaires_documentaires-societe_perrier-a-la-source-du-scandale" tvg-logo="https://medias.france.tv/I12R5oNs93MLzPyxEvhfN47yBxo/1600x1200/filters:quality(85)/1/6/b/36ed5a93483f42c0b523bf0a1115bb61.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Notre sélection",Perrier, à la source du scandale
+francetv://program/documentaires_documentaires-societe_perrier-a-la-source-du-scandale
 #EXTINF:-1 tvg-id="francetv-prog-france-2_ca-commence-aujourd-hui" tvg-logo="https://medias.france.tv/f7-g4Tjv1m8jipswH20j17wyTPg/400x533/filters:quality(85)/s/u/f/phpqe7fus.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Notre sélection",Ça commence aujourd'hui
 francetv://program/france-2_ca-commence-aujourd-hui
 #EXTINF:-1 tvg-id="francetv-3bcff045-f49e-4c20-9842-4a5afaccf5a1" tvg-logo="https://medias.france.tv/n5Uk5n7YoIGjrgNpojqy1dS563M/400x0/filters:quality(85)/9/9/0/e806ebe8ff8d4377aa077c186ee06099.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Notre sélection",Enquête de santé — Les secrets d'une bonne digestion
@@ -23159,6 +23163,14 @@ francetv://18220e24-230e-48b7-ab21-def027b9986a
 francetv://3fd5453d-972f-4332-9c4d-8c26397437f1
 #EXTINF:-1 tvg-id="francetv-prog-france-5_la-tragedie-du-sang-contamine" tvg-logo="https://medias.france.tv/RWNVftv3NuxswbUgAhtp2dm4_qg/400x0/filters:quality(85)/j/i/d/phpfmrdij.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Notre sélection",La tragédie du sang contaminé
 francetv://program/france-5_la-tragedie-du-sang-contamine
+#EXTINF:-1 tvg-id="francetv-prog-france-2_telethon" tvg-logo="https://medias.france.tv/n9DAvYoFkPARkI-9fy1s9G82Yn8/400x0/filters:quality(85)/f/3/2/948edae4198241d0818092cccadd423f.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Téléthon : 40 ans de combats et de victoires",Téléthon
+francetv://program/france-2_telethon
+#EXTINF:-1 tvg-id="francetv-3587bfe8-0bd2-4665-b4d4-b630cb593110" tvg-logo="https://medias.france.tv/nYz4ajIHdkSOfkBIPOzzyOaqXYk/400x0/filters:quality(85)/4/4/5/5871c0b0606546e6a8670b03e4953544.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Téléthon : 40 ans de combats et de victoires",Téléthon, tout pour la vie
+francetv://3587bfe8-0bd2-4665-b4d4-b630cb593110
+#EXTINF:-1 tvg-id="francetv-747f8721-b329-42bf-8bfb-270ce455c01e" tvg-logo="https://medias.france.tv/wwcxxrw7QvIrAS2bid2dDAjPrjA/400x0/filters:quality(85)/3/8/1/8846903e404e4c2f8af9c59844986183.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Téléthon : 40 ans de combats et de victoires",Icônes — 1987 : Jerry Lewis, parrain du premier Téléthon en France
+francetv://747f8721-b329-42bf-8bfb-270ce455c01e
+#EXTINF:-1 tvg-id="francetv-447d2995-9912-44bc-bddf-80494fd4eec7" tvg-logo="https://medias.france.tv/rzadFIJEsX6RX-HDer6g1lbEr5Y/400x0/filters:quality(85)/7/2/8/a4e573e719724b6084bafa44245ef827.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Téléthon : 40 ans de combats et de victoires",Nos années télé — 1987 : dans un centre d'appel du premier Téléthon
+francetv://447d2995-9912-44bc-bddf-80494fd4eec7
 #EXTINF:-1 tvg-id="francetv-15cd535f-ffaf-4066-80f3-aa52686cdf60" tvg-logo="https://medias.france.tv/McU6Xq9pFHCYC9ZCSNTOS29XLEc/400x0/filters:quality(85)/1/f/f/087848fe1bd748a4b4c7103f31f01ff1.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Lumière sur le handicap",Amours trisomiques, l'amour des siens
 francetv://15cd535f-ffaf-4066-80f3-aa52686cdf60
 #EXTINF:-1 tvg-id="francetv-prog-documentaires_documentaires-voyage_partenaires-particuliers-un-voyage-pas-comme-les-autres" tvg-logo="https://medias.france.tv/HRkyvBjcGEDpNclaDcUwUj4YoxY/400x0/filters:quality(85)/j/c/n/phpejhncj.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Lumière sur le handicap",Partenaires particuliers, un voyage pas comme les autres
