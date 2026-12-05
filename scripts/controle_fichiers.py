@@ -16,7 +16,7 @@ Bibliothèque standard uniquement.
 import json, os, sys, time, urllib.error, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
-BASE = "https://onyx-index-test.logami61250.workers.dev"
+BASE = "https://db.velkara.net"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 PAUSE_PAR_SERVEUR = 5
 
