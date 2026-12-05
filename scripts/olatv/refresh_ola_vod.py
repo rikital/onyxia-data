@@ -60,6 +60,29 @@ import refresh_olatv as ola   # protocole API OLA (get_mac) — pas de main() à
 
 CIDS_PATH = os.environ.get("OLA_CIDS", "data/olatv/live-cids.json")
 OUT_PATH = os.environ.get("OLA_VOD_OUT", "data/olatv/ola-vod-fr.json")
+# 2026-12-05 (user : portails Stalker ajoutes a la main pour les films/series) : lus EN PLUS
+#   du registre OLA. Memes handshake / sonder / aspirer que les portails OLA.
+PORTAILS_EXTRA_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "portails_extra.txt")
+
+def lire_portails_extra():
+    """portails_extra.txt : une ligne « base  mac1[,mac2,...] » -> couples (base, mac)."""
+    if not os.path.exists(PORTAILS_EXTRA_PATH):
+        return []
+    out = []
+    for ln in open(PORTAILS_EXTRA_PATH, encoding="utf-8"):
+        ln = ln.strip()
+        if not ln or ln.startswith("#"):
+            continue
+        parts = ln.split(None, 1)
+        if len(parts) < 2:
+            continue
+        base = parts[0].rstrip("/")
+        for mac in re.split(r"[\s,]+", parts[1]):
+            mac = mac.strip().upper()
+            if re.match(r"^([0-9A-F]{2}:){5}[0-9A-F]{2}$", mac):
+                out.append((base, mac))
+    log("portails_extra : %d portail(s), %d MAC" % (len({b for b, _ in out}), len(out)))
+    return out
 MAX_CIDS = int(os.environ.get("OLA_VOD_MAX_CIDS", "5000"))
 MACS_PAR_HOTE = 8          # MAC valides gardées par portail (secours à la lecture)
 MACS_ESSAIS = 60           # MAC essayées au plus par portail
@@ -228,6 +251,7 @@ def main():
     log("%d cids" % len(cids))
     with ThreadPoolExecutor(16) as ex:
         paires = [x for x in ex.map(lambda c: (lambda r: r)(ola.get_mac(c)), cids) if x]
+    paires += lire_portails_extra()
     # 2026-09-26 (user : « changer d'adresse MAC, si tu peux en avoir plusieurs différentes, ça
     #   peut débloquer ») : on garde TOUTES les MAC connues de chaque portail (jusqu'à 106 pour
     #   certains) et on les essaie une par une jusqu'à en avoir MACS_PAR_HOTE qui marchent,
