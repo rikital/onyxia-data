@@ -299,7 +299,8 @@ def main():
         series = aspirer_series(membres[0]["p"], membres[0].get("scats") or {})
         if not films and not series:
             continue
-        out_g[str(gi)] = [{"b": m["b"], "m": m["m"]} for m in membres]
+        # 2026-12-05 : "p": 1 = portail ajouté à la main (portails_extra.txt) -> affiché « Ciné Prime » dans l'appli.
+        out_g[str(gi)] = [dict({"b": m["b"], "m": m["m"]}, **({"p": 1} if V.hote_de(m["b"]) in V.HOTES_EXTRA else {})) for m in membres]
         for f in films:
             f["g"] = gi
         for x in series:
