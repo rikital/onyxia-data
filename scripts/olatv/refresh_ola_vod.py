@@ -64,6 +64,13 @@ OUT_PATH = os.environ.get("OLA_VOD_OUT", "data/olatv/ola-vod-fr.json")
 #   du registre OLA. Memes handshake / sonder / aspirer que les portails OLA.
 PORTAILS_EXTRA_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "portails_extra.txt")
 
+HOTES_EXTRA = set()
+
+
+def hote_de(base):
+    return re.sub(r"^https?://", "", base).split("/")[0].lower()
+
+
 def lire_portails_extra():
     """portails_extra.txt : une ligne « base  mac1[,mac2,...] » -> couples (base, mac)."""
     if not os.path.exists(PORTAILS_EXTRA_PATH):
@@ -81,6 +88,7 @@ def lire_portails_extra():
             mac = mac.strip().upper()
             if re.match(r"^([0-9A-F]{2}:){5}[0-9A-F]{2}$", mac):
                 out.append((base, mac))
+                HOTES_EXTRA.add(hote_de(base))
     log("portails_extra : %d portail(s), %d MAC" % (len({b for b, _ in out}), len(out)))
     return out
 MAX_CIDS = int(os.environ.get("OLA_VOD_MAX_CIDS", "5000"))
@@ -258,7 +266,7 @@ def main():
     #   au lieu des 8 premières seulement. Chemin /c/portal.php essayé si /portal.php échoue.
     par_hote = {}
     for base, mac in paires:
-        hote = re.sub(r"^https?://", "", base).split("/")[0].lower()
+        hote = hote_de(base)
         ent = par_hote.setdefault(hote, [base.rstrip("/"), []])
         if mac not in ent[1]:
             ent[1].append(mac)
@@ -277,6 +285,8 @@ def main():
                 if i:
                     time.sleep(2)
                 s = sonder(base + chemin, mac)
+                if hote_de(base) in HOTES_EXTRA:   # diagnostic MAC par MAC (portails ajoutés à la main)
+                    log("  MAC %s %s%s : %s" % (mac, base, chemin, "OK" if (s and s != "RESEAU") else ("COUPE" if s == "RESEAU" else "refus")))
                 if s == "RESEAU":
                     log("  %s : connexion coupée par le portail → on n'insiste plus ce passage" % base)
                     return ok
