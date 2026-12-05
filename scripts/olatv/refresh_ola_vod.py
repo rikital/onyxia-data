@@ -279,6 +279,9 @@ def main():
     def sonder_hote(ent):
         base, macs = ent
         ok = []
+        # Portails ajoutés à la main (zk/un.1.az11111.com) : le portail bannit l'adresse dès la
+        #   5e MAC différente ; on en garde 3 pour qu'il reste de quoi télécharger le catalogue.
+        limite = 3 if hote_de(base) in HOTES_EXTRA else MACS_PAR_HOTE
         for chemin in ("", "/c"):
             refus = 0
             for i, mac in enumerate(macs[:MACS_ESSAIS]):
@@ -287,17 +290,16 @@ def main():
                 s = sonder(base + chemin, mac)
                 if hote_de(base) in HOTES_EXTRA:   # diagnostic MAC par MAC (portails ajoutés à la main)
                     log("  MAC %s %s%s : %s" % (mac, base, chemin, "OK" if (s and s != "RESEAU") else ("COUPE" if s == "RESEAU" else "refus")))
-                if s == "RESEAU":
-                    log("  %s : connexion coupée par le portail → on n'insiste plus ce passage" % base)
-                    return ok
-                if s:
+                if s and s != "RESEAU":
                     ok.append(s)
                     refus = 0
-                    if len(ok) >= MACS_PAR_HOTE:
+                    if len(ok) >= limite:
                         return ok
                 else:
+                    # 2026-12-05 : une coupure compte comme un refus (avant : abandon immédiat du
+                    #   portail, ~80 portails perdus, index tombé de 24 872 à 15 881 films).
                     refus += 1
-                    if refus >= 3 and not ok:
+                    if refus >= 3:
                         break
             if ok:
                 return ok
