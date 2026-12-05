@@ -279,9 +279,10 @@ def main():
     def sonder_hote(ent):
         base, macs = ent
         ok = []
-        # Portails ajoutés à la main (zk/un.1.az11111.com) : le portail bannit l'adresse dès la
-        #   5e MAC différente ; on en garde 3 pour qu'il reste de quoi télécharger le catalogue.
-        limite = 3 if hote_de(base) in HOTES_EXTRA else MACS_PAR_HOTE
+        # Portails ajoutés à la main (zk/un.1.az11111.com) : le portail bannit l'adresse au-delà de
+        #   ~4 connexions (toutes adresses du portail confondues). Avec 3 MAC x 2 adresses, le
+        #   catalogue revenait vide (0 film). Une seule MAC par adresse : le catalogue passe.
+        limite = 1 if hote_de(base) in HOTES_EXTRA else MACS_PAR_HOTE
         for chemin in ("", "/c"):
             refus = 0
             for i, mac in enumerate(macs[:MACS_ESSAIS]):
