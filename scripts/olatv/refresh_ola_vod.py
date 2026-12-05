@@ -178,6 +178,12 @@ def titre_propre(nom):
     return t, annee
 
 def aspirer(p, cats):
+    # 2026-12-05 : la session ouverte au sondage a souvent expiré quand vient le tour du groupe
+    #   (20 min plus tard) -> catalogue vide (« 0 films » partout). On se reconnecte d'abord.
+    try:
+        p.connecter()
+    except Exception:
+        pass
     films, vus = [], set()
     for cid, cnom in cats.items():
         page, recus = 1, 0
@@ -314,7 +320,12 @@ def main():
     out_g, out_f, out_s = {}, [], []
     for gi, (sig, membres) in enumerate(sorted(groupes.items(), key=lambda kv: -len(kv[1]))):
         log("groupe %d : %d portails, %d catégories FR" % (gi, len(membres), len(membres[0]["cats"])))
-        films = aspirer(membres[0]["p"], membres[0]["cats"])
+        films = []
+        for m in membres[:3]:   # si un portail rend un catalogue vide, on essaie le suivant du groupe
+            films = aspirer(m["p"], m["cats"])
+            if films:
+                break
+            log("  %s : catalogue vide, portail suivant du groupe" % m["b"])
         series = []   # séries : script à part, refresh_ola_series.py (user : « indépendant »)
         if not films and not series:
             continue
