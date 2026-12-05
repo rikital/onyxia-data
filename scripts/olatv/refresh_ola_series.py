@@ -61,6 +61,9 @@ socket.getaddrinfo = _gai_doh
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import refresh_olatv as ola   # protocole API OLA (get_mac) — pas de main() à l'import
+# 2026-12-05 : portails ajoutés à la main (portails_extra.txt), le MÊME fichier que les films
+#   (user : « un seul endroit » pour les liens et les MAC).
+import refresh_ola_vod as V
 
 CIDS_PATH = os.environ.get("OLA_CIDS", "data/olatv/live-cids.json")
 OUT_PATH = os.environ.get("OLA_SERIES_OUT", "data/olatv/ola-series-fr.json")
@@ -192,6 +195,11 @@ def aspirer(p, cats):
     return films
 
 def aspirer_series(p, cats):
+    # 2026-12-05 : la session du sondage a pu expirer depuis -> on se reconnecte d'abord.
+    try:
+        p.connecter()
+    except Exception:
+        pass
     series, vus = [], set()
     for cid, cnom in cats.items():
         page, recus = 1, 0
@@ -235,6 +243,7 @@ def main():
     log("%d cids" % len(cids))
     with ThreadPoolExecutor(16) as ex:
         paires = [x for x in ex.map(lambda c: (lambda r: r)(ola.get_mac(c)), cids) if x]
+    paires += V.lire_portails_extra()
     # 2026-09-26 (user : « changer d'adresse MAC, si tu peux en avoir plusieurs différentes, ça
     #   peut débloquer ») : on garde TOUTES les MAC connues de chaque portail (jusqu'à 106 pour
     #   certains) et on les essaie une par une jusqu'à en avoir MACS_PAR_HOTE qui marchent,
@@ -249,15 +258,26 @@ def main():
     def sonder_hote(ent):
         base, macs = ent
         ok = []
+        # Portails ajoutés à la main : UNE seule MAC par adresse (le portail zk/un.1.az11111.com
+        #   coupe l'adresse au-delà de ~4 MAC), et arrêt après 3 refus de suite.
+        extra = V.hote_de(base) in V.HOTES_EXTRA
+        limite = 1 if extra else MACS_PAR_HOTE
         for chemin in ("", "/c"):
+            refus = 0
             for mac in macs[:MACS_ESSAIS]:
                 s = sonder(base + chemin, mac)
+                if extra:
+                    log("  MAC %s %s%s : %s" % (mac, base, chemin, "OK" if (s and s != "RESEAU") else ("COUPE" if s == "RESEAU" else "refus")))
                 if s == "RESEAU":
                     break
                 if s:
                     ok.append(s)
-                    if len(ok) >= MACS_PAR_HOTE:
+                    if len(ok) >= limite:
                         return ok
+                elif extra:
+                    refus += 1
+                    if refus >= 3:
+                        break
             if ok:
                 return ok
         return ok
@@ -268,7 +288,12 @@ def main():
     for s in sondes:
         groupes.setdefault(s["sig"], []).append(s)
     out_g, out_f, out_s = {}, [], []
-    for gi, (sig, membres) in enumerate(sorted(groupes.items(), key=lambda kv: -len(kv[1]))):
+    # Groupes des portails ajoutés à la main EN PREMIER : ce portail ne répond plus au robot ~50 min
+    #   après le test des MAC (mesuré sur le robot des films).
+    def _ordre(kv):
+        extra = any(V.hote_de(m["b"]) in V.HOTES_EXTRA for m in kv[1])
+        return (0 if extra else 1, -len(kv[1]))
+    for gi, (sig, membres) in enumerate(sorted(groupes.items(), key=_ordre)):
         log("groupe %d : %d portails, %d catégories FR" % (gi, len(membres), len(membres[0]["cats"])))
         films = []
         series = aspirer_series(membres[0]["p"], membres[0].get("scats") or {})
