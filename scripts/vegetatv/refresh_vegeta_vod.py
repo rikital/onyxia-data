@@ -257,6 +257,9 @@ def fetch_servers():
 
 BOOT_URL = os.environ.get("VEGETA_BOOT_URL", "http://vegetatvoficial.duckdns.org/bootstrap.php")
 EXTRA_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "servers_extra.txt")
+# 2026-12-05 (user : « ajout du côté film-série, pas pour les lives ») : comptes lus par ce
+#   robot SEULEMENT (le robot des directs ne lit que servers_extra.txt).
+FILMS_EXTRA_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "films_extra.txt")
 
 def lire_bootstrap():
     """Liste actuelle de VegetaTV (11.6) : une URL get.php par ligne (+ drapeau). Échec => []."""
@@ -272,12 +275,14 @@ def lire_bootstrap():
     return [u for u in urls if u.lower().startswith("http")]
 
 def lire_extra():
-    """servers_extra.txt (comptes ajoutés à la main) : URL get.php ou « hôte utilisateur mot de passe ».
-       Le « ! » de priorité ne sert qu'aux directs."""
-    if not os.path.exists(EXTRA_PATH):
-        return []
+    """films_extra.txt (films/séries seulement) puis servers_extra.txt (directs + films) : URL
+       get.php ou « hôte utilisateur mot de passe ». Le « ! » de priorité ne sert qu'aux directs."""
+    lignes = []
+    for chemin in (FILMS_EXTRA_PATH, EXTRA_PATH):
+        if os.path.exists(chemin):
+            lignes += open(chemin, encoding="utf-8").read().splitlines()
     urls = []
-    for ln in open(EXTRA_PATH, encoding="utf-8"):
+    for ln in lignes:
         ln = ln.strip().lstrip("!").strip()
         if not ln or ln.startswith("#"):
             continue

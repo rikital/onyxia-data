@@ -1,0 +1,9 @@
+# Comptes IPTV pour les FILMS et SÉRIES seulement (Ciné Films d'ONYX Films).
+# Lu UNIQUEMENT par le robot des films (refresh_vegeta_vod.py) : rien de ce fichier
+#   n'apparaît dans les directs. Pour les directs, c'est servers_extra.txt.
+# Une ligne par compte, au choix :
+#   http://hote:port/get.php?username=XXX&password=YYY
+#   hote:port utilisateur motdepasse
+# Les lignes vides et celles qui commencent par # sont ignorées.
+# Un compte sans catalogue de films français est écarté tout seul par le robot.
+
