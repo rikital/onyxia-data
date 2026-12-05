@@ -185,7 +185,11 @@ def aspirer(p, cats):
     except Exception:
         pass
     films, vus = [], set()
+    echecs = 0   # catégories de suite en erreur dès la 1re page
     for cid, cnom in cats.items():
+        if echecs >= 3 and not films:
+            log("  %s : 3 catégories en erreur de suite → portail abandonné" % p.base)
+            break
         page, recus = 1, 0
         while page <= MAX_PAGES:
             try:
@@ -194,8 +198,15 @@ def aspirer(p, cats):
                 time.sleep(2)
                 try:
                     lst = p.js("type=vod&action=get_ordered_list&category=%s&p=%d&sortby=added" % (cid, page)) or {}
-                except Exception:
+                except Exception as e:
+                    if page == 1:
+                        echecs += 1
+                        log("  %s : erreur catalogue (%s) %s" % (p.base, cnom[:25], str(e)[:90]))
                     break
+            if page == 1:
+                echecs = 0 if (lst.get("data") if isinstance(lst, dict) else None) else echecs + 1
+                if not isinstance(lst, dict) or not lst.get("data"):
+                    log("  %s : réponse vide (%s) %s" % (p.base, cnom[:25], str(lst)[:90]))
             data = lst.get("data") or []
             if not data:
                 break
