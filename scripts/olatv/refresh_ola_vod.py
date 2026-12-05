@@ -263,18 +263,32 @@ def main():
         if mac not in ent[1]:
             ent[1].append(mac)
     log("%d portails distincts, %d MAC" % (len(par_hote), sum(len(v[1]) for v in par_hote.values())))
+    # 2026-12-05 (user : « peut-être on doit mettre un garde-fou ») — un portail ferme toutes les
+    #   connexions d'une adresse après quelques sessions rapprochées (mesuré sur zk.1.az11111.com).
+    #   Avant : jusqu'à 49 MAC essayées sur le mauvais chemin, puis encore toutes sur l'autre.
+    #   Maintenant : chemin abandonné après 3 refus de suite, 2 s entre deux MAC du même portail,
+    #   et arrêt complet du portail dès qu'il coupe la connexion.
     def sonder_hote(ent):
         base, macs = ent
         ok = []
         for chemin in ("", "/c"):
-            for mac in macs[:MACS_ESSAIS]:
+            refus = 0
+            for i, mac in enumerate(macs[:MACS_ESSAIS]):
+                if i:
+                    time.sleep(2)
                 s = sonder(base + chemin, mac)
                 if s == "RESEAU":
-                    break
+                    log("  %s : connexion coupée par le portail → on n'insiste plus ce passage" % base)
+                    return ok
                 if s:
                     ok.append(s)
+                    refus = 0
                     if len(ok) >= MACS_PAR_HOTE:
                         return ok
+                else:
+                    refus += 1
+                    if refus >= 3 and not ok:
+                        break
             if ok:
                 return ok
         return ok
