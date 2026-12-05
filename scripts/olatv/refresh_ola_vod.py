@@ -329,7 +329,13 @@ def main():
     for s in sondes:
         groupes.setdefault(s["sig"], []).append(s)
     out_g, out_f, out_s = {}, [], []
-    for gi, (sig, membres) in enumerate(sorted(groupes.items(), key=lambda kv: -len(kv[1]))):
+    # 2026-12-05 : les groupes des portails ajoutés à la main passent EN PREMIER. Le portail
+    #   zk/un.1.az11111.com ne répond plus au robot ~50 min après le test des MAC (catalogue
+    #   abandonné sur « Max retries exceeded ») : on le lit tant que la connexion est fraîche.
+    def _ordre(kv):
+        extra = any(hote_de(m["b"]) in HOTES_EXTRA for m in kv[1])
+        return (0 if extra else 1, -len(kv[1]))
+    for gi, (sig, membres) in enumerate(sorted(groupes.items(), key=_ordre)):
         log("groupe %d : %d portails, %d catégories FR" % (gi, len(membres), len(membres[0]["cats"])))
         films = []
         for m in membres[:3]:   # si un portail rend un catalogue vide, on essaie le suivant du groupe
