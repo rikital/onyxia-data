@@ -1,12 +1,15 @@
 name: tester-macs
 
-# Test lent, MAC par MAC, des portails ajoutes a la main (scripts/olatv/portails_extra.txt).
-# Ne modifie rien : le resultat est dans le journal.
+# MAC des portails ajoutes a la main (scripts/olatv/portails_extra.txt).
+# Planifie : quelques MAC a tour de role a chaque passage, etat envoye a la base (Bilan).
+# Manuel avec « portail » rempli : test lent de toutes les MAC de ce portail (journal seulement).
 on:
+  schedule:
+    - cron: '23 */3 * * *'   # toutes les 3 h
   workflow_dispatch:
     inputs:
       portail:
-        description: "Adresse du portail (vide = le premier du fichier)"
+        description: "Adresse du portail (vide = tour de role normal)"
         required: false
         default: ""
       pause:
@@ -16,11 +19,12 @@ on:
 
 permissions:
   contents: read
+  id-token: write
 
 jobs:
   tester:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
