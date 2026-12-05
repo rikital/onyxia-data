@@ -16,7 +16,7 @@ Difference avec refresh_vidara.py : pas de connexion au site (on n'a pas les
 identifiants des amis), donc les dossiers sont ceux de l'API, A PLAT : le nom
 du dossier direct, sans arborescence. C'est suffisant pour un regroupement.
 """
-import json, os, sys, time, urllib.error, urllib.parse, urllib.request
+import json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone
 
 API = "https://api.vidara.so/v1"
@@ -68,6 +68,9 @@ def dossiers_plats(cle):
         except (TypeError, ValueError):
             continue
     return out
+
+
+RE_ID = re.compile(r"^(tv)?\d{2,8}\s*-\s*")
 
 
 def fichiers_du_dossier(cle, fld_id, nom_dossier, lib):
@@ -138,6 +141,12 @@ def main():
         for it in lot:
             k = (lib, it["code"])
             if k in vus:
+                continue
+            # 2026-12-05 (user : « ça a rien à faire là ») : vidéos de pub déposées à la racine
+            #   d'un compte (« ChatGPT Unlimited mod »…). Un fichier hors dossier, de moins de
+            #   20 min et sans identifiant TMDB n'est pas un film : écarté.
+            if not it["dossier"] and 0 < it["duree"] < 1200 and not RE_ID.match(it["titre"]):
+                print(f"  écarté (hors dossier, {it['duree'] // 60} min) : {it['titre']}")
                 continue
             vus.add(k); items.append(it)
         print(f"  {len(dossiers)} dossier(s), {len(items) - n_avant} fichier(s)")
