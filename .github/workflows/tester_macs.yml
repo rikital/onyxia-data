@@ -1,0 +1,34 @@
+name: tester-macs
+
+# Test lent, MAC par MAC, des portails ajoutes a la main (scripts/olatv/portails_extra.txt).
+# Ne modifie rien : le resultat est dans le journal.
+on:
+  workflow_dispatch:
+    inputs:
+      portail:
+        description: "Adresse du portail (vide = le premier du fichier)"
+        required: false
+        default: ""
+      pause:
+        description: "Secondes entre deux MAC"
+        required: false
+        default: "30"
+
+permissions:
+  contents: read
+
+jobs:
+  tester:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests pycryptodome
+      - name: Tester les MAC
+        env:
+          PORTAIL: ${{ inputs.portail }}
+          PAUSE: ${{ inputs.pause }}
+        run: python scripts/olatv/tester_macs.py
