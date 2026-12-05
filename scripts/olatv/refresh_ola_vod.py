@@ -72,7 +72,7 @@ def hote_de(base):
 
 
 def lire_portails_extra():
-    """portails_extra.txt : une ligne « base  mac1[,mac2,...] » -> couples (base, mac)."""
+    """portails_extra.txt : une ligne « base1[|base2...]  mac1[,mac2,...] » -> couples (base, mac)."""
     if not os.path.exists(PORTAILS_EXTRA_PATH):
         return []
     out = []
@@ -83,12 +83,15 @@ def lire_portails_extra():
         parts = ln.split(None, 1)
         if len(parts) < 2:
             continue
-        base = parts[0].rstrip("/")
+        # 2026-12-05 (user : « ça nous fait un paquet de lignes pour rien ») : plusieurs adresses du
+        #   MÊME portail sur une ligne, séparées par « | », pour une seule liste de MAC.
+        bases = [x.strip().rstrip("/") for x in parts[0].split("|") if x.strip()]
         for mac in re.split(r"[\s,]+", parts[1]):
             mac = mac.strip().upper()
             if re.match(r"^([0-9A-F]{2}:){5}[0-9A-F]{2}$", mac):
-                out.append((base, mac))
-                HOTES_EXTRA.add(hote_de(base))
+                for base in bases:
+                    out.append((base, mac))
+                    HOTES_EXTRA.add(hote_de(base))
     log("portails_extra : %d portail(s), %d MAC" % (len({b for b, _ in out}), len(out)))
     return out
 MAX_CIDS = int(os.environ.get("OLA_VOD_MAX_CIDS", "5000"))
