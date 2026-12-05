@@ -211,8 +211,9 @@ def fetch_servers():
         except Exception as e:
             erreurs.append("%s: %s" % (url_liste, e))
             log("liste KO %s : %s" % (url_liste, e))
-    if not lst:
-        raise RuntimeError("aucune liste Vegeta lisible (%s)" % "; ".join(erreurs))
+    # 2026-12-05 : server_status.json répond 404 depuis VegetaTV 11.6 → le robot plantait chaque
+    #   nuit (« aucune liste Vegeta lisible »). Plus fatal : on ajoute la liste actuelle
+    #   (bootstrap.php, comme le robot des directs) et servers_extra.txt.
     out, vus = [], set()
     for i, o in enumerate(lst):
         cle = (o.get("url", "") or "").strip().lower()
@@ -235,7 +236,59 @@ def fetch_servers():
         out.append({"pos": i + 1, "b": base, "u": user, "p": pw,
                     "fr": "\U0001F1EB\U0001F1F7" in flag,
                     "ping": int(o.get("response_time_ms", 9999) or 9999)})
+    deja = {(s["b"].lower(), s["u"], s["p"]) for s in out}
+    for base_idx, libelle, urls in ((300, "bootstrap", lire_bootstrap()), (200, "extra", lire_extra())):
+        n = 0
+        for j, url in enumerate(urls):
+            base, user, pw = creds(url)
+            cle = (base.lower(), user, pw)
+            if not user or not pw or cle in deja:
+                continue
+            hote = re.sub(r"^https?://", "", base).split("/")[0].split(":")[0].lower()
+            if hote in PANELS_EXCLUS_FR:
+                continue
+            deja.add(cle)
+            out.append({"pos": base_idx + j, "b": base, "u": user, "p": pw, "fr": True, "ping": 9999})
+            n += 1
+        log("%s : %d compte(s) ajouté(s)" % (libelle, n))
+    if not out:
+        raise RuntimeError("aucune liste de comptes lisible (%s)" % "; ".join(erreurs))
     return out
+
+BOOT_URL = os.environ.get("VEGETA_BOOT_URL", "http://vegetatvoficial.duckdns.org/bootstrap.php")
+EXTRA_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "servers_extra.txt")
+
+def lire_bootstrap():
+    """Liste actuelle de VegetaTV (11.6) : une URL get.php par ligne (+ drapeau). Échec => []."""
+    en_tetes = {"X-Vegeta-Version-Code": os.environ.get("VEGETA_VERSION_CODE", "999"),
+                "X-Vegeta-Servers-Direct": "1", "Accept": "application/json", "User-Agent": UA}
+    try:
+        r = requests.get(BOOT_URL, params={"servers": 1}, headers=en_tetes, timeout=60)
+        r.raise_for_status()
+    except Exception as e:
+        log("bootstrap KO : %s" % e)
+        return []
+    urls = [ln.split(" ", 1)[0].strip() for ln in r.text.split("\n")]
+    return [u for u in urls if u.lower().startswith("http")]
+
+def lire_extra():
+    """servers_extra.txt (comptes ajoutés à la main) : URL get.php ou « hôte utilisateur mot de passe ».
+       Le « ! » de priorité ne sert qu'aux directs."""
+    if not os.path.exists(EXTRA_PATH):
+        return []
+    urls = []
+    for ln in open(EXTRA_PATH, encoding="utf-8"):
+        ln = ln.strip().lstrip("!").strip()
+        if not ln or ln.startswith("#"):
+            continue
+        if ln.startswith("http"):
+            urls.append(ln)
+        else:
+            p = [x for x in re.split(r"[\s|]+", ln) if x]
+            if len(p) >= 3:
+                h = (p[0] if p[0].startswith("http") else "http://" + p[0]).rstrip("/")
+                urls.append("%s/get.php?username=%s&password=%s" % (h, p[1], p[2]))
+    return urls
 
 REFUS_FLUX = (401, 403, 456, 458, 512)
 
