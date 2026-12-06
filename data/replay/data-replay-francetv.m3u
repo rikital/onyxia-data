@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="francetv-9ed49bed-de19-45ce-bedd-19e021e55cf0" tvg-logo="https://medias.france.tv/DUr1Nwjw0Eqx-PVQ3U_AQJgQL-M/400x0/filters:quality(85)/7/c/f/5a7d7e7bbba54744bc8574810c9f3fc7.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",En fanfare
+francetv://9ed49bed-de19-45ce-bedd-19e021e55cf0
 #EXTINF:-1 tvg-id="francetv-prog-france-2_astrid-et-raphaelle" tvg-logo="https://medias.france.tv/mwh6heJQbq4Z0zb9IwH_vnNWShM/400x0/filters:quality(85)/5/6/b/php9jrb65.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Astrid et Raphaëlle
 francetv://program/france-2_astrid-et-raphaelle
 #EXTINF:-1 tvg-id="francetv-prog-france-2_un-dimanche-a-la-campagne" tvg-logo="https://medias.france.tv/a2gq4uyuoglx8J6OhQ046vq34sY/400x533/filters:quality(85)/2/1/5/b02b6cd32fa04fdab9a9f18db5650512.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Un dimanche à la campagne
@@ -1123,10 +1125,14 @@ francetv://program/france-4_basique-les-sessions
 francetv://program/spectacles-et-culture_musique-pop-rock-electro_encore
 #EXTINF:-1 tvg-id="francetv-33a20612-120a-4e60-bd96-225146e4cf0c" tvg-logo="https://medias.france.tv/U2iFz3NYcc7vkU8waep1eenbOL4/400x0/filters:quality(85)/y/w/c/php51wcwy.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Chaîne sport
 francetv://33a20612-120a-4e60-bd96-225146e4cf0c
-#EXTINF:-1 tvg-id="francetv-57147592-f0a8-11f1-8913-19616fa871f9" tvg-logo="https://medias.france.tv/oy-hRKd-pxnF8dGlg0S_lRc-vWM/400x0/filters:quality(85)/6/3/1/28159a8d328d43a4b53f07dc30741136.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",400m 4 nages (H) : Léon Marchand décroche un quatrième record du monde individuel, avec un nouveau record du monde
-francetv://57147592-f0a8-11f1-8913-19616fa871f9
-#EXTINF:-1 tvg-id="francetv-02714bf0-f09e-11f1-86a5-957ddefc544d" tvg-logo="https://medias.france.tv/1rgToTMtVypkM3DCWPh8tx1gA3g/400x0/filters:quality(85)/3/b/d/82ae57dd621342a0b11aa5f36b9dadb3.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",100m papillon (H) : Maxime Grousset décroche l’or mondial !
-francetv://02714bf0-f09e-11f1-86a5-957ddefc544d
+#EXTINF:-1 tvg-id="francetv-a60ad7e6-f1ab-11f1-86a6-957ddefc544d" tvg-logo="https://medias.france.tv/lmWqaHZaxN1nvSW-E2FGcDzA0I0/400x0/filters:quality(85)/c/c/0/f15b26f8eb5c4c3395e1fcc3791960cc.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Stade 2 — Natation : Léon Marchand, l'empereur du petit bassin
+francetv://a60ad7e6-f1ab-11f1-86a6-957ddefc544d
+#EXTINF:-1 tvg-id="francetv-0a96cf2e-f1a9-11f1-9700-6dcd43e8ddfd" tvg-logo="https://medias.france.tv/oS4UCSIqkkkoZzWn8U91K-OvltM/400x0/filters:quality(85)/b/6/a/2b23df6f8c5146a8b91fb31623bb6a6b.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Stade 2 — Biathlon - Coupe du monde d'Hochfilzen : la razzia des Bleus
+francetv://0a96cf2e-f1a9-11f1-9700-6dcd43e8ddfd
+#EXTINF:-1 tvg-id="francetv-4ff54b12-f1aa-11f1-86a6-957ddefc544d" tvg-logo="https://medias.france.tv/2i8wX8W6ah0Gx2vf97_QCJYWS1k/400x0/filters:quality(85)/6/0/2/088328b1def04fc6ab340f2908858206.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Stade 2 — Escrime : Jean-Philippe et Sébastien Patrice, frères d'armes
+francetv://4ff54b12-f1aa-11f1-86a6-957ddefc544d
+#EXTINF:-1 tvg-id="francetv-bac4a662-f1b0-11f1-affb-57a09c50f7ce" tvg-logo="https://medias.france.tv/5FLKTltzXyjJzg5vomfXcK3QOdw/400x0/filters:quality(85)/b/f/7/9569ac11f837406a8ddef1e5c741d7fb.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Stade 2 — Grand format : Diamant Blazi, diamant brut
+francetv://bac4a662-f1b0-11f1-affb-57a09c50f7ce
 #EXTINF:-1 tvg-id="francetv-8c8ef36a-eff3-11f1-8912-19616fa871f9" tvg-logo="https://medias.france.tv/zH0TGk1Z0tSo9pXNksiStH7EZvc/400x0/filters:quality(85)/8/8/e/77b0b67660cc40d498126ce56a17ce88.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",De la piste aux étoiles - Episode 2
 francetv://8c8ef36a-eff3-11f1-8912-19616fa871f9
 #EXTINF:-1 tvg-id="francetv-494598be-eff0-11f1-aff7-57a09c50f7ce" tvg-logo="https://medias.france.tv/uhFC-9ZM8CpWexw2RrzwONdpr84/400x0/filters:quality(85)/3/d/a/4ecdfd9c66bf4159a0dc632260368ad3.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Valentin Delluc défie un aigle
@@ -1143,6 +1149,12 @@ francetv://c40daf7a-ed78-11f1-8907-19616fa871f9
 francetv://52b388c4-f452-41ab-a801-0f191a6956cb
 #EXTINF:-1 tvg-id="francetv-prog-documentaires_documentaires-sport_vendee-globe-seuls-autour-du-monde" tvg-logo="https://medias.france.tv/Lm-Pss-5QetmpPMm2HHddoT8FBE/1600x1200/filters:quality(85)/j/b/u/phpdrzubj.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Vendée Globe, Seuls autour du monde
 francetv://program/documentaires_documentaires-sport_vendee-globe-seuls-autour-du-monde
+#EXTINF:-1 tvg-id="francetv-856230e0-f1a9-11f1-8913-19616fa871f9" tvg-logo="https://medias.france.tv/9ptbpLmmXRnaSkBP3sEoCvQY2qU/400x0/filters:quality(85)/2/6/9/c9173d18684544409662ded6836c2962.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Stade 2 — Handball - Championnats d'Europe : les Bleues lancées
+francetv://856230e0-f1a9-11f1-8913-19616fa871f9
+#EXTINF:-1 tvg-id="francetv-01b0193e-f1ad-11f1-affb-57a09c50f7ce" tvg-logo="https://medias.france.tv/s4N3bRIcXiDJyFKrVESHzjxvkAA/400x0/filters:quality(85)/e/7/9/30491c46f29f43c9866c8a168bb8597e.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Stade 2 — Dossier : Philippe Diallo peut-il vraiment devenir président de la FIFA ?
+francetv://01b0193e-f1ad-11f1-affb-57a09c50f7ce
+#EXTINF:-1 tvg-id="francetv-e1978f00-f1ad-11f1-86a6-957ddefc544d" tvg-logo="https://medias.france.tv/lVGJ3nZ2JU4R07JXaP8wiugofzk/400x0/filters:quality(85)/7/8/8/6b43626a35b845e79779a90a1468e887.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Stade 2 — Rugby : Section paloise, la recette du succès
+francetv://e1978f00-f1ad-11f1-86a6-957ddefc544d
 #EXTINF:-1 tvg-id="francetv-02e629f2-f0df-11f1-96ff-6dcd43e8ddfd" tvg-logo="https://medias.france.tv/MgVfAOJAzG6Q17DTh6VF_KgZpi8/400x0/filters:quality(85)/1/c/a/7489f88dce2e41459273b0aa34393ac1.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Stade 2 la quotidienne — Natation - Mondiaux en petit bassin : la folle journée de Marchand et Grousset
 francetv://02e629f2-f0df-11f1-96ff-6dcd43e8ddfd
 #EXTINF:-1 tvg-id="francetv-21ea8c20-f0e0-11f1-86a6-957ddefc544d" tvg-logo="https://medias.france.tv/y5C8lCnnWLJKVBPRB8gjiAzsPMs/400x0/filters:quality(85)/6/d/c/a7e29c3e8da347499a225eed7a08ccd6.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Stade 2 la quotidienne — Handball - Championnats d'Europe : première victoire pour les Bleues
@@ -1155,14 +1167,6 @@ francetv://7adb02e6-f0e1-11f1-86a6-957ddefc544d
 francetv://371d5a26-f0e2-11f1-affb-57a09c50f7ce
 #EXTINF:-1 tvg-id="francetv-0ddf297c-f0e3-11f1-86a6-957ddefc544d" tvg-logo="https://medias.france.tv/5QeVJpJ5wtqkO9WQiLzur93ozrc/400x0/filters:quality(85)/a/8/9/3bd3586e26b7463ca357cdedb5ec798a.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Stade 2 la quotidienne — Just Dance : le jeu qui fait danser Montmartre
 francetv://0ddf297c-f0e3-11f1-86a6-957ddefc544d
-#EXTINF:-1 tvg-id="francetv-f9bcf312-f019-11f1-8913-19616fa871f9" tvg-logo="https://medias.france.tv/A_8HfSYwFgPzEQmDXpf4to6gvNk/400x0/filters:quality(85)/9/1/3/f0c61ea65fa4437380012b3a6a68c319.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Stade 2 la quotidienne — Natation - Mondiaux en petit bassin : le relais français en argent
-francetv://f9bcf312-f019-11f1-8913-19616fa871f9
-#EXTINF:-1 tvg-id="francetv-edc83a80-ef4c-11f1-96fa-6dcd43e8ddfd" tvg-logo="https://medias.france.tv/Oiy99RwfzhZzAvrQd3ueJe2JNq4/400x0/filters:quality(85)/2/c/c/73a1a6c4093643808b29b0386a2dfcc2.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Stade 2 la quotidienne — Football - Premier League : la descente aux enfers de Manchester United
-francetv://edc83a80-ef4c-11f1-96fa-6dcd43e8ddfd
-#EXTINF:-1 tvg-id="francetv-ab4248b8-ef4c-11f1-8910-19616fa871f9" tvg-logo="https://medias.france.tv/uEhK2hgxqPO1FMqJ-kulOzDPPpM/400x0/filters:quality(85)/a/3/5/9ebda7d6a91d474aa66454b7c71a153a.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Stade 2 la quotidienne — Horse GP : l'équitation fait sa révolution
-francetv://ab4248b8-ef4c-11f1-8910-19616fa871f9
-#EXTINF:-1 tvg-id="francetv-0d9e59d0-ef4c-11f1-96fa-6dcd43e8ddfd" tvg-logo="https://medias.france.tv/G-eC8_K0wQpdqR464fjJSSsTGkg/400x0/filters:quality(85)/e/2/9/6ef961d41a1a4b33999bb3bdd4db492e.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Stade 2 la quotidienne — Natation - Mondiaux en petit bassin : Léon Marchand toujours plus vite
-francetv://0d9e59d0-ef4c-11f1-96fa-6dcd43e8ddfd
 #EXTINF:-1 tvg-id="francetv-3974657c-f19f-11f1-9700-6dcd43e8ddfd" tvg-logo="https://medias.france.tv/HwB5vYjqJFpyDEju9M0JeG4jmLU/400x0/filters:quality(85)/7/3/b/136fa603860e45c1961b251707bbbb37.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Journée 11 : le résumé de Landerneau vs Basket Landes
 francetv://3974657c-f19f-11f1-9700-6dcd43e8ddfd
 #EXTINF:-1 tvg-id="francetv-4d0bf6de-f19c-11f1-affb-57a09c50f7ce" tvg-logo="https://medias.france.tv/MHhijqDjaLGw4xWoKQru9QFAvGw/400x0/filters:quality(85)/e/3/3/58b53997a7d4458db93934ff34af733e.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Journée 11 : le résumé de Charnay vs Charleville-Mézières
@@ -2825,6 +2829,8 @@ francetv://program/france-2_laissez-vous-guider
 francetv://program/france-2_13h15-le-samedi
 #EXTINF:-1 tvg-id="francetv-prog-france-2_13h15-le-dimanche" tvg-logo="https://medias.france.tv/A9P1TKG4JIPcLc6kgVkj4NiuTkw/400x0/filters:quality(85)/7/x/l/phpfyflx7.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Nos émissions",13h15, le dimanche
 francetv://program/france-2_13h15-le-dimanche
+#EXTINF:-1 tvg-id="francetv-9ed49bed-de19-45ce-bedd-19e021e55cf0" tvg-logo="https://medias.france.tv/EtpAwDwCKJyvHkQcA7_sxjMuSaE/1600x1200/filters:quality(85)/f/a/e/f3d9e59e84b7402596ba97ae65faaeaf.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - La sélection cinéma",En fanfare
+francetv://9ed49bed-de19-45ce-bedd-19e021e55cf0
 #EXTINF:-1 tvg-id="francetv-ab3bc182-cb83-430e-a4da-66e658c92e0a" tvg-logo="https://medias.france.tv/EYC5ifP8UUQ3009IfEMoecA95NU/400x0/filters:quality(85)/7/1/f/81afc1b2930545cba1ab41855dcb6f17.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - La sélection cinéma",Romaine par moins 30
 francetv://ab3bc182-cb83-430e-a4da-66e658c92e0a
 #EXTINF:-1 tvg-id="francetv-87e59376-a6b3-4bf7-90eb-2dfe3563d8df" tvg-logo="https://medias.france.tv/Xc7ROhL3IiTBOfvnJ3yo75DBulA/400x533/filters:quality(85)/b/4/c/a6c96fffdad04f91a31764b195f6dc4b.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - La sélection cinéma",Kirikou et la sorcière
@@ -2967,8 +2973,8 @@ francetv://4a572594-69a7-4864-8e98-64f16a0bcd4d
 francetv://f17e8188-ecf9-47d3-8d7e-fd11956398ec
 #EXTINF:-1 tvg-id="francetv-4fd86005-364f-480f-9e43-a91444ea3424" tvg-logo="https://medias.france.tv/35veS9nBZNLUh0zj_rC4y0FtNhM/400x0/filters:quality(85)/8/f/9/6d4bc4730a5445bf8d7dfa2983e729f8.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Des films pour toute la famille",Wallace et Gromit : Rasé de près
 francetv://4fd86005-364f-480f-9e43-a91444ea3424
-#EXTINF:-1 tvg-id="francetv-617749a1-fac3-48e4-b88c-a5177569c839" tvg-logo="https://medias.france.tv/mCGwB_yOfKWX24awC4FlW5-lje0/400x0/filters:quality(85)/3/a/a/4e7d077d99bc48998de417e0c0785aa3.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Les coulisses du cinéma",Sir Michael Caine : Du monde ouvrier aux Oscars de la gloire
-francetv://617749a1-fac3-48e4-b88c-a5177569c839
+#EXTINF:-1 tvg-id="francetv-cfb4aa11-1e34-41f1-bc34-c28ba34b0d7c" tvg-logo="https://medias.france.tv/mCGwB_yOfKWX24awC4FlW5-lje0/400x0/filters:quality(85)/3/a/a/4e7d077d99bc48998de417e0c0785aa3.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Les coulisses du cinéma",Sir Michael Caine : Du monde ouvrier aux Oscars de la gloire
+francetv://cfb4aa11-1e34-41f1-bc34-c28ba34b0d7c
 #EXTINF:-1 tvg-id="francetv-prog-france-2_beau-geste" tvg-logo="https://medias.france.tv/cNsZLdu1r9iYFWPt58vGREUHPkY/400x533/filters:quality(85)/r/a/l/phpgzdlar.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Les coulisses du cinéma",Beau geste
 francetv://program/france-2_beau-geste
 #EXTINF:-1 tvg-id="francetv-c5d389bc-6923-4140-8e48-8bafbd8d6502" tvg-logo="https://medias.france.tv/EyESJ8_USsF-M-43lelGJAIJ7l8/400x0/filters:quality(85)/7/4/7/eb9963f81c8f4a85a9409d3c16a21747.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Les coulisses du cinéma",Dans la tête de Quentin Tarantino
@@ -3091,6 +3097,8 @@ francetv://9f5c8ba1-7e61-4388-ac11-3c5c1f0abe60
 francetv://0c94cad7-0c9a-4a34-bab2-8778daba95b7
 #EXTINF:-1 tvg-id="francetv-ee152aef-97cc-496a-9bb2-14117cd04797" tvg-logo="https://medias.france.tv/Q74sh-k2536WtRG0XwZm257aRzg/1600x1200/filters:quality(85)/3/7/a/13ed92f79dcc42caa2c62c428ffa4a73.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Des films qui remuent",Un silence
 francetv://ee152aef-97cc-496a-9bb2-14117cd04797
+#EXTINF:-1 tvg-id="francetv-9ed49bed-de19-45ce-bedd-19e021e55cf0" tvg-logo="https://medias.france.tv/EtpAwDwCKJyvHkQcA7_sxjMuSaE/1600x1200/filters:quality(85)/f/a/e/f3d9e59e84b7402596ba97ae65faaeaf.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Des films qui remuent",En fanfare
+francetv://9ed49bed-de19-45ce-bedd-19e021e55cf0
 #EXTINF:-1 tvg-id="francetv-b163ef63-1bb2-445c-98aa-54207518c927" tvg-logo="https://medias.france.tv/TMfnvVn7NjmjOsyXZPXwUdMMqlQ/400x0/filters:quality(85)/0/4/e/b9e3bdd34fea45d0a1db48fd0f5a8e40.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Des films qui remuent",L'Enfant d'en haut
 francetv://b163ef63-1bb2-445c-98aa-54207518c927
 #EXTINF:-1 tvg-id="francetv-4669fa28-a080-412c-88f5-3f9218735cea" tvg-logo="https://medias.france.tv/RzV3v8J4MeJxmjeW2iQabwGacJ8/400x0/filters:quality(85)/y/p/f/phpdjofpy.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - Des films qui remuent",How to Have Sex
@@ -4653,10 +4661,14 @@ francetv://program/radio-france_jazz-a-la-villette
 francetv://program/arte_hellfest
 #EXTINF:-1 tvg-id="francetv-33a20612-120a-4e60-bd96-225146e4cf0c" tvg-logo="https://medias.france.tv/U2iFz3NYcc7vkU8waep1eenbOL4/400x0/filters:quality(85)/y/w/c/php51wcwy.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - Notre sélection",Chaîne sport
 francetv://33a20612-120a-4e60-bd96-225146e4cf0c
-#EXTINF:-1 tvg-id="francetv-57147592-f0a8-11f1-8913-19616fa871f9" tvg-logo="https://medias.france.tv/oy-hRKd-pxnF8dGlg0S_lRc-vWM/400x0/filters:quality(85)/6/3/1/28159a8d328d43a4b53f07dc30741136.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - Notre sélection",400m 4 nages (H) : Léon Marchand décroche un quatrième record du monde individuel, avec un nouveau record du monde
-francetv://57147592-f0a8-11f1-8913-19616fa871f9
-#EXTINF:-1 tvg-id="francetv-02714bf0-f09e-11f1-86a5-957ddefc544d" tvg-logo="https://medias.france.tv/1rgToTMtVypkM3DCWPh8tx1gA3g/400x0/filters:quality(85)/3/b/d/82ae57dd621342a0b11aa5f36b9dadb3.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - Notre sélection",100m papillon (H) : Maxime Grousset décroche l’or mondial !
-francetv://02714bf0-f09e-11f1-86a5-957ddefc544d
+#EXTINF:-1 tvg-id="francetv-a60ad7e6-f1ab-11f1-86a6-957ddefc544d" tvg-logo="https://medias.france.tv/lmWqaHZaxN1nvSW-E2FGcDzA0I0/400x0/filters:quality(85)/c/c/0/f15b26f8eb5c4c3395e1fcc3791960cc.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - Notre sélection",Stade 2 — Natation : Léon Marchand, l'empereur du petit bassin
+francetv://a60ad7e6-f1ab-11f1-86a6-957ddefc544d
+#EXTINF:-1 tvg-id="francetv-0a96cf2e-f1a9-11f1-9700-6dcd43e8ddfd" tvg-logo="https://medias.france.tv/oS4UCSIqkkkoZzWn8U91K-OvltM/400x0/filters:quality(85)/b/6/a/2b23df6f8c5146a8b91fb31623bb6a6b.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - Notre sélection",Stade 2 — Biathlon - Coupe du monde d'Hochfilzen : la razzia des Bleus
+francetv://0a96cf2e-f1a9-11f1-9700-6dcd43e8ddfd
+#EXTINF:-1 tvg-id="francetv-4ff54b12-f1aa-11f1-86a6-957ddefc544d" tvg-logo="https://medias.france.tv/2i8wX8W6ah0Gx2vf97_QCJYWS1k/400x0/filters:quality(85)/6/0/2/088328b1def04fc6ab340f2908858206.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - Notre sélection",Stade 2 — Escrime : Jean-Philippe et Sébastien Patrice, frères d'armes
+francetv://4ff54b12-f1aa-11f1-86a6-957ddefc544d
+#EXTINF:-1 tvg-id="francetv-bac4a662-f1b0-11f1-affb-57a09c50f7ce" tvg-logo="https://medias.france.tv/5FLKTltzXyjJzg5vomfXcK3QOdw/400x0/filters:quality(85)/b/f/7/9569ac11f837406a8ddef1e5c741d7fb.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - Notre sélection",Stade 2 — Grand format : Diamant Blazi, diamant brut
+francetv://bac4a662-f1b0-11f1-affb-57a09c50f7ce
 #EXTINF:-1 tvg-id="francetv-8c8ef36a-eff3-11f1-8912-19616fa871f9" tvg-logo="https://medias.france.tv/zH0TGk1Z0tSo9pXNksiStH7EZvc/400x0/filters:quality(85)/8/8/e/77b0b67660cc40d498126ce56a17ce88.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - Notre sélection",De la piste aux étoiles - Episode 2
 francetv://8c8ef36a-eff3-11f1-8912-19616fa871f9
 #EXTINF:-1 tvg-id="francetv-494598be-eff0-11f1-aff7-57a09c50f7ce" tvg-logo="https://medias.france.tv/uhFC-9ZM8CpWexw2RrzwONdpr84/400x0/filters:quality(85)/3/d/a/4ecdfd9c66bf4159a0dc632260368ad3.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - Notre sélection",Valentin Delluc défie un aigle
@@ -4673,6 +4685,16 @@ francetv://c40daf7a-ed78-11f1-8907-19616fa871f9
 francetv://52b388c4-f452-41ab-a801-0f191a6956cb
 #EXTINF:-1 tvg-id="francetv-prog-documentaires_documentaires-sport_vendee-globe-seuls-autour-du-monde" tvg-logo="https://medias.france.tv/Lm-Pss-5QetmpPMm2HHddoT8FBE/1600x1200/filters:quality(85)/j/b/u/phpdrzubj.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - Notre sélection",Vendée Globe, Seuls autour du monde
 francetv://program/documentaires_documentaires-sport_vendee-globe-seuls-autour-du-monde
+#EXTINF:-1 tvg-id="francetv-a60ad7e6-f1ab-11f1-86a6-957ddefc544d" tvg-logo="https://medias.france.tv/lmWqaHZaxN1nvSW-E2FGcDzA0I0/400x0/filters:quality(85)/c/c/0/f15b26f8eb5c4c3395e1fcc3791960cc.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - L'actu de la semaine",Stade 2 — Natation : Léon Marchand, l'empereur du petit bassin
+francetv://a60ad7e6-f1ab-11f1-86a6-957ddefc544d
+#EXTINF:-1 tvg-id="francetv-0a96cf2e-f1a9-11f1-9700-6dcd43e8ddfd" tvg-logo="https://medias.france.tv/oS4UCSIqkkkoZzWn8U91K-OvltM/400x0/filters:quality(85)/b/6/a/2b23df6f8c5146a8b91fb31623bb6a6b.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - L'actu de la semaine",Stade 2 — Biathlon - Coupe du monde d'Hochfilzen : la razzia des Bleus
+francetv://0a96cf2e-f1a9-11f1-9700-6dcd43e8ddfd
+#EXTINF:-1 tvg-id="francetv-856230e0-f1a9-11f1-8913-19616fa871f9" tvg-logo="https://medias.france.tv/9ptbpLmmXRnaSkBP3sEoCvQY2qU/400x0/filters:quality(85)/2/6/9/c9173d18684544409662ded6836c2962.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - L'actu de la semaine",Stade 2 — Handball - Championnats d'Europe : les Bleues lancées
+francetv://856230e0-f1a9-11f1-8913-19616fa871f9
+#EXTINF:-1 tvg-id="francetv-01b0193e-f1ad-11f1-affb-57a09c50f7ce" tvg-logo="https://medias.france.tv/s4N3bRIcXiDJyFKrVESHzjxvkAA/400x0/filters:quality(85)/e/7/9/30491c46f29f43c9866c8a168bb8597e.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - L'actu de la semaine",Stade 2 — Dossier : Philippe Diallo peut-il vraiment devenir président de la FIFA ?
+francetv://01b0193e-f1ad-11f1-affb-57a09c50f7ce
+#EXTINF:-1 tvg-id="francetv-e1978f00-f1ad-11f1-86a6-957ddefc544d" tvg-logo="https://medias.france.tv/lVGJ3nZ2JU4R07JXaP8wiugofzk/400x0/filters:quality(85)/7/8/8/6b43626a35b845e79779a90a1468e887.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - L'actu de la semaine",Stade 2 — Rugby : Section paloise, la recette du succès
+francetv://e1978f00-f1ad-11f1-86a6-957ddefc544d
 #EXTINF:-1 tvg-id="francetv-02e629f2-f0df-11f1-96ff-6dcd43e8ddfd" tvg-logo="https://medias.france.tv/MgVfAOJAzG6Q17DTh6VF_KgZpi8/400x0/filters:quality(85)/1/c/a/7489f88dce2e41459273b0aa34393ac1.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - L'actu de la semaine",Stade 2 la quotidienne — Natation - Mondiaux en petit bassin : la folle journée de Marchand et Grousset
 francetv://02e629f2-f0df-11f1-96ff-6dcd43e8ddfd
 #EXTINF:-1 tvg-id="francetv-21ea8c20-f0e0-11f1-86a6-957ddefc544d" tvg-logo="https://medias.france.tv/y5C8lCnnWLJKVBPRB8gjiAzsPMs/400x0/filters:quality(85)/6/d/c/a7e29c3e8da347499a225eed7a08ccd6.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - L'actu de la semaine",Stade 2 la quotidienne — Handball - Championnats d'Europe : première victoire pour les Bleues
@@ -4685,14 +4707,6 @@ francetv://7adb02e6-f0e1-11f1-86a6-957ddefc544d
 francetv://371d5a26-f0e2-11f1-affb-57a09c50f7ce
 #EXTINF:-1 tvg-id="francetv-0ddf297c-f0e3-11f1-86a6-957ddefc544d" tvg-logo="https://medias.france.tv/5QeVJpJ5wtqkO9WQiLzur93ozrc/400x0/filters:quality(85)/a/8/9/3bd3586e26b7463ca357cdedb5ec798a.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - L'actu de la semaine",Stade 2 la quotidienne — Just Dance : le jeu qui fait danser Montmartre
 francetv://0ddf297c-f0e3-11f1-86a6-957ddefc544d
-#EXTINF:-1 tvg-id="francetv-f9bcf312-f019-11f1-8913-19616fa871f9" tvg-logo="https://medias.france.tv/A_8HfSYwFgPzEQmDXpf4to6gvNk/400x0/filters:quality(85)/9/1/3/f0c61ea65fa4437380012b3a6a68c319.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - L'actu de la semaine",Stade 2 la quotidienne — Natation - Mondiaux en petit bassin : le relais français en argent
-francetv://f9bcf312-f019-11f1-8913-19616fa871f9
-#EXTINF:-1 tvg-id="francetv-edc83a80-ef4c-11f1-96fa-6dcd43e8ddfd" tvg-logo="https://medias.france.tv/Oiy99RwfzhZzAvrQd3ueJe2JNq4/400x0/filters:quality(85)/2/c/c/73a1a6c4093643808b29b0386a2dfcc2.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - L'actu de la semaine",Stade 2 la quotidienne — Football - Premier League : la descente aux enfers de Manchester United
-francetv://edc83a80-ef4c-11f1-96fa-6dcd43e8ddfd
-#EXTINF:-1 tvg-id="francetv-ab4248b8-ef4c-11f1-8910-19616fa871f9" tvg-logo="https://medias.france.tv/uEhK2hgxqPO1FMqJ-kulOzDPPpM/400x0/filters:quality(85)/a/3/5/9ebda7d6a91d474aa66454b7c71a153a.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - L'actu de la semaine",Stade 2 la quotidienne — Horse GP : l'équitation fait sa révolution
-francetv://ab4248b8-ef4c-11f1-8910-19616fa871f9
-#EXTINF:-1 tvg-id="francetv-0d9e59d0-ef4c-11f1-96fa-6dcd43e8ddfd" tvg-logo="https://medias.france.tv/G-eC8_K0wQpdqR464fjJSSsTGkg/400x0/filters:quality(85)/e/2/9/6ef961d41a1a4b33999bb3bdd4db492e.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - L'actu de la semaine",Stade 2 la quotidienne — Natation - Mondiaux en petit bassin : Léon Marchand toujours plus vite
-francetv://0d9e59d0-ef4c-11f1-96fa-6dcd43e8ddfd
 #EXTINF:-1 tvg-id="francetv-3974657c-f19f-11f1-9700-6dcd43e8ddfd" tvg-logo="https://medias.france.tv/HwB5vYjqJFpyDEju9M0JeG4jmLU/400x0/filters:quality(85)/7/3/b/136fa603860e45c1961b251707bbbb37.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - Nos résumés",Journée 11 : le résumé de Landerneau vs Basket Landes
 francetv://3974657c-f19f-11f1-9700-6dcd43e8ddfd
 #EXTINF:-1 tvg-id="francetv-4d0bf6de-f19c-11f1-affb-57a09c50f7ce" tvg-logo="https://medias.france.tv/MHhijqDjaLGw4xWoKQru9QFAvGw/400x0/filters:quality(85)/e/3/3/58b53997a7d4458db93934ff34af733e.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - Nos résumés",Journée 11 : le résumé de Charnay vs Charleville-Mézières
