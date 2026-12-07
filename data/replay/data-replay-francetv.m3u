@@ -257,8 +257,8 @@ francetv://program/france-3_grantchester
 francetv://program/france-3_face-a-face
 #EXTINF:-1 tvg-id="francetv-prog-france-3_meurtres-a" tvg-logo="https://medias.france.tv/OGh5UX-rpdqLeliCRCxjbAYpiCU/400x533/filters:quality(85)/h/e/q/phpp0iqeh.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",Meurtres à...
 francetv://program/france-3_meurtres-a
-#EXTINF:-1 tvg-id="francetv-843d3304-ea1e-43ee-8efd-3eaeab5a5e1f" tvg-logo="https://medias.france.tv/a4fA_thXxgkNDShUL9f7EsMe2PU/400x533/filters:quality(85)/u/p/z/phpk2kzpu.png" tvg-country="FR" tvg-type="series" group-title="Replay France 3",La France en vrai - Grand Est — Drogues, l'urgence d'une autre politique
-francetv://843d3304-ea1e-43ee-8efd-3eaeab5a5e1f
+#EXTINF:-1 tvg-id="francetv-ff5ba51c-953c-4d7a-b779-5f5a46ab2861" tvg-logo="https://medias.france.tv/a4fA_thXxgkNDShUL9f7EsMe2PU/400x533/filters:quality(85)/u/p/z/phpk2kzpu.png" tvg-country="FR" tvg-type="series" group-title="Replay France 3",La France en vrai - Grand Est — Drogues, l'urgence d'une autre politique
+francetv://ff5ba51c-953c-4d7a-b779-5f5a46ab2861
 #EXTINF:-1 tvg-id="francetv-prog-france-3_auvergne-rhone-alpes_des-voix-dans-nos-tetes" tvg-logo="https://medias.france.tv/atba4OIJWZBcBkV7ecJQS7Ni_Po/400x533/filters:quality(85)/r/q/e/phpsyueqr.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",Des voix dans nos têtes
 francetv://program/france-3_auvergne-rhone-alpes_des-voix-dans-nos-tetes
 #EXTINF:-1 tvg-id="francetv-974232f8-a93a-49c4-bc0f-d8c91ff763ca" tvg-logo="https://medias.france.tv/3fTMZZR-AvXFvnxfE1Suzr5WbpI/400x533/filters:quality(85)/c/d/h/phpzsphdc.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",SPM Le Doc — Miquelon, face à l'océan
@@ -381,10 +381,10 @@ francetv://program/france-3_samedi-d-en-rire
 francetv://program/france-3_vivement-dimanche
 #EXTINF:-1 tvg-id="francetv-prog-france-3_duels-en-familles-le-match-des-regions" tvg-logo="https://medias.france.tv/REtZU3HDUC5bx64EcM2vTO30_nY/400x533/filters:quality(85)/9/3/p/phpeeap39.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",Duels en familles
 francetv://program/france-3_duels-en-familles-le-match-des-regions
-#EXTINF:-1 tvg-id="francetv-2f8dc53f-0776-4696-a77b-ba1db7eece31" tvg-logo="https://medias.france.tv/5b-Srg4z173uUL5-j89Wv1xuWsY/400x0/filters:quality(85)/1/4/b/0541d0e93fd743bd8967c8f3bc09ab41.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 4",La Haine : jusqu'ici rien n'a changé
-francetv://2f8dc53f-0776-4696-a77b-ba1db7eece31
 #EXTINF:-1 tvg-id="francetv-b2cea5f6-1bd2-434c-bc98-908ac609c813" tvg-logo="https://medias.france.tv/w2lFDT5_H8AzqlnvIQ3qIZkQL30/1600x1200/filters:quality(85)/2/e/9/3beb201e4e9849b3a253a9d3db8b49e2.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 4",Borderline
 francetv://b2cea5f6-1bd2-434c-bc98-908ac609c813
+#EXTINF:-1 tvg-id="francetv-2f8dc53f-0776-4696-a77b-ba1db7eece31" tvg-logo="https://medias.france.tv/5b-Srg4z173uUL5-j89Wv1xuWsY/400x0/filters:quality(85)/1/4/b/0541d0e93fd743bd8967c8f3bc09ab41.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 4",La Haine : jusqu'ici rien n'a changé
+francetv://2f8dc53f-0776-4696-a77b-ba1db7eece31
 #EXTINF:-1 tvg-id="francetv-ab3bc182-cb83-430e-a4da-66e658c92e0a" tvg-logo="https://medias.france.tv/EYC5ifP8UUQ3009IfEMoecA95NU/400x0/filters:quality(85)/7/1/f/81afc1b2930545cba1ab41855dcb6f17.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 4",Romaine par moins 30
 francetv://ab3bc182-cb83-430e-a4da-66e658c92e0a
 #EXTINF:-1 tvg-id="francetv-ee152aef-97cc-496a-9bb2-14117cd04797" tvg-logo="https://medias.france.tv/Q74sh-k2536WtRG0XwZm257aRzg/1600x1200/filters:quality(85)/3/7/a/13ed92f79dcc42caa2c62c428ffa4a73.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 4",Un silence
@@ -855,6 +855,14 @@ francetv://program/franceinfo_a-suivre-avec-claire-elisabeth-beaufort
 francetv://program/franceinfo_le-23h
 #EXTINF:-1 tvg-id="francetv-prog-franceinfo_l-heure-des-outre-mer" tvg-logo="https://medias.france.tv/tiOt_wYlt2KRrjsg0hTUudaesP0/400x0/filters:quality(85)/b/n/0/php0vh0nb.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",L'heure des Outre-mer
 francetv://program/franceinfo_l-heure-des-outre-mer
+#EXTINF:-1 tvg-id="francetv-1f1d9c8c-48e7-482d-8177-87924ae80165" tvg-logo="https://medias.france.tv/9cn_BK3xEwQtzHPUENwOdxKWMXw/400x0/filters:quality(85)/3/e/9/6f9ecd20bafd41d783e37f471b0789e3.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",Le 7.40 franceinfo
+francetv://1f1d9c8c-48e7-482d-8177-87924ae80165
+#EXTINF:-1 tvg-id="francetv-34210f8b-7e40-4bf6-b758-c6a87f32b33b" tvg-logo="https://medias.france.tv/O-0rHRsDvV83IZYbOW66AtqoHmw/400x0/filters:quality(85)/f/7/d/ff4a1ae1e41c4f6b87d14b7f75a2fd7f.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",Le 23h info
+francetv://34210f8b-7e40-4bf6-b758-c6a87f32b33b
+#EXTINF:-1 tvg-id="francetv-de41fa9c-f51c-43e3-b994-1227229ca878" tvg-logo="https://medias.france.tv/vHN4FwfZflRWzpavx5ua3gDsVzw/400x0/filters:quality(85)/d/d/9/b405c6152dda457c97c1b7c582a079dd.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",A suivre avec Claire-Elisabeth Beaufort — Émission du dimanche 6 décembre 2026
+francetv://de41fa9c-f51c-43e3-b994-1227229ca878
+#EXTINF:-1 tvg-id="francetv-42be26da-74fe-4557-894c-4b007c514bd9" tvg-logo="https://medias.france.tv/isJZI8TzEtrP9_cYhfd4YbKnKog/400x0/filters:quality(85)/c/0/4/552e1f4fa93d44efb17ec2f8210a240c.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",A suivre avec Claire-Elisabeth Beaufort — Émission du dimanche 6 décembre 2026
+francetv://42be26da-74fe-4557-894c-4b007c514bd9
 #EXTINF:-1 tvg-id="francetv-587bbc0e-e8ad-46e9-950c-f4ffc0e289d0" tvg-logo="https://medias.france.tv/_llCNrg1wO-ep2ncZZTjLRhm7PA/400x0/filters:quality(85)/d/d/b/2c9e7c223f49468b9737ba1318bd0bdd.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",Avant le 20h — Émission du dimanche 6 décembre 2026
 francetv://587bbc0e-e8ad-46e9-950c-f4ffc0e289d0
 #EXTINF:-1 tvg-id="francetv-a5f9855b-59c4-4d68-aa52-a5751b2e59b7" tvg-logo="https://medias.france.tv/pQu4PfTM_koH5Y9yk9Mqs2QOOVs/400x0/filters:quality(85)/6/8/1/494bd6ae6b8b47c18195127202b5b186.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",Le grand enjeu — Émission du dimanche 6 décembre 2026
@@ -887,14 +895,6 @@ francetv://60b80578-9bf9-4c23-bdcf-8f22e6007ae2
 francetv://2aa514ea-db42-48cd-8aca-f2f361d189b7
 #EXTINF:-1 tvg-id="francetv-ff9eb505-e59a-4dbf-97b4-9fd419ee76e7" tvg-logo="https://medias.france.tv/wuRHg6K8XK2PBGn6WVYyG8kGyBM/400x0/filters:quality(85)/8/e/0/cb39e1420cbc4c57a4ebf42021d6c0e8.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",Le Scan info — Émission du samedi 5 décembre 2026
 francetv://ff9eb505-e59a-4dbf-97b4-9fd419ee76e7
-#EXTINF:-1 tvg-id="francetv-27adaa81-3d8e-4a89-897c-4df7bdb45989" tvg-logo="https://medias.france.tv/fLGlmJDSqREn8AyLUMY0WEqbEzc/400x0/filters:quality(85)/2/1/a/adc86c31612741bdbc250309c8b98a12.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",Le fil info après-midi — Émission du samedi 5 décembre 2026
-francetv://27adaa81-3d8e-4a89-897c-4df7bdb45989
-#EXTINF:-1 tvg-id="francetv-f3beed62-f0cd-11f1-86a6-957ddefc544d" tvg-logo="https://medias.france.tv/FCU3qyMW0SWGf4cnlbBF9sHbHFY/400x0/filters:quality(85)/a/5/0/eb8e73780a364977927d742a351bf05a.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",Le JT en LSF — JT en LSF - Le fil info - 05/12/26
-francetv://f3beed62-f0cd-11f1-86a6-957ddefc544d
-#EXTINF:-1 tvg-id="francetv-c0b2f704-2e9d-4958-b0f4-6d580236db3f" tvg-logo="https://medias.france.tv/Ps5-1cFPihzW5cGRECFlMCj_sL4/400x0/filters:quality(85)/c/1/c/6b39db3a70274dcea6f86ac3d40acc1c.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",Le fil info après-midi — Émission du samedi 5 décembre 2026
-francetv://c0b2f704-2e9d-4958-b0f4-6d580236db3f
-#EXTINF:-1 tvg-id="francetv-2c9c4b3d-7d5a-4ddb-b141-3ce255231f6f" tvg-logo="https://medias.france.tv/9Ha6cZyIYY0-m7Kv_Lahmu9_34c/400x0/filters:quality(85)/b/b/0/49e100f84f644983a84873b597f790bb.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",Vrai ou faux, l'émission — Vrai ou faux
-francetv://2c9c4b3d-7d5a-4ddb-b141-3ce255231f6f
 #EXTINF:-1 tvg-id="francetv-prog-franceinfo_23h-info" tvg-logo="https://medias.france.tv/JAy_FcYcn8ebyeEKceOXVngduyM/400x0/filters:quality(85)/5/p/d/phpshrdp5.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",23h info
 francetv://program/franceinfo_23h-info
 #EXTINF:-1 tvg-id="francetv-prog-france-2_a-l-origine" tvg-logo="https://medias.france.tv/-hG3bIIpBUA2WgtmYLRD3dspYfQ/400x0/filters:quality(85)/b/u/m/phpgupmub.png" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",A l'origine
@@ -2251,8 +2251,8 @@ francetv://6bc107ec-3106-4c83-9e94-51c716c726ec
 francetv://bdbf36e7-9fb2-4513-80d3-fbadd106deec
 #EXTINF:-1 tvg-id="francetv-bd55783a-a2eb-4927-b4aa-8b3fe3f2799e" tvg-logo="https://medias.france.tv/rXT0-HL1vDF1-IlLRsgCQimIqG4/400x0/filters:quality(85)/7/d/f/60a219eb532840bbb21265dc97c5bfd7.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",13h15, le dimanche — Nicolas Sarkozy, l’ambition à tout prix
 francetv://bd55783a-a2eb-4927-b4aa-8b3fe3f2799e
-#EXTINF:-1 tvg-id="francetv-843d3304-ea1e-43ee-8efd-3eaeab5a5e1f" tvg-logo="https://medias.france.tv/WlJHqHPhrDi34bgGFFAJDDdfRUs/400x0/filters:quality(85)/d/n/z/phpkn4znd.png" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",La France en vrai - Grand Est — Drogues, l'urgence d'une autre politique
-francetv://843d3304-ea1e-43ee-8efd-3eaeab5a5e1f
+#EXTINF:-1 tvg-id="francetv-ff5ba51c-953c-4d7a-b779-5f5a46ab2861" tvg-logo="https://medias.france.tv/WlJHqHPhrDi34bgGFFAJDDdfRUs/400x0/filters:quality(85)/d/n/z/phpkn4znd.png" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",La France en vrai - Grand Est — Drogues, l'urgence d'une autre politique
+francetv://ff5ba51c-953c-4d7a-b779-5f5a46ab2861
 #EXTINF:-1 tvg-id="francetv-e936c8bd-70e4-4fb9-9725-033d8cabae64" tvg-logo="https://medias.france.tv/kvfWmoSw2oyql8y8tbvCrwduio8/400x0/filters:quality(85)/0/5/d/261eef23dc3745618c711c9511cdfd50.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",En tension au Japon avec HugoDécrypte
 francetv://e936c8bd-70e4-4fb9-9725-033d8cabae64
 #EXTINF:-1 tvg-id="francetv-prog-documentaires_documentaires-societe_perrier-a-la-source-du-scandale" tvg-logo="https://medias.france.tv/I12R5oNs93MLzPyxEvhfN47yBxo/1600x1200/filters:quality(85)/1/6/b/36ed5a93483f42c0b523bf0a1115bb61.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",Perrier, à la source du scandale
@@ -3375,8 +3375,8 @@ francetv://da2d7fba-ed3a-4414-8f70-fd78eae48779
 francetv://a9c24d72-ca3f-453c-bbca-a7381de86123
 #EXTINF:-1 tvg-id="francetv-prog-tv5-monde_talents-extraordinaires" tvg-logo="https://medias.france.tv/MQqZKwswThXLwxK2ZS8pylMUmR4/400x0/filters:quality(85)/9/5/5/db47c1c9fa9b42ee80d54c51c769c559.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Lumière sur le handicap",Talents Extraordinaires
 francetv://program/tv5-monde_talents-extraordinaires
-#EXTINF:-1 tvg-id="francetv-191f88be-b015-4428-bd50-81debe3ad000" tvg-logo="https://medias.france.tv/l79mGnhQKPEBo2WqeJxjqBOc2QM/400x0/filters:quality(85)/g/b/s/phpfncsbg.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Lumière sur le handicap",Side to Side
-francetv://191f88be-b015-4428-bd50-81debe3ad000
+#EXTINF:-1 tvg-id="francetv-29a1188d-f602-483c-860b-c812b4f20639" tvg-logo="https://medias.france.tv/l79mGnhQKPEBo2WqeJxjqBOc2QM/400x0/filters:quality(85)/g/b/s/phpfncsbg.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Lumière sur le handicap",Side to Side
+francetv://29a1188d-f602-483c-860b-c812b4f20639
 #EXTINF:-1 tvg-id="francetv-de4b025f-8f2c-4f23-9b1f-a26c118f1401" tvg-logo="https://medias.france.tv/zxtlfVPuXujN3UhD44UEncAswbM/400x0/filters:quality(85)/e/1/3/a79fe7762f02483aa6a7ccff8a60731e.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Lumière sur le handicap",Oser Gausa
 francetv://de4b025f-8f2c-4f23-9b1f-a26c118f1401
 #EXTINF:-1 tvg-id="francetv-d5e45df7-4ace-4975-8551-482296b5d453" tvg-logo="https://medias.france.tv/cm5SuCmEseQCHYB17WF5NwjRVYY/400x0/filters:quality(85)/1/1/5/bdb3dedf837c43898a224e0a8a340511.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Lumière sur le handicap",Mieux, ou bien ? — Handicap : à quand l'inclusion ?
