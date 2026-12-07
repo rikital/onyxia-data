@@ -8081,7 +8081,7 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/franc
 
 # === Ajouts FR multi-sources : Divertissement ===
 #EXTINF:-1 tvg-id="13emeRue.fr@SD" group-title="Divertissement - Divertissement",13eme Rue
-http://192.99.186.30/stream/251/index.m3u8
+http://92.5.166.217:3000/direct/1295685361
 #EXTINF:-1 tvg-id="DiscoveryChannel.fr@SD" group-title="Divertissement - Divertissement",Discovery Channel (France)
 http://192.99.186.30/stream/68/index.m3u8
 
@@ -9111,6 +9111,10 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/franc
 # === France TV backup (URLs alternatives — auto-multi-sources) ===
 #EXTINF:-1 tvg-id="France24.fr@Spanish" group-title="France TV backup - Autres",France 24 Spanish (720p) [kilirushi]
 http://138.121.15.230:9002/FRANCE-24/index.m3u8
+
+# === France TV backup (URLs alternatives — auto-multi-sources) ===
+#EXTINF:-1 tvg-id="DisneyChannel.be@SD" group-title="France TV backup - Autres",Disney Channel (Belgium) [iptv-org-fra]
+http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass
 
 # ===== DOSSIERS MIX FR (import automatique de mixfr-dossiers.txt, ne pas editer ici) =====
 # --- dossier: Zone 18@ ---
