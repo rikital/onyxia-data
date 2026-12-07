@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="m6plus-1807" tvg-logo="https://images.6play.fr/v1/images/4361707/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Le Meilleur Patissier
+m6play://m6replay/1807
 #EXTINF:-1 tvg-id="m6plus-28665" tvg-logo="https://images.6play.fr/v1/images/5057590/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Here les Plus Belles Annees de Notre Vie
 m6play://m6replay/28665
 #EXTINF:-1 tvg-id="m6plus-28680" tvg-logo="https://images.6play.fr/v1/images/5057185/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Letoile du Jour
@@ -27,30 +29,30 @@ m6play://m6replay/28675
 m6play://m6replay/987
 #EXTINF:-1 tvg-id="m6plus-28670" tvg-logo="https://images.6play.fr/v1/images/5055514/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Mune le Gardien de la Lune
 m6play://m6replay/28670
-#EXTINF:-1 tvg-id="m6plus-26853" tvg-logo="https://images.6play.fr/v1/images/4531204/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Le Fleau
-m6play://m6replay/26853
 #EXTINF:-1 tvg-id="m6plus-27823" tvg-logo="https://images.6play.fr/v1/images/4831840/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Stargate Sg 1
 m6play://m6replay/27823
+#EXTINF:-1 tvg-id="m6plus-26853" tvg-logo="https://images.6play.fr/v1/images/4531204/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Le Fleau
+m6play://m6replay/26853
 #EXTINF:-1 tvg-id="m6plus-26103" tvg-logo="https://images.6play.fr/v1/images/4297080/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Stargate Universe
 m6play://m6replay/26103
 #EXTINF:-1 tvg-id="m6plus-26717" tvg-logo="https://images.6play.fr/v1/images/4479627/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",La Roue de la Fortune
 m6play://m6replay/26717
-#EXTINF:-1 tvg-id="m6plus-27988" tvg-logo="https://images.6play.fr/v1/images/4846083/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Girl Gang
-m6play://m6replay/27988
 #EXTINF:-1 tvg-id="m6plus-27256" tvg-logo="https://images.6play.fr/v1/images/4673959/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",La Roue de la Fortune Celebrites
 m6play://m6replay/27256
+#EXTINF:-1 tvg-id="m6plus-27988" tvg-logo="https://images.6play.fr/v1/images/4846083/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Girl Gang
+m6play://m6replay/27988
 #EXTINF:-1 tvg-id="m6plus-25069" tvg-logo="https://images.6play.fr/v1/images/4375928/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",En Couple Pour Noel
 m6play://m6replay/25069
 #EXTINF:-1 tvg-id="m6plus-28305" tvg-logo="https://images.6play.fr/v1/images/4958765/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Smallville
 m6play://m6replay/28305
 #EXTINF:-1 tvg-id="m6plus-18845" tvg-logo="https://images.6play.fr/v1/images/4090328/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Un Sapin de Noel Deux Amoureux
 m6play://m6replay/18845
-#EXTINF:-1 tvg-id="m6plus-26412" tvg-logo="https://images.6play.fr/v1/images/4365307/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Zig et Sharko
-m6play://m6replay/26412
 #EXTINF:-1 tvg-id="m6plus-27646" tvg-logo="https://images.6play.fr/v1/images/4786596/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Made In
 m6play://m6replay/27646
 #EXTINF:-1 tvg-id="m6plus-27976" tvg-logo="https://images.6play.fr/v1/images/4847315/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Gladiator
 m6play://m6replay/27976
+#EXTINF:-1 tvg-id="m6plus-26412" tvg-logo="https://images.6play.fr/v1/images/4365307/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Zig et Sharko
+m6play://m6replay/26412
 #EXTINF:-1 tvg-id="m6plus-857" tvg-logo="https://images.6play.fr/v1/images/4461552/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",L Amour Est Dans le Pre
 m6play://m6replay/857
 #EXTINF:-1 tvg-id="m6plus-950" tvg-logo="https://images.6play.fr/v1/images/4361061/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Un Dos Tres
@@ -59,10 +61,10 @@ m6play://m6replay/950
 m6play://m6replay/22189
 #EXTINF:-1 tvg-id="m6plus-923" tvg-logo="https://images.6play.fr/v1/images/4345615/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Cauchemar En Cuisine Avec Gordon Ramsay
 m6play://m6replay/923
-#EXTINF:-1 tvg-id="m6plus-3176" tvg-logo="https://images.6play.fr/v1/images/249056/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Beauty And The Beast
-m6play://m6replay/3176
 #EXTINF:-1 tvg-id="m6plus-27864" tvg-logo="https://images.6play.fr/v1/images/4818943/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Bitten
 m6play://m6replay/27864
+#EXTINF:-1 tvg-id="m6plus-3176" tvg-logo="https://images.6play.fr/v1/images/249056/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Beauty And The Beast
+m6play://m6replay/3176
 #EXTINF:-1 tvg-id="m6plus-27656" tvg-logo="https://images.6play.fr/v1/images/4781098/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Made In France Jai Choisi Lindustrie
 m6play://m6replay/27656
 #EXTINF:-1 tvg-id="m6plus-825" tvg-logo="https://images.6play.fr/v1/images/941176/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",66 Minutes
@@ -115,10 +117,10 @@ m6play://m6replay/5866
 m6play://m6replay/22813
 #EXTINF:-1 tvg-id="m6plus-12395" tvg-logo="https://images.6play.fr/v1/images/3553292/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",A Noel Mon Prince Viendra
 m6play://m6replay/12395
-#EXTINF:-1 tvg-id="m6plus-23324" tvg-logo="https://images.6play.fr/v1/images/4255305/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Les Bodins Chez les Belges
-m6play://m6replay/23324
 #EXTINF:-1 tvg-id="m6plus-15823" tvg-logo="https://images.6play.fr/v1/images/4381538/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",A Noel Mon Prince Viendra 2
 m6play://m6replay/15823
+#EXTINF:-1 tvg-id="m6plus-23324" tvg-logo="https://images.6play.fr/v1/images/4255305/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Les Bodins Chez les Belges
+m6play://m6replay/23324
 #EXTINF:-1 tvg-id="m6plus-15741" tvg-logo="https://images.6play.fr/v1/images/4444316/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Noel Au Palais Royal
 m6play://m6replay/15741
 #EXTINF:-1 tvg-id="m6plus-28625" tvg-logo="https://images.6play.fr/v1/images/5041948/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Bouger
@@ -141,24 +143,24 @@ m6play://m6replay/27694
 m6play://m6replay/28519
 #EXTINF:-1 tvg-id="m6plus-28581" tvg-logo="https://images.6play.fr/v1/images/5035659/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Generation Engagee Au Dela du Like
 m6play://m6replay/28581
-#EXTINF:-1 tvg-id="m6plus-15739" tvg-logo="https://images.6play.fr/v1/images/4257692/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Un Noel Cinq Etoiles
-m6play://m6replay/15739
 #EXTINF:-1 tvg-id="m6plus-24170" tvg-logo="https://images.6play.fr/v1/images/4250443/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Et Si On Se Disait Tout
 m6play://m6replay/24170
-#EXTINF:-1 tvg-id="m6plus-27179" tvg-logo="https://images.6play.fr/v1/images/4655740/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",99 A Battre
-m6play://m6replay/27179
+#EXTINF:-1 tvg-id="m6plus-15739" tvg-logo="https://images.6play.fr/v1/images/4257692/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Un Noel Cinq Etoiles
+m6play://m6replay/15739
 #EXTINF:-1 tvg-id="m6plus-28540" tvg-logo="https://images.6play.fr/v1/images/5034825/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Wanted Attrape Moi Si Tu Peux
 m6play://m6replay/28540
+#EXTINF:-1 tvg-id="m6plus-27179" tvg-logo="https://images.6play.fr/v1/images/4655740/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",99 A Battre
+m6play://m6replay/27179
 #EXTINF:-1 tvg-id="m6plus-28541" tvg-logo="https://images.6play.fr/v1/images/5036580/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Wanted les Secrets de Cette Course Folle
 m6play://m6replay/28541
 #EXTINF:-1 tvg-id="m6plus-1657" tvg-logo="https://images.6play.fr/v1/images/393142/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Medium
 m6play://m6replay/1657
 #EXTINF:-1 tvg-id="m6plus-26590" tvg-logo="https://images.6play.fr/v1/images/4435719/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Noel A Langlaise
 m6play://m6replay/26590
-#EXTINF:-1 tvg-id="m6plus-27490" tvg-logo="https://images.6play.fr/v1/images/5015923/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Gordon Ramsay
-m6play://m6replay/27490
 #EXTINF:-1 tvg-id="m6plus-16435" tvg-logo="https://images.6play.fr/v1/images/4260004/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Top Chef les Meilleurs Moments
 m6play://m6replay/16435
+#EXTINF:-1 tvg-id="m6plus-27490" tvg-logo="https://images.6play.fr/v1/images/5015923/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Gordon Ramsay
+m6play://m6replay/27490
 #EXTINF:-1 tvg-id="m6plus-5440" tvg-logo="https://images.6play.fr/v1/images/4373143/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",L Etrange Noel de Lauren
 m6play://m6replay/5440
 #EXTINF:-1 tvg-id="m6plus-15587" tvg-logo="https://images.6play.fr/v1/images/4257765/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Mon Noel En Alaska
@@ -181,12 +183,12 @@ m6play://m6replay/28459
 m6play://m6replay/27237
 #EXTINF:-1 tvg-id="m6plus-28351" tvg-logo="https://images.6play.fr/v1/images/4982072/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Reine des Neiges Dans les Secrets
 m6play://m6replay/28351
-#EXTINF:-1 tvg-id="m6plus-27995" tvg-logo="https://images.6play.fr/v1/images/4847196/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Miniaturiste
-m6play://m6replay/27995
 #EXTINF:-1 tvg-id="m6plus-10113" tvg-logo="https://images.6play.fr/v1/images/3371706/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Bleu Saphir
 m6play://m6replay/10113
 #EXTINF:-1 tvg-id="m6plus-27806" tvg-logo="https://images.6play.fr/v1/images/4810198/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Le Roi Soleil A Versailles
 m6play://m6replay/27806
+#EXTINF:-1 tvg-id="m6plus-27995" tvg-logo="https://images.6play.fr/v1/images/4847196/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Miniaturiste
+m6play://m6replay/27995
 #EXTINF:-1 tvg-id="m6plus-21002" tvg-logo="https://images.6play.fr/v1/images/3584606/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",La Foire Aux Vanites
 m6play://m6replay/21002
 #EXTINF:-1 tvg-id="m6plus-28504" tvg-logo="https://images.6play.fr/v1/images/5015146/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Les Filles de Madame Garcia
@@ -197,8 +199,8 @@ m6play://m6replay/28586
 m6play://m6replay/28622
 #EXTINF:-1 tvg-id="m6plus-27048" tvg-logo="https://images.6play.fr/v1/images/5051776/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Collection la Frate Family
 m6play://m6replay/27048
-#EXTINF:-1 tvg-id="m6plus-27427" tvg-logo="https://images.6play.fr/v1/images/4720377/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",100 Immo un Bien un Prix
-m6play://m6replay/27427
+#EXTINF:-1 tvg-id="m6plus-23894" tvg-logo="https://images.6play.fr/v1/images/3989056/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Houdini
+m6play://m6replay/23894
 #EXTINF:-1 tvg-id="m6plus-27427" tvg-logo="https://images.6play.fr/v1/images/4720377/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",100 Immo un Bien un Prix
 m6play://m6replay/27427
 #EXTINF:-1 tvg-id="m6plus-28475" tvg-logo="https://images.6play.fr/v1/images/5000196/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Au Suivant
@@ -209,10 +211,10 @@ m6play://m6replay/1056
 m6play://m6replay/28487
 #EXTINF:-1 tvg-id="m6plus-28678" tvg-logo="https://images.6play.fr/v1/images/5057024/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Tas Vu Tas Pas Vu
 m6play://m6replay/28678
-#EXTINF:-1 tvg-id="m6plus-27207" tvg-logo="https://images.6play.fr/v1/images/4656845/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Sea Love And Sun 1
-m6play://m6replay/27207
 #EXTINF:-1 tvg-id="m6plus-27888" tvg-logo="https://images.6play.fr/v1/images/4825949/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Manhunt Unabomber
 m6play://m6replay/27888
+#EXTINF:-1 tvg-id="m6plus-27207" tvg-logo="https://images.6play.fr/v1/images/4656845/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Sea Love And Sun 1
+m6play://m6replay/27207
 #EXTINF:-1 tvg-id="m6plus-25588" tvg-logo="https://images.6play.fr/v1/images/4269956/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Brigade Anonyme
 m6play://m6replay/25588
 #EXTINF:-1 tvg-id="m6plus-28250" tvg-logo="https://images.6play.fr/v1/images/4948255/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",X Files Regeneration
@@ -223,10 +225,10 @@ m6play://m6replay/18255
 m6play://m6replay/22910
 #EXTINF:-1 tvg-id="m6plus-22018" tvg-logo="https://images.6play.fr/v1/images/4400299/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Taken
 m6play://m6replay/22018
-#EXTINF:-1 tvg-id="m6plus-28631" tvg-logo="https://images.6play.fr/v1/images/5042748/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",La Matmut Accompagne Emma And Fabien
-m6play://m6replay/28631
 #EXTINF:-1 tvg-id="m6plus-26550" tvg-logo="https://images.6play.fr/v1/images/4390075/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Chasseurs de Daesh la Grande Traque
 m6play://m6replay/26550
+#EXTINF:-1 tvg-id="m6plus-28631" tvg-logo="https://images.6play.fr/v1/images/5042748/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",La Matmut Accompagne Emma And Fabien
+m6play://m6replay/28631
 #EXTINF:-1 tvg-id="m6plus-26571" tvg-logo="https://images.6play.fr/v1/images/4418888/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Les Francais Lamour et le Sexe Comment Tout A
 m6play://m6replay/26571
 #EXTINF:-1 tvg-id="m6plus-912" tvg-logo="https://images.6play.fr/v1/images/440598/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Camera Cafe 2
@@ -239,12 +241,12 @@ m6play://m6replay/28438
 m6play://m6replay/26838
 #EXTINF:-1 tvg-id="m6plus-27444" tvg-logo="https://images.6play.fr/v1/images/4730897/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Sixieme Avenue
 m6play://m6replay/27444
-#EXTINF:-1 tvg-id="m6plus-26366" tvg-logo="https://images.6play.fr/v1/images/4353103/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Orgueil et Prejuges
-m6play://m6replay/26366
 #EXTINF:-1 tvg-id="m6plus-28599" tvg-logo="https://images.6play.fr/v1/images/5042753/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Consuelo
 m6play://m6replay/28599
 #EXTINF:-1 tvg-id="m6plus-21195" tvg-logo="https://images.6play.fr/v1/images/4248968/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Lego Masters
 m6play://m6replay/21195
+#EXTINF:-1 tvg-id="m6plus-26366" tvg-logo="https://images.6play.fr/v1/images/4353103/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Orgueil et Prejuges
+m6play://m6replay/26366
 #EXTINF:-1 tvg-id="m6plus-15729" tvg-logo="https://images.6play.fr/v1/images/3927126/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Un Bebe Dans la Creche de Noel
 m6play://m6replay/15729
 #EXTINF:-1 tvg-id="m6plus-18647" tvg-logo="https://images.6play.fr/v1/images/4257870/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Joyeuse Pagaille A Noel
@@ -257,10 +259,10 @@ m6play://m6replay/27040
 m6play://m6replay/28437
 #EXTINF:-1 tvg-id="m6plus-28537" tvg-logo="https://images.6play.fr/v1/images/5028786/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Collection le Mois de Letrange
 m6play://m6replay/28537
-#EXTINF:-1 tvg-id="m6plus-25010" tvg-logo="https://images.6play.fr/v1/images/4116816/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Noel Au Chalet
-m6play://m6replay/25010
 #EXTINF:-1 tvg-id="m6plus-6222" tvg-logo="https://images.6play.fr/v1/images/3531889/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Younger
 m6play://m6replay/6222
+#EXTINF:-1 tvg-id="m6plus-25010" tvg-logo="https://images.6play.fr/v1/images/4116816/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Noel Au Chalet
+m6play://m6replay/25010
 #EXTINF:-1 tvg-id="m6plus-21031" tvg-logo="https://images.6play.fr/v1/images/3584832/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Le Menu de Noel
 m6play://m6replay/21031
 #EXTINF:-1 tvg-id="m6plus-14355" tvg-logo="https://images.6play.fr/v1/images/4267042/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",The Rookie le Flic de Los Angeles
@@ -275,12 +277,12 @@ m6play://m6replay/28617
 m6play://m6replay/1058
 #EXTINF:-1 tvg-id="m6plus-21336" tvg-logo="https://images.6play.fr/v1/images/4259990/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Mission Travaux Ma Maison Est un Chantier
 m6play://m6replay/21336
+#EXTINF:-1 tvg-id="m6plus-27792" tvg-logo="https://images.6play.fr/v1/images/4804802/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Pandore
+m6play://m6replay/27792
 #EXTINF:-1 tvg-id="m6plus-17967" tvg-logo="https://images.6play.fr/v1/images/3181821/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Beforeigners
 m6play://m6replay/17967
 #EXTINF:-1 tvg-id="m6plus-26682" tvg-logo="https://images.6play.fr/v1/images/4455382/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",The Island
 m6play://m6replay/26682
-#EXTINF:-1 tvg-id="m6plus-27792" tvg-logo="https://images.6play.fr/v1/images/4804802/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Pandore
-m6play://m6replay/27792
 #EXTINF:-1 tvg-id="m6plus-28584" tvg-logo="https://images.6play.fr/v1/images/5035617/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Donnie Brasco
 m6play://m6replay/28584
 #EXTINF:-1 tvg-id="m6plus-897" tvg-logo="https://images.6play.fr/v1/images/1038867/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Nouveau Look Pour une Nouvelle Vie
@@ -315,12 +317,12 @@ m6play://m6replay/28488
 m6play://m6replay/28545
 #EXTINF:-1 tvg-id="m6plus-15489" tvg-logo="https://images.6play.fr/v1/images/2566008/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Prise Au Piege
 m6play://m6replay/15489
-#EXTINF:-1 tvg-id="m6plus-12507" tvg-logo="https://images.6play.fr/v1/images/2026336/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Les Diamants de Noel
-m6play://m6replay/12507
 #EXTINF:-1 tvg-id="m6plus-17857" tvg-logo="https://images.6play.fr/v1/images/4267285/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Un Homme Ordinaire
 m6play://m6replay/17857
 #EXTINF:-1 tvg-id="m6plus-21012" tvg-logo="https://images.6play.fr/v1/images/3583166/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Lhomme Que Jai Condamne
 m6play://m6replay/21012
+#EXTINF:-1 tvg-id="m6plus-12507" tvg-logo="https://images.6play.fr/v1/images/2026336/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Les Diamants de Noel
+m6play://m6replay/12507
 #EXTINF:-1 tvg-id="m6plus-17959" tvg-logo="https://images.6play.fr/v1/images/3426256/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",The Cry
 m6play://m6replay/17959
 #EXTINF:-1 tvg-id="m6plus-21079" tvg-logo="https://images.6play.fr/v1/images/4267187/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Loch Ness
@@ -331,12 +333,12 @@ m6play://m6replay/15425
 m6play://m6replay/26397
 #EXTINF:-1 tvg-id="m6plus-3112" tvg-logo="https://images.6play.fr/v1/images/4267235/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Under The Dome
 m6play://m6replay/3112
-#EXTINF:-1 tvg-id="m6plus-11681" tvg-logo="https://images.6play.fr/v1/images/3253338/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Kirikou et les Betes Sauvages
-m6play://m6replay/11681
 #EXTINF:-1 tvg-id="m6plus-11967" tvg-logo="https://images.6play.fr/v1/images/3458809/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",La Faute
 m6play://m6replay/11967
 #EXTINF:-1 tvg-id="m6plus-7955" tvg-logo="https://images.6play.fr/v1/images/3142963/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",A la Poursuite du Manuscrit Sacre
 m6play://m6replay/7955
+#EXTINF:-1 tvg-id="m6plus-11681" tvg-logo="https://images.6play.fr/v1/images/3253338/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Kirikou et les Betes Sauvages
+m6play://m6replay/11681
 #EXTINF:-1 tvg-id="m6plus-5810" tvg-logo="https://images.6play.fr/v1/images/3468438/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Amber la Combative
 m6play://m6replay/5810
 #EXTINF:-1 tvg-id="m6plus-28512" tvg-logo="https://images.6play.fr/v1/images/5017715/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Elas Por Elas
@@ -349,10 +351,10 @@ m6play://m6replay/26869
 m6play://m6replay/28495
 #EXTINF:-1 tvg-id="m6plus-12669" tvg-logo="https://images.6play.fr/v1/images/3905059/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Coup de Foudre et Gourmandises
 m6play://m6replay/12669
-#EXTINF:-1 tvg-id="m6plus-8151" tvg-logo="https://images.6play.fr/v1/images/3468514/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Mon Milliardaire Secret
-m6play://m6replay/8151
 #EXTINF:-1 tvg-id="m6plus-21919" tvg-logo="https://images.6play.fr/v1/images/4264581/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",La Lettre Perdue
 m6play://m6replay/21919
+#EXTINF:-1 tvg-id="m6plus-8151" tvg-logo="https://images.6play.fr/v1/images/3468514/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Mon Milliardaire Secret
+m6play://m6replay/8151
 #EXTINF:-1 tvg-id="m6plus-17855" tvg-logo="https://images.6play.fr/v1/images/3927074/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Romance Incognito
 m6play://m6replay/17855
 #EXTINF:-1 tvg-id="m6plus-12793" tvg-logo="https://images.6play.fr/v1/images/3912916/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",L Aventure A Deux le Mariage
@@ -403,8 +405,6 @@ m6play://m6replay/6518
 m6play://m6replay/28361
 #EXTINF:-1 tvg-id="m6plus-28102" tvg-logo="https://images.6play.fr/v1/images/4906576/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Teen Wolf
 m6play://m6replay/28102
-#EXTINF:-1 tvg-id="m6plus-1807" tvg-logo="https://images.6play.fr/v1/images/4361707/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Le Meilleur Patissier
-m6play://m6replay/1807
 #EXTINF:-1 tvg-id="m6plus-28326" tvg-logo="https://images.6play.fr/v1/images/4965760/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Collection On Connait la Chanson
 m6play://m6replay/28326
 #EXTINF:-1 tvg-id="m6plus-841" tvg-logo="https://images.6play.fr/v1/images/4326897/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Cauchemar En Cuisine Avec Philippe Etchebest
@@ -429,10 +429,10 @@ m6play://m6replay/27749
 m6play://m6replay/27980
 #EXTINF:-1 tvg-id="m6plus-27713" tvg-logo="https://images.6play.fr/v1/images/4796878/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Hallyday Par David
 m6play://m6replay/27713
-#EXTINF:-1 tvg-id="m6plus-27960" tvg-logo="https://images.6play.fr/v1/images/4843695/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Tel Pere Telle Fille
-m6play://m6replay/27960
 #EXTINF:-1 tvg-id="m6plus-27608" tvg-logo="https://images.6play.fr/v1/images/4770869/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Hunter X Hunter
 m6play://m6replay/27608
+#EXTINF:-1 tvg-id="m6plus-27960" tvg-logo="https://images.6play.fr/v1/images/4843695/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Tel Pere Telle Fille
+m6play://m6replay/27960
 #EXTINF:-1 tvg-id="m6plus-23744" tvg-logo="https://images.6play.fr/v1/images/3972241/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Les Secrets de Palm Springs
 m6play://m6replay/23744
 #EXTINF:-1 tvg-id="m6plus-15835" tvg-logo="https://images.6play.fr/v1/images/3905265/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",L Idylle de Noel
@@ -441,10 +441,10 @@ m6play://m6replay/15835
 m6play://m6replay/26345
 #EXTINF:-1 tvg-id="m6plus-26354" tvg-logo="https://images.6play.fr/v1/images/4349452/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Little New York
 m6play://m6replay/26354
-#EXTINF:-1 tvg-id="m6plus-15081" tvg-logo="https://images.6play.fr/v1/images/3886536/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Premiere Neige Premier Amour
-m6play://m6replay/15081
 #EXTINF:-1 tvg-id="m6plus-27922" tvg-logo="https://images.6play.fr/v1/images/4836903/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Searching For Secrets
 m6play://m6replay/27922
+#EXTINF:-1 tvg-id="m6plus-15081" tvg-logo="https://images.6play.fr/v1/images/3886536/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Premiere Neige Premier Amour
+m6play://m6replay/15081
 #EXTINF:-1 tvg-id="m6plus-27880" tvg-logo="https://images.6play.fr/v1/images/4821646/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Le Mag du Samedi Voyages
 m6play://m6replay/27880
 #EXTINF:-1 tvg-id="m6plus-22482" tvg-logo="https://images.6play.fr/v1/images/4250308/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Cauchemar En Cuisine
@@ -467,24 +467,24 @@ m6play://m6replay/26604
 m6play://m6replay/22911
 #EXTINF:-1 tvg-id="m6plus-28395" tvg-logo="https://images.6play.fr/v1/images/4988830/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Clair de Lune
 m6play://m6replay/28395
-#EXTINF:-1 tvg-id="m6plus-15485" tvg-logo="https://images.6play.fr/v1/images/4406784/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Noel A Paris
-m6play://m6replay/15485
 #EXTINF:-1 tvg-id="m6plus-5492" tvg-logo="https://images.6play.fr/v1/images/4372459/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Une Famille Pour Noel
 m6play://m6replay/5492
+#EXTINF:-1 tvg-id="m6plus-15485" tvg-logo="https://images.6play.fr/v1/images/4406784/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Noel A Paris
+m6play://m6replay/15485
 #EXTINF:-1 tvg-id="m6plus-15725" tvg-logo="https://images.6play.fr/v1/images/4129922/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Le Charme de Noel
 m6play://m6replay/15725
 #EXTINF:-1 tvg-id="m6plus-15735" tvg-logo="https://images.6play.fr/v1/images/3927143/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Un Noel Plein D Espoir
 m6play://m6replay/15735
 #EXTINF:-1 tvg-id="m6plus-26437" tvg-logo="https://images.6play.fr/v1/images/4367109/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Dr Foster
 m6play://m6replay/26437
-#EXTINF:-1 tvg-id="m6plus-9897" tvg-logo="https://images.6play.fr/v1/images/4250685/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Bull
-m6play://m6replay/9897
-#EXTINF:-1 tvg-id="m6plus-17719" tvg-logo="https://images.6play.fr/v1/images/3907563/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",The Good Fight
-m6play://m6replay/17719
 #EXTINF:-1 tvg-id="m6plus-21184" tvg-logo="https://images.6play.fr/v1/images/4119674/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Noel Sur la 5e Avenue
 m6play://m6replay/21184
 #EXTINF:-1 tvg-id="m6plus-22725" tvg-logo="https://images.6play.fr/v1/images/4257950/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Notre Chanson de Noel
 m6play://m6replay/22725
+#EXTINF:-1 tvg-id="m6plus-9897" tvg-logo="https://images.6play.fr/v1/images/4250685/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Bull
+m6play://m6replay/9897
+#EXTINF:-1 tvg-id="m6plus-17719" tvg-logo="https://images.6play.fr/v1/images/3907563/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",The Good Fight
+m6play://m6replay/17719
 #EXTINF:-1 tvg-id="m6plus-18181" tvg-logo="https://images.6play.fr/v1/images/3927071/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Romance D Hiver
 m6play://m6replay/18181
 #EXTINF:-1 tvg-id="m6plus-26457" tvg-logo="https://images.6play.fr/v1/images/4372529/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Murder Club
@@ -529,32 +529,32 @@ m6play://m6replay/23110
 m6play://m6replay/27999
 #EXTINF:-1 tvg-id="m6plus-21026" tvg-logo="https://images.6play.fr/v1/images/4266614/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Victoria
 m6play://m6replay/21026
-#EXTINF:-1 tvg-id="m6plus-22820" tvg-logo="https://images.6play.fr/v1/images/3908807/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Un Sapin Pour Deux
-m6play://m6replay/22820
 #EXTINF:-1 tvg-id="m6plus-15267" tvg-logo="https://images.6play.fr/v1/images/3905396/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Le Courrier de Noel
 m6play://m6replay/15267
-#EXTINF:-1 tvg-id="m6plus-15661" tvg-logo="https://images.6play.fr/v1/images/4129883/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Un Parfum de Noel
-m6play://m6replay/15661
 #EXTINF:-1 tvg-id="m6plus-21831" tvg-logo="https://images.6play.fr/v1/images/4673052/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Go Fast
 m6play://m6replay/21831
+#EXTINF:-1 tvg-id="m6plus-22820" tvg-logo="https://images.6play.fr/v1/images/3908807/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Un Sapin Pour Deux
+m6play://m6replay/22820
+#EXTINF:-1 tvg-id="m6plus-15661" tvg-logo="https://images.6play.fr/v1/images/4129883/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Un Parfum de Noel
+m6play://m6replay/15661
 #EXTINF:-1 tvg-id="m6plus-28008" tvg-logo="https://images.6play.fr/v1/images/4855718/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Society
 m6play://m6replay/28008
-#EXTINF:-1 tvg-id="m6plus-27538" tvg-logo="https://images.6play.fr/v1/images/4760753/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Assassination Classroom
-m6play://m6replay/27538
-#EXTINF:-1 tvg-id="m6plus-19373" tvg-logo="https://images.6play.fr/v1/images/3651073/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Jeune Femme Cherche Millionnaire
-m6play://m6replay/19373
 #EXTINF:-1 tvg-id="m6plus-25706" tvg-logo="https://images.6play.fr/v1/images/4243970/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Au Coeur du College un An A Jean Vilar
 m6play://m6replay/25706
 #EXTINF:-1 tvg-id="m6plus-26226" tvg-logo="https://images.6play.fr/v1/images/4328238/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Les Traitres Revelations Sur la Suite
 m6play://m6replay/26226
-#EXTINF:-1 tvg-id="m6plus-27046" tvg-logo="https://images.6play.fr/v1/images/4903828/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Collection Traques Sans Limites
-m6play://m6replay/27046
-#EXTINF:-1 tvg-id="m6plus-27622" tvg-logo="https://images.6play.fr/v1/images/4774070/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Gto
-m6play://m6replay/27622
+#EXTINF:-1 tvg-id="m6plus-19373" tvg-logo="https://images.6play.fr/v1/images/3651073/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Jeune Femme Cherche Millionnaire
+m6play://m6replay/19373
+#EXTINF:-1 tvg-id="m6plus-27538" tvg-logo="https://images.6play.fr/v1/images/4760753/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Assassination Classroom
+m6play://m6replay/27538
 #EXTINF:-1 tvg-id="m6plus-22999" tvg-logo="https://images.6play.fr/v1/images/4375943/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Noel Loin des Projecteurs
 m6play://m6replay/22999
+#EXTINF:-1 tvg-id="m6plus-27046" tvg-logo="https://images.6play.fr/v1/images/4903828/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Collection Traques Sans Limites
+m6play://m6replay/27046
 #EXTINF:-1 tvg-id="m6plus-28143" tvg-logo="https://images.6play.fr/v1/images/4923209/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Rig 45
 m6play://m6replay/28143
+#EXTINF:-1 tvg-id="m6plus-27622" tvg-logo="https://images.6play.fr/v1/images/4774070/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Gto
+m6play://m6replay/27622
 #EXTINF:-1 tvg-id="m6plus-27625" tvg-logo="https://images.6play.fr/v1/images/4774372/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Spy Classroom
 m6play://m6replay/27625
 #EXTINF:-1 tvg-id="m6plus-26386" tvg-logo="https://images.6play.fr/v1/images/4361689/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",La Meilleure Cuisine Regionale Cest Chez Moi
@@ -597,16 +597,16 @@ m6play://m6replay/26078
 m6play://m6replay/26434
 #EXTINF:-1 tvg-id="m6plus-4974" tvg-logo="https://images.6play.fr/v1/images/4439071/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",The Island Seuls Au Monde
 m6play://m6replay/4974
-#EXTINF:-1 tvg-id="m6plus-14809" tvg-logo="https://images.6play.fr/v1/images/4330079/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Lamour Vu du Pre
-m6play://m6replay/14809
 #EXTINF:-1 tvg-id="m6plus-18057" tvg-logo="https://images.6play.fr/v1/images/4431293/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Le Meilleur Patissier Qui Reintegrera la Tente
 m6play://m6replay/18057
 #EXTINF:-1 tvg-id="m6plus-21915" tvg-logo="https://images.6play.fr/v1/images/4473638/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Les Apprentis Aventuriers
 m6play://m6replay/21915
+#EXTINF:-1 tvg-id="m6plus-4974" tvg-logo="https://images.6play.fr/v1/images/4439071/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",The Island Seuls Au Monde
+m6play://m6replay/4974
+#EXTINF:-1 tvg-id="m6plus-18057" tvg-logo="https://images.6play.fr/v1/images/4431293/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Le Meilleur Patissier Qui Reintegrera la Tente
+m6play://m6replay/18057
 #EXTINF:-1 tvg-id="m6plus-22423" tvg-logo="https://images.6play.fr/v1/images/4329128/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Les Traitres
 m6play://m6replay/22423
-#EXTINF:-1 tvg-id="m6plus-14657" tvg-logo="https://images.6play.fr/v1/images/4475236/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Pekin Express Itineraire Bis
-m6play://m6replay/14657
 #EXTINF:-1 tvg-id="m6plus-18743" tvg-logo="https://images.6play.fr/v1/images/4259738/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Lego Masters
 m6play://m6replay/18743
 #EXTINF:-1 tvg-id="m6plus-4454" tvg-logo="https://images.6play.fr/v1/images/4250479/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Objectif Top Chef
@@ -619,12 +619,12 @@ m6play://m6replay/945
 m6play://m6replay/1755
 #EXTINF:-1 tvg-id="m6plus-2944" tvg-logo="https://images.6play.fr/v1/images/4540447/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",La Meilleure Boulangerie de France
 m6play://m6replay/2944
+#EXTINF:-1 tvg-id="m6plus-27897" tvg-logo="https://images.6play.fr/v1/images/4837613/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Les Bodins Ouvrent un Gite
+m6play://m6replay/27897
 #EXTINF:-1 tvg-id="m6plus-20313" tvg-logo="https://images.6play.fr/v1/images/3480082/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Ils Etaient 10
 m6play://m6replay/20313
 #EXTINF:-1 tvg-id="m6plus-25364" tvg-logo="https://images.6play.fr/v1/images/4429803/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Elodie Poux Se Marie
 m6play://m6replay/25364
-#EXTINF:-1 tvg-id="m6plus-27897" tvg-logo="https://images.6play.fr/v1/images/4837613/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Les Bodins Ouvrent un Gite
-m6play://m6replay/27897
 #EXTINF:-1 tvg-id="m6plus-22355" tvg-logo="https://images.6play.fr/v1/images/4241236/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Le Chateau de Mes Reves
 m6play://m6replay/22355
 #EXTINF:-1 tvg-id="m6plus-831" tvg-logo="https://images.6play.fr/v1/images/4242106/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Enquete Exclusive
@@ -639,10 +639,10 @@ m6play://m6replay/28112
 m6play://m6replay/20710
 #EXTINF:-1 tvg-id="m6plus-26045" tvg-logo="https://images.6play.fr/v1/images/4287347/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Les Petits Princes
 m6play://m6replay/26045
-#EXTINF:-1 tvg-id="m6plus-26685" tvg-logo="https://images.6play.fr/v1/images/4455496/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Cyril Lignac Quest Ce Quon Va Faire de Toi
-m6play://m6replay/26685
 #EXTINF:-1 tvg-id="m6plus-28355" tvg-logo="https://images.6play.fr/v1/images/4975590/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",M6 Crime
 m6play://m6replay/28355
+#EXTINF:-1 tvg-id="m6plus-26685" tvg-logo="https://images.6play.fr/v1/images/4455496/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Cyril Lignac Quest Ce Quon Va Faire de Toi
+m6play://m6replay/26685
 #EXTINF:-1 tvg-id="m6plus-26804" tvg-logo="https://images.6play.fr/v1/images/4504828/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Memoire Vive
 m6play://m6replay/26804
 #EXTINF:-1 tvg-id="m6plus-27129" tvg-logo="https://images.6play.fr/v1/images/4639501/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",La Meilleure Destination Vacances
@@ -651,10 +651,10 @@ m6play://m6replay/27129
 m6play://m6replay/23558
 #EXTINF:-1 tvg-id="m6plus-28190" tvg-logo="https://images.6play.fr/v1/images/4929163/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Colombie la Route de la Gloire
 m6play://m6replay/28190
-#EXTINF:-1 tvg-id="m6plus-27849" tvg-logo="https://images.6play.fr/v1/images/4817080/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Etre une Femme Dans les Annees 60 la Grande Experience
-m6play://m6replay/27849
 #EXTINF:-1 tvg-id="m6plus-20631" tvg-logo="https://images.6play.fr/v1/images/3596229/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Ma Sorciere Bien Aimee
 m6play://m6replay/20631
+#EXTINF:-1 tvg-id="m6plus-27849" tvg-logo="https://images.6play.fr/v1/images/4817080/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Etre une Femme Dans les Annees 60 la Grande Experience
+m6play://m6replay/27849
 #EXTINF:-1 tvg-id="m6plus-22806" tvg-logo="https://images.6play.fr/v1/images/3905363/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",La Reine de Noel
 m6play://m6replay/22806
 #EXTINF:-1 tvg-id="m6plus-27977" tvg-logo="https://images.6play.fr/v1/images/4847324/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Air Jordan Lhistoire Dune Basket Culte
@@ -683,16 +683,16 @@ m6play://m6replay/26679
 m6play://m6replay/27039
 #EXTINF:-1 tvg-id="m6plus-28187" tvg-logo="https://images.6play.fr/v1/images/4929088/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Le Terrain
 m6play://m6replay/28187
-#EXTINF:-1 tvg-id="m6plus-27975" tvg-logo="https://images.6play.fr/v1/images/4847318/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Brighton Hove Albion Fc la Montee Incroyable
-m6play://m6replay/27975
 #EXTINF:-1 tvg-id="m6plus-19241" tvg-logo="https://images.6play.fr/v1/images/3303951/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Fatmagul
 m6play://m6replay/19241
+#EXTINF:-1 tvg-id="m6plus-27975" tvg-logo="https://images.6play.fr/v1/images/4847318/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Brighton Hove Albion Fc la Montee Incroyable
+m6play://m6replay/27975
 #EXTINF:-1 tvg-id="m6plus-26670" tvg-logo="https://images.6play.fr/v1/images/4451402/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Un Hotel Feerique Au Coeur du Plus Grand Parc
 m6play://m6replay/26670
-#EXTINF:-1 tvg-id="m6plus-27989" tvg-logo="https://images.6play.fr/v1/images/4847269/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",La Clinique du Dr Karbaat
-m6play://m6replay/27989
 #EXTINF:-1 tvg-id="m6plus-27919" tvg-logo="https://images.6play.fr/v1/images/4844106/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Les Nouveaux Francais 100 Ans Dimmigration
 m6play://m6replay/27919
+#EXTINF:-1 tvg-id="m6plus-27989" tvg-logo="https://images.6play.fr/v1/images/4847269/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",La Clinique du Dr Karbaat
+m6play://m6replay/27989
 #EXTINF:-1 tvg-id="m6plus-22902" tvg-logo="https://images.6play.fr/v1/images/4132717/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Noel Entre Nous
 m6play://m6replay/22902
 #EXTINF:-1 tvg-id="m6plus-28179" tvg-logo="https://images.6play.fr/v1/images/4927932/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Haaland le Choix de la Premier League
@@ -831,16 +831,16 @@ m6play://m6replay/26968
 m6play://m6replay/27910
 #EXTINF:-1 tvg-id="m6plus-27909" tvg-logo="https://images.6play.fr/v1/images/4831240/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Madam Secretary 2
 m6play://m6replay/27909
-#EXTINF:-1 tvg-id="m6plus-17279" tvg-logo="https://images.6play.fr/v1/images/3053862/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Reef Break
-m6play://m6replay/17279
 #EXTINF:-1 tvg-id="m6plus-4360" tvg-logo="https://images.6play.fr/v1/images/4266994/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Madam Secretary
 m6play://m6replay/4360
+#EXTINF:-1 tvg-id="m6plus-17279" tvg-logo="https://images.6play.fr/v1/images/3053862/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Reef Break
+m6play://m6replay/17279
 #EXTINF:-1 tvg-id="m6plus-28185" tvg-logo="https://images.6play.fr/v1/images/4929039/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Substitute
 m6play://m6replay/28185
-#EXTINF:-1 tvg-id="m6plus-27675" tvg-logo="https://images.6play.fr/v1/images/4783004/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",All Out
-m6play://m6replay/27675
 #EXTINF:-1 tvg-id="m6plus-26353" tvg-logo="https://images.6play.fr/v1/images/4351590/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Intersections
 m6play://m6replay/26353
+#EXTINF:-1 tvg-id="m6plus-27675" tvg-logo="https://images.6play.fr/v1/images/4783004/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",All Out
+m6play://m6replay/27675
 #EXTINF:-1 tvg-id="m6plus-26942" tvg-logo="https://images.6play.fr/v1/images/4548177/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Clean
 m6play://m6replay/26942
 #EXTINF:-1 tvg-id="m6plus-27971" tvg-logo="https://images.6play.fr/v1/images/4856107/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Qui Veut Epouser Mon Fils
@@ -877,10 +877,10 @@ m6play://m6replay/28453
 m6play://m6replay/28183
 #EXTINF:-1 tvg-id="m6plus-28409" tvg-logo="https://images.6play.fr/v1/images/4993107/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Gladiator 2
 m6play://m6replay/28409
-#EXTINF:-1 tvg-id="m6plus-25511" tvg-logo="https://images.6play.fr/v1/images/4268477/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Le Doute
-m6play://m6replay/25511
 #EXTINF:-1 tvg-id="m6plus-22809" tvg-logo="https://images.6play.fr/v1/images/3905100/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Delicieux Noel
 m6play://m6replay/22809
+#EXTINF:-1 tvg-id="m6plus-25511" tvg-logo="https://images.6play.fr/v1/images/4268477/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Le Doute
+m6play://m6replay/25511
 #EXTINF:-1 tvg-id="m6plus-15719" tvg-logo="https://images.6play.fr/v1/images/3905449/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Les Anges Gardiens de Noel
 m6play://m6replay/15719
 #EXTINF:-1 tvg-id="m6plus-23268" tvg-logo="https://images.6play.fr/v1/images/4345021/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",From Paris With Love
@@ -919,10 +919,10 @@ m6play://m6replay/6286
 m6play://m6replay/23919
 #EXTINF:-1 tvg-id="m6plus-22729" tvg-logo="https://images.6play.fr/v1/images/4090239/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Lamour Arrive Toujours A Noel
 m6play://m6replay/22729
-#EXTINF:-1 tvg-id="m6plus-18731" tvg-logo="https://images.6play.fr/v1/images/4090271/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Noel Comme Avant
-m6play://m6replay/18731
 #EXTINF:-1 tvg-id="m6plus-15665" tvg-logo="https://images.6play.fr/v1/images/3601855/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Noel Cuisine et Romance
 m6play://m6replay/15665
+#EXTINF:-1 tvg-id="m6plus-18731" tvg-logo="https://images.6play.fr/v1/images/4090271/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Noel Comme Avant
+m6play://m6replay/18731
 #EXTINF:-1 tvg-id="m6plus-27908" tvg-logo="https://images.6play.fr/v1/images/4843275/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Pour Emma de la Fiction A la Realite
 m6play://m6replay/27908
 #EXTINF:-1 tvg-id="m6plus-28304" tvg-logo="https://images.6play.fr/v1/images/4958745/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Sphere5
@@ -957,10 +957,10 @@ m6play://m6replay/28134
 m6play://m6replay/28198
 #EXTINF:-1 tvg-id="m6plus-27657" tvg-logo="https://images.6play.fr/v1/images/4781210/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Cacau
 m6play://m6replay/27657
-#EXTINF:-1 tvg-id="m6plus-26380" tvg-logo="https://images.6play.fr/v1/images/4357405/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",La Bande A Fifi 20 Ans de Rire
-m6play://m6replay/26380
 #EXTINF:-1 tvg-id="m6plus-22209" tvg-logo="https://images.6play.fr/v1/images/4268058/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",The Reunion Top Chef
 m6play://m6replay/22209
+#EXTINF:-1 tvg-id="m6plus-26380" tvg-logo="https://images.6play.fr/v1/images/4357405/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",La Bande A Fifi 20 Ans de Rire
+m6play://m6replay/26380
 #EXTINF:-1 tvg-id="m6plus-28446" tvg-logo="https://images.6play.fr/v1/images/4997358/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",A Very British Scandal
 m6play://m6replay/28446
 #EXTINF:-1 tvg-id="m6plus-27991" tvg-logo="https://images.6play.fr/v1/images/4846942/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Assange le Prix de la Verite
@@ -971,10 +971,10 @@ m6play://m6replay/28347
 m6play://m6replay/17703
 #EXTINF:-1 tvg-id="m6plus-18451" tvg-logo="https://images.6play.fr/v1/images/3904609/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Noel Avec un Inconnu 2
 m6play://m6replay/18451
-#EXTINF:-1 tvg-id="m6plus-27890" tvg-logo="https://images.6play.fr/v1/images/4840974/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Deuil Comment Se Reconstruire Apres Lim
-m6play://m6replay/27890
 #EXTINF:-1 tvg-id="m6plus-26752" tvg-logo="https://images.6play.fr/v1/images/4480793/raw" tvg-country="FR" tvg-type="series" group-title="Replay M6",Esther Senot Rescapee du Camp Dauschwitz Birk
 m6play://m6replay/26752
+#EXTINF:-1 tvg-id="m6plus-27890" tvg-logo="https://images.6play.fr/v1/images/4840974/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Deuil Comment Se Reconstruire Apres Lim
+m6play://m6replay/27890
 #EXTINF:-1 tvg-id="m6plus-18737" tvg-logo="https://images.6play.fr/v1/images/4111379/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Mes Amours de Noel
 m6play://m6replay/18737
 #EXTINF:-1 tvg-id="m6plus-20877" tvg-logo="https://images.6play.fr/v1/images/4098846/raw" tvg-country="FR" tvg-type="movie" group-title="Replay M6",Un Noel Qui Vient du Coeur
@@ -1207,10 +1207,10 @@ m6play://w9replay/27600
 m6play://w9replay/24602
 #EXTINF:-1 tvg-id="m6plus-21358" tvg-logo="https://images.6play.fr/v1/images/3628972/raw" tvg-country="FR" tvg-type="movie" group-title="Replay W9",Mega Shark Vs Giant Octopus
 m6play://w9replay/21358
-#EXTINF:-1 tvg-id="m6plus-21361" tvg-logo="https://images.6play.fr/v1/images/3628988/raw" tvg-country="FR" tvg-type="movie" group-title="Replay W9",Ice Sharks
-m6play://w9replay/21361
 #EXTINF:-1 tvg-id="m6plus-28403" tvg-logo="https://images.6play.fr/v1/images/4991006/raw" tvg-country="FR" tvg-type="movie" group-title="Replay W9",The Experiment
 m6play://w9replay/28403
+#EXTINF:-1 tvg-id="m6plus-21361" tvg-logo="https://images.6play.fr/v1/images/3628988/raw" tvg-country="FR" tvg-type="movie" group-title="Replay W9",Ice Sharks
+m6play://w9replay/21361
 #EXTINF:-1 tvg-id="m6plus-28570" tvg-logo="https://images.6play.fr/v1/images/5034869/raw" tvg-country="FR" tvg-type="movie" group-title="Replay W9",Battle Star Wars
 m6play://w9replay/28570
 #EXTINF:-1 tvg-id="m6plus-20095" tvg-logo="https://images.6play.fr/v1/images/3413859/raw" tvg-country="FR" tvg-type="series" group-title="Replay W9",Being Human
@@ -1243,10 +1243,10 @@ m6play://w9replay/28572
 m6play://w9replay/28457
 #EXTINF:-1 tvg-id="m6plus-28431" tvg-logo="https://images.6play.fr/v1/images/4995432/raw" tvg-country="FR" tvg-type="movie" group-title="Replay W9",P 51 Dragon Fighter
 m6play://w9replay/28431
-#EXTINF:-1 tvg-id="m6plus-21651" tvg-logo="https://images.6play.fr/v1/images/4786673/raw" tvg-country="FR" tvg-type="movie" group-title="Replay W9",Mon Garcon
-m6play://w9replay/21651
 #EXTINF:-1 tvg-id="m6plus-18721" tvg-logo="https://images.6play.fr/v1/images/3534574/raw" tvg-country="FR" tvg-type="series" group-title="Replay W9",Departure
 m6play://w9replay/18721
+#EXTINF:-1 tvg-id="m6plus-21651" tvg-logo="https://images.6play.fr/v1/images/4786673/raw" tvg-country="FR" tvg-type="movie" group-title="Replay W9",Mon Garcon
+m6play://w9replay/21651
 #EXTINF:-1 tvg-id="m6plus-28577" tvg-logo="https://images.6play.fr/v1/images/5035339/raw" tvg-country="FR" tvg-type="movie" group-title="Replay W9",100 Million Bc
 m6play://w9replay/28577
 #EXTINF:-1 tvg-id="m6plus-28552" tvg-logo="https://images.6play.fr/v1/images/5031844/raw" tvg-country="FR" tvg-type="movie" group-title="Replay W9",Ape Vs Mecha Ape
@@ -1291,10 +1291,10 @@ m6play://w9replay/26504
 m6play://w9replay/26665
 #EXTINF:-1 tvg-id="m6plus-27113" tvg-logo="https://images.6play.fr/v1/images/4617917/raw" tvg-country="FR" tvg-type="series" group-title="Replay W9",The Detective Club Qui A Vole Kiki
 m6play://w9replay/27113
-#EXTINF:-1 tvg-id="m6plus-18441" tvg-logo="https://images.6play.fr/v1/images/4281496/raw" tvg-country="FR" tvg-type="series" group-title="Replay W9",Tattoo Confessions
-m6play://w9replay/18441
 #EXTINF:-1 tvg-id="m6plus-1908" tvg-logo="https://images.6play.fr/v1/images/377856/raw" tvg-country="FR" tvg-type="series" group-title="Replay W9",Generation Hit Machine
 m6play://w9replay/1908
+#EXTINF:-1 tvg-id="m6plus-18441" tvg-logo="https://images.6play.fr/v1/images/4281496/raw" tvg-country="FR" tvg-type="series" group-title="Replay W9",Tattoo Confessions
+m6play://w9replay/18441
 #EXTINF:-1 tvg-id="m6plus-25612" tvg-logo="https://images.6play.fr/v1/images/4267670/raw" tvg-country="FR" tvg-type="series" group-title="Replay W9",Super Mytho
 m6play://w9replay/25612
 #EXTINF:-1 tvg-id="m6plus-25627" tvg-logo="https://images.6play.fr/v1/images/4378255/raw" tvg-country="FR" tvg-type="series" group-title="Replay W9",The Power Qui A le Pouvoir
@@ -1547,18 +1547,18 @@ m6play://gulli/28673
 m6play://gulli/28685
 #EXTINF:-1 tvg-id="m6plus-28681" tvg-logo="https://images.6play.fr/v1/images/5060148/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Lage de Glace les Lois de Lunivers
 m6play://gulli/28681
-#EXTINF:-1 tvg-id="m6plus-28430" tvg-logo="https://images.6play.fr/v1/images/5009319/raw" tvg-country="FR" tvg-type="series" group-title="Replay Gulli",Notre Belle Famille
-m6play://gulli/28430
 #EXTINF:-1 tvg-id="m6plus-27331" tvg-logo="https://images.6play.fr/v1/images/4702674/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Les 100 Videos Qui Ont Fait Rire le Monde Entier Speciale Super Zeros
 m6play://gulli/27331
+#EXTINF:-1 tvg-id="m6plus-28430" tvg-logo="https://images.6play.fr/v1/images/5009319/raw" tvg-country="FR" tvg-type="series" group-title="Replay Gulli",Notre Belle Famille
+m6play://gulli/28430
 #EXTINF:-1 tvg-id="m6plus-17017" tvg-logo="https://images.6play.fr/v1/images/4061513/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Pokemon
 m6play://gulli/17017
 #EXTINF:-1 tvg-id="m6plus-18011" tvg-logo="https://images.6play.fr/v1/images/4029755/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Beyblade Burst
 m6play://gulli/18011
-#EXTINF:-1 tvg-id="m6plus-28108" tvg-logo="https://images.6play.fr/v1/images/4911034/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Lana Longuebarbe
-m6play://gulli/28108
 #EXTINF:-1 tvg-id="m6plus-24892" tvg-logo="https://images.6play.fr/v1/images/4099733/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",The Octonauts Specials
 m6play://gulli/24892
+#EXTINF:-1 tvg-id="m6plus-28108" tvg-logo="https://images.6play.fr/v1/images/4911034/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Lana Longuebarbe
+m6play://gulli/28108
 #EXTINF:-1 tvg-id="m6plus-24731" tvg-logo="https://images.6play.fr/v1/images/4376293/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Hotel Transylvanie
 m6play://gulli/24731
 #EXTINF:-1 tvg-id="m6plus-21371" tvg-logo="https://images.6play.fr/v1/images/3631774/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Pokemon le Film Mewtwo Contre Attaque
@@ -1617,10 +1617,10 @@ m6play://gulli/28640
 m6play://gulli/27789
 #EXTINF:-1 tvg-id="m6plus-28664" tvg-logo="https://images.6play.fr/v1/images/5054582/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Lage de Glace 4 la Derive des Continents
 m6play://gulli/28664
-#EXTINF:-1 tvg-id="m6plus-28628" tvg-logo="https://images.6play.fr/v1/images/5042947/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Un Noel Royal un Prince Pour Olivia 2
-m6play://gulli/28628
 #EXTINF:-1 tvg-id="m6plus-27402" tvg-logo="https://images.6play.fr/v1/images/4708844/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Mina Mission Rebelle
 m6play://gulli/27402
+#EXTINF:-1 tvg-id="m6plus-28628" tvg-logo="https://images.6play.fr/v1/images/5042947/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Un Noel Royal un Prince Pour Olivia 2
+m6play://gulli/28628
 #EXTINF:-1 tvg-id="m6plus-19753" tvg-logo="https://images.6play.fr/v1/images/4049160/raw" tvg-country="FR" tvg-type="series" group-title="Replay Gulli",Les Casagrandes
 m6play://gulli/19753
 #EXTINF:-1 tvg-id="m6plus-28582" tvg-logo="https://images.6play.fr/v1/images/5035763/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Asterix et la Surprise de Cesar
@@ -1649,10 +1649,10 @@ m6play://gulli/28667
 m6play://gulli/28618
 #EXTINF:-1 tvg-id="m6plus-28152" tvg-logo="https://images.6play.fr/v1/images/4925695/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Les 100 Videos Qui Ont Fait Rire le Monde Entier Speciale Moments de Solitude
 m6play://gulli/28152
-#EXTINF:-1 tvg-id="m6plus-27230" tvg-logo="https://images.6play.fr/v1/images/4663387/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Les 100 Videos Qui Ont Fait Rire le Monde Entier Speciale les Vacances En Folie
-m6play://gulli/27230
 #EXTINF:-1 tvg-id="m6plus-28653" tvg-logo="https://images.6play.fr/v1/images/5051602/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Les 100 Videos Qui Ont Fait Rire le Monde Entier Speciale Nature En Folie
 m6play://gulli/28653
+#EXTINF:-1 tvg-id="m6plus-27230" tvg-logo="https://images.6play.fr/v1/images/4663387/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Les 100 Videos Qui Ont Fait Rire le Monde Entier Speciale les Vacances En Folie
+m6play://gulli/27230
 #EXTINF:-1 tvg-id="m6plus-28636" tvg-logo="https://images.6play.fr/v1/images/5043445/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Les 100 Videos Qui Ont Fait Rire le Monde Entier Speciale Bande de Potes
 m6play://gulli/28636
 #EXTINF:-1 tvg-id="m6plus-28560" tvg-logo="https://images.6play.fr/v1/images/5033758/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Rainbow High A Paris le Defi
@@ -1719,12 +1719,12 @@ m6play://gulli/25560
 m6play://gulli/25029
 #EXTINF:-1 tvg-id="m6plus-21376" tvg-logo="https://images.6play.fr/v1/images/3631798/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Pokemon Lascension de Darkrai
 m6play://gulli/21376
-#EXTINF:-1 tvg-id="m6plus-21383" tvg-logo="https://images.6play.fr/v1/images/3633897/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Pokemon le Film Hoopa et le Choc des Legendes
-m6play://gulli/21383
 #EXTINF:-1 tvg-id="m6plus-22098" tvg-logo="https://images.6play.fr/v1/images/4048803/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Pokemon le Film Je Te Choisis
 m6play://gulli/22098
 #EXTINF:-1 tvg-id="m6plus-27822" tvg-logo="https://images.6play.fr/v1/images/4810159/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",La Grande Saga des Dessins Animes Cultes
 m6play://gulli/27822
+#EXTINF:-1 tvg-id="m6plus-21383" tvg-logo="https://images.6play.fr/v1/images/3633897/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Pokemon le Film Hoopa et le Choc des Legendes
+m6play://gulli/21383
 #EXTINF:-1 tvg-id="m6plus-21382" tvg-logo="https://images.6play.fr/v1/images/3632250/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Pokemon le Film Genesect et Leveil de la Lege
 m6play://gulli/21382
 #EXTINF:-1 tvg-id="m6plus-21373" tvg-logo="https://images.6play.fr/v1/images/3631804/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Pokemon 3 le Sort des Zarbi
@@ -1751,16 +1751,16 @@ m6play://gulli/17931
 m6play://gulli/25698
 #EXTINF:-1 tvg-id="m6plus-28203" tvg-logo="https://images.6play.fr/v1/images/4984025/raw" tvg-country="FR" tvg-type="series" group-title="Replay Gulli",Macgyver
 m6play://gulli/28203
-#EXTINF:-1 tvg-id="m6plus-21384" tvg-logo="https://images.6play.fr/v1/images/3633906/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Pokemon le Film Noir Victini et Reshiram
-m6play://gulli/21384
 #EXTINF:-1 tvg-id="m6plus-21379" tvg-logo="https://images.6play.fr/v1/images/3632390/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Pokemon 13 le Film Zoroark le Maitre des Illu
 m6play://gulli/21379
+#EXTINF:-1 tvg-id="m6plus-21384" tvg-logo="https://images.6play.fr/v1/images/3633906/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Pokemon le Film Noir Victini et Reshiram
+m6play://gulli/21384
 #EXTINF:-1 tvg-id="m6plus-21460" tvg-logo="https://images.6play.fr/v1/images/3643805/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Pokemon le Film Volcanion et la Merveille Mec
 m6play://gulli/21460
-#EXTINF:-1 tvg-id="m6plus-21372" tvg-logo="https://images.6play.fr/v1/images/4046368/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Pokemon 2 le Pouvoir Est En Toi
-m6play://gulli/21372
 #EXTINF:-1 tvg-id="m6plus-21377" tvg-logo="https://images.6play.fr/v1/images/3631813/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Pokemon Giratina et le Gardien du Ciel
 m6play://gulli/21377
+#EXTINF:-1 tvg-id="m6plus-21372" tvg-logo="https://images.6play.fr/v1/images/4046368/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Pokemon 2 le Pouvoir Est En Toi
+m6play://gulli/21372
 #EXTINF:-1 tvg-id="m6plus-15141" tvg-logo="https://images.6play.fr/v1/images/3163100/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Beyblade Burst Turbo
 m6play://gulli/15141
 #EXTINF:-1 tvg-id="m6plus-19007" tvg-logo="https://images.6play.fr/v1/images/3400767/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Baskup Tony Parker
@@ -1783,10 +1783,10 @@ m6play://gulli/28012
 m6play://gulli/26246
 #EXTINF:-1 tvg-id="m6plus-17153" tvg-logo="https://images.6play.fr/v1/images/2937899/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Beyblade Burst Rise
 m6play://gulli/17153
-#EXTINF:-1 tvg-id="m6plus-28376" tvg-logo="https://images.6play.fr/v1/images/4984848/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Inspecteur Sun et la Malediction de la Veuve Noire
-m6play://gulli/28376
 #EXTINF:-1 tvg-id="m6plus-20513" tvg-logo="https://images.6play.fr/v1/images/3511657/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Beyblade Burst Surge
 m6play://gulli/20513
+#EXTINF:-1 tvg-id="m6plus-28376" tvg-logo="https://images.6play.fr/v1/images/4984848/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Inspecteur Sun et la Malediction de la Veuve Noire
+m6play://gulli/28376
 #EXTINF:-1 tvg-id="m6plus-26351" tvg-logo="https://images.6play.fr/v1/images/4348760/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Jeux Concours Gulli
 m6play://gulli/26351
 #EXTINF:-1 tvg-id="m6plus-27217" tvg-logo="https://images.6play.fr/v1/images/4660882/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Gulli",Les Aventures de Bernie
@@ -1841,10 +1841,10 @@ m6play://tevareplay/21405
 m6play://tevareplay/18339
 #EXTINF:-1 tvg-id="m6plus-848" tvg-logo="https://images.6play.fr/v1/images/4250360/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Téva",Coup de Coeur
 m6play://tevareplay/848
-#EXTINF:-1 tvg-id="m6plus-27472" tvg-logo="https://images.6play.fr/v1/images/4743416/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Téva",En Quete Dovocytes
-m6play://tevareplay/27472
 #EXTINF:-1 tvg-id="m6plus-27724" tvg-logo="https://images.6play.fr/v1/images/4808552/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Téva",Les Crimes Silencieux
 m6play://tevareplay/27724
+#EXTINF:-1 tvg-id="m6plus-27472" tvg-logo="https://images.6play.fr/v1/images/4743416/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Téva",En Quete Dovocytes
+m6play://tevareplay/27472
 #EXTINF:-1 tvg-id="m6plus-25961" tvg-logo="https://images.6play.fr/v1/images/4281366/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Téva",En Mode Badass
 m6play://tevareplay/25961
 #EXTINF:-1 tvg-id="m6plus-25069" tvg-logo="https://images.6play.fr/v1/images/4375928/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Téva",En Couple Pour Noel
@@ -1861,10 +1861,10 @@ m6play://tevareplay/12395
 m6play://tevareplay/15823
 #EXTINF:-1 tvg-id="m6plus-28649" tvg-logo="https://images.6play.fr/v1/images/5054496/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Téva",Suicide Force un Feminicide Invisible
 m6play://tevareplay/28649
-#EXTINF:-1 tvg-id="m6plus-28474" tvg-logo="https://images.6play.fr/v1/images/5013584/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Téva",Bonne A Tout Faire
-m6play://tevareplay/28474
 #EXTINF:-1 tvg-id="m6plus-28217" tvg-logo="https://images.6play.fr/v1/images/4950200/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Téva",Filles et Fils Daddicts
 m6play://tevareplay/28217
+#EXTINF:-1 tvg-id="m6plus-28474" tvg-logo="https://images.6play.fr/v1/images/5013584/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Téva",Bonne A Tout Faire
+m6play://tevareplay/28474
 #EXTINF:-1 tvg-id="m6plus-28542" tvg-logo="https://images.6play.fr/v1/images/5033127/raw" tvg-country="FR" tvg-type="series" group-title="Replay Téva",La Meute En Reseau le Debat
 m6play://tevareplay/28542
 #EXTINF:-1 tvg-id="m6plus-15399" tvg-logo="https://images.6play.fr/v1/images/3594925/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Téva",Hollywood Stories
@@ -1889,12 +1889,12 @@ m6play://tevareplay/24931
 m6play://tevareplay/27071
 #EXTINF:-1 tvg-id="m6plus-28041" tvg-logo="https://images.6play.fr/v1/images/4874985/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Téva",Briser le Silence Se Reconstruire Apres le Scouarnec
 m6play://tevareplay/28041
-#EXTINF:-1 tvg-id="m6plus-26316" tvg-logo="https://images.6play.fr/v1/images/4353574/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Téva",Grandes Ces Femmes Qui Depassent le Metre
-m6play://tevareplay/26316
 #EXTINF:-1 tvg-id="m6plus-27002" tvg-logo="https://images.6play.fr/v1/images/4588342/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Téva",Drague Moi Si Tu Peux
 m6play://tevareplay/27002
 #EXTINF:-1 tvg-id="m6plus-28650" tvg-logo="https://images.6play.fr/v1/images/5054487/raw" tvg-country="FR" tvg-type="series" group-title="Replay Téva",Suicide Force un Feminicide Invisible le Debat
 m6play://tevareplay/28650
+#EXTINF:-1 tvg-id="m6plus-26316" tvg-logo="https://images.6play.fr/v1/images/4353574/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Téva",Grandes Ces Femmes Qui Depassent le Metre
+m6play://tevareplay/26316
 #EXTINF:-1 tvg-id="m6plus-27468" tvg-logo="https://images.6play.fr/v1/images/4750095/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Téva",Mes Seins Ne Me Tueront Pas
 m6play://tevareplay/27468
 #EXTINF:-1 tvg-id="m6plus-28539" tvg-logo="https://images.6play.fr/v1/images/5028194/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Téva",La Meute En Reseau
@@ -1941,10 +1941,10 @@ m6play://tevareplay/23837
 m6play://tevareplay/23898
 #EXTINF:-1 tvg-id="m6plus-26799" tvg-logo="https://images.6play.fr/v1/images/4510579/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Téva",Christine Berrou Trop
 m6play://tevareplay/26799
-#EXTINF:-1 tvg-id="m6plus-26047" tvg-logo="https://images.6play.fr/v1/images/4436470/raw" tvg-country="FR" tvg-type="series" group-title="Replay Téva",Au Coeur du Crime
-m6play://tevareplay/26047
 #EXTINF:-1 tvg-id="m6plus-27152" tvg-logo="https://images.6play.fr/v1/images/4639582/raw" tvg-country="FR" tvg-type="series" group-title="Replay Téva",Rien A Lhorizon les Disparus du Vol 281
 m6play://tevareplay/27152
+#EXTINF:-1 tvg-id="m6plus-26047" tvg-logo="https://images.6play.fr/v1/images/4436470/raw" tvg-country="FR" tvg-type="series" group-title="Replay Téva",Au Coeur du Crime
+m6play://tevareplay/26047
 #EXTINF:-1 tvg-id="m6plus-27946" tvg-logo="https://images.6play.fr/v1/images/4847292/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Téva",Les Secrets du Finistere
 m6play://tevareplay/27946
 #EXTINF:-1 tvg-id="m6plus-27277" tvg-logo="https://images.6play.fr/v1/images/4683059/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Téva",Crime En Aveyron
@@ -1989,10 +1989,10 @@ m6play://tevareplay/27203
 m6play://tevareplay/26879
 #EXTINF:-1 tvg-id="m6plus-27644" tvg-logo="https://images.6play.fr/v1/images/4783370/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Téva",Linconnu de Broceliande
 m6play://tevareplay/27644
-#EXTINF:-1 tvg-id="m6plus-28063" tvg-logo="https://images.6play.fr/v1/images/4893907/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Téva",Endometriose le Combat Invisible
-m6play://tevareplay/28063
 #EXTINF:-1 tvg-id="m6plus-27497" tvg-logo="https://images.6play.fr/v1/images/4760615/raw" tvg-country="FR" tvg-type="series" group-title="Replay Téva",En Quete Dovocytes le Debat
 m6play://tevareplay/27497
+#EXTINF:-1 tvg-id="m6plus-28063" tvg-logo="https://images.6play.fr/v1/images/4893907/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Téva",Endometriose le Combat Invisible
+m6play://tevareplay/28063
 #EXTINF:-1 tvg-id="m6plus-26255" tvg-logo="https://images.6play.fr/v1/images/4334827/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Téva",Fausses Couches la Fin Dun Tabou
 m6play://tevareplay/26255
 #EXTINF:-1 tvg-id="m6plus-25531" tvg-logo="https://images.6play.fr/v1/images/4249537/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Téva",Des Enfants Non Merci
@@ -2179,16 +2179,16 @@ m6play://parispremierereplay/27427
 m6play://parispremierereplay/26863
 #EXTINF:-1 tvg-id="m6plus-22358" tvg-logo="https://images.6play.fr/v1/images/4516330/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Paris Loccupation Vecue Par les Allemands
 m6play://parispremierereplay/22358
-#EXTINF:-1 tvg-id="m6plus-27030" tvg-logo="https://images.6play.fr/v1/images/4607291/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Eric Dupond Moretti Seul Contre Tous
-m6play://parispremierereplay/27030
 #EXTINF:-1 tvg-id="m6plus-23068" tvg-logo="https://images.6play.fr/v1/images/4255065/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Tanguy Pastureau Nest Pas Celebre
 m6play://parispremierereplay/23068
+#EXTINF:-1 tvg-id="m6plus-27030" tvg-logo="https://images.6play.fr/v1/images/4607291/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Eric Dupond Moretti Seul Contre Tous
+m6play://parispremierereplay/27030
 #EXTINF:-1 tvg-id="m6plus-28093" tvg-logo="https://images.6play.fr/v1/images/4912296/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Tous Complotistes
 m6play://parispremierereplay/28093
-#EXTINF:-1 tvg-id="m6plus-26570" tvg-logo="https://images.6play.fr/v1/images/4419588/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Thais Que la Fete Continue
-m6play://parispremierereplay/26570
 #EXTINF:-1 tvg-id="m6plus-28592" tvg-logo="https://images.6play.fr/v1/images/5038613/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",La Reine Maillan
 m6play://parispremierereplay/28592
+#EXTINF:-1 tvg-id="m6plus-26570" tvg-logo="https://images.6play.fr/v1/images/4419588/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Thais Que la Fete Continue
+m6play://parispremierereplay/26570
 #EXTINF:-1 tvg-id="m6plus-28408" tvg-logo="https://images.6play.fr/v1/images/4994412/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Jean Yanne les Plus Grands Sketchs
 m6play://parispremierereplay/28408
 #EXTINF:-1 tvg-id="m6plus-27882" tvg-logo="https://images.6play.fr/v1/images/4836352/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Tout Bascule
@@ -2285,20 +2285,20 @@ m6play://parispremierereplay/27127
 m6play://parispremierereplay/11527
 #EXTINF:-1 tvg-id="m6plus-28105" tvg-logo="https://images.6play.fr/v1/images/4914911/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Meurtres En Cotentin
 m6play://parispremierereplay/28105
-#EXTINF:-1 tvg-id="m6plus-27480" tvg-logo="https://images.6play.fr/v1/images/4750761/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Meurtres A Belle Ile
-m6play://parispremierereplay/27480
 #EXTINF:-1 tvg-id="m6plus-27496" tvg-logo="https://images.6play.fr/v1/images/4757321/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Meurtres A Grasse
 m6play://parispremierereplay/27496
+#EXTINF:-1 tvg-id="m6plus-27480" tvg-logo="https://images.6play.fr/v1/images/4750761/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Meurtres A Belle Ile
+m6play://parispremierereplay/27480
 #EXTINF:-1 tvg-id="m6plus-27522" tvg-logo="https://images.6play.fr/v1/images/4760793/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Meurtres A la Pointe du Raz
 m6play://parispremierereplay/27522
 #EXTINF:-1 tvg-id="m6plus-27688" tvg-logo="https://images.6play.fr/v1/images/4789569/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Meurtres A Amiens
 m6play://parispremierereplay/27688
 #EXTINF:-1 tvg-id="m6plus-27906" tvg-logo="https://images.6play.fr/v1/images/4842427/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Meurtres A Colmar
 m6play://parispremierereplay/27906
-#EXTINF:-1 tvg-id="m6plus-26267" tvg-logo="https://images.6play.fr/v1/images/4339026/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Meurtres A Collioure
-m6play://parispremierereplay/26267
 #EXTINF:-1 tvg-id="m6plus-27104" tvg-logo="https://images.6play.fr/v1/images/4624363/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Meurtres En Martinique
 m6play://parispremierereplay/27104
+#EXTINF:-1 tvg-id="m6plus-26267" tvg-logo="https://images.6play.fr/v1/images/4339026/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Meurtres A Collioure
+m6play://parispremierereplay/26267
 #EXTINF:-1 tvg-id="m6plus-27809" tvg-logo="https://images.6play.fr/v1/images/4805599/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Laffaire Florence Nightingale
 m6play://parispremierereplay/27809
 #EXTINF:-1 tvg-id="m6plus-10525" tvg-logo="https://images.6play.fr/v1/images/3468965/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Vengeance
@@ -2309,24 +2309,24 @@ m6play://parispremierereplay/7672
 m6play://parispremierereplay/995
 #EXTINF:-1 tvg-id="m6plus-25364" tvg-logo="https://images.6play.fr/v1/images/4429803/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Elodie Poux Se Marie
 m6play://parispremierereplay/25364
+#EXTINF:-1 tvg-id="m6plus-26413" tvg-logo="https://images.6play.fr/v1/images/4365549/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Baffie le Sniper de la Republique
+m6play://parispremierereplay/26413
 #EXTINF:-1 tvg-id="m6plus-27948" tvg-logo="https://images.6play.fr/v1/images/4845478/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Arnaud Demanche Faut Quon Parle
 m6play://parispremierereplay/27948
 #EXTINF:-1 tvg-id="m6plus-28419" tvg-logo="https://images.6play.fr/v1/images/4994421/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Jacques Martin les Plus Grands Sketchs
 m6play://parispremierereplay/28419
-#EXTINF:-1 tvg-id="m6plus-26413" tvg-logo="https://images.6play.fr/v1/images/4365549/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Baffie le Sniper de la Republique
-m6play://parispremierereplay/26413
 #EXTINF:-1 tvg-id="m6plus-24937" tvg-logo="https://images.6play.fr/v1/images/4113575/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Daniel Prevost Bande de Ringards
 m6play://parispremierereplay/24937
 #EXTINF:-1 tvg-id="m6plus-26330" tvg-logo="https://images.6play.fr/v1/images/4355760/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Un Culot Monstre
 m6play://parispremierereplay/26330
-#EXTINF:-1 tvg-id="m6plus-28293" tvg-logo="https://images.6play.fr/v1/images/4961143/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Raymond Devos Il Etait une Foi la Mienne
-m6play://parispremierereplay/28293
 #EXTINF:-1 tvg-id="m6plus-27441" tvg-logo="https://images.6play.fr/v1/images/4741616/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Cest Pour Rire Coluche A Lelysee Montmartre
 m6play://parispremierereplay/27441
-#EXTINF:-1 tvg-id="m6plus-17251" tvg-logo="https://images.6play.fr/v1/images/3686024/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Guy Bedos les Meilleurs Sketchs
-m6play://parispremierereplay/17251
+#EXTINF:-1 tvg-id="m6plus-28293" tvg-logo="https://images.6play.fr/v1/images/4961143/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Raymond Devos Il Etait une Foi la Mienne
+m6play://parispremierereplay/28293
 #EXTINF:-1 tvg-id="m6plus-23423" tvg-logo="https://images.6play.fr/v1/images/3932483/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Stephane Guillon Sur Scene A la Cigale
 m6play://parispremierereplay/23423
+#EXTINF:-1 tvg-id="m6plus-17251" tvg-logo="https://images.6play.fr/v1/images/3686024/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Guy Bedos les Meilleurs Sketchs
+m6play://parispremierereplay/17251
 #EXTINF:-1 tvg-id="m6plus-5960" tvg-logo="https://images.6play.fr/v1/images/4254869/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Raymond Devos A L Olympia
 m6play://parispremierereplay/5960
 #EXTINF:-1 tvg-id="m6plus-20071" tvg-logo="https://images.6play.fr/v1/images/3420418/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",A Bout Portant Coluche
@@ -2403,10 +2403,10 @@ m6play://parispremierereplay/26509
 m6play://parispremierereplay/27526
 #EXTINF:-1 tvg-id="m6plus-26089" tvg-logo="https://images.6play.fr/v1/images/4301353/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Tom Hanks Lhomme le Plus Aime Dhollywood
 m6play://parispremierereplay/26089
-#EXTINF:-1 tvg-id="m6plus-12833" tvg-logo="https://images.6play.fr/v1/images/2053291/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Clint Eastwood la Derniere des Legendes
-m6play://parispremierereplay/12833
 #EXTINF:-1 tvg-id="m6plus-18867" tvg-logo="https://images.6play.fr/v1/images/3261521/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Patrick Swayze un Heros Au C Ur Tendre
 m6play://parispremierereplay/18867
+#EXTINF:-1 tvg-id="m6plus-12833" tvg-logo="https://images.6play.fr/v1/images/2053291/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Clint Eastwood la Derniere des Legendes
+m6play://parispremierereplay/12833
 #EXTINF:-1 tvg-id="m6plus-27406" tvg-logo="https://images.6play.fr/v1/images/4720027/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Meurtres A la Ciotat
 m6play://parispremierereplay/27406
 #EXTINF:-1 tvg-id="m6plus-28128" tvg-logo="https://images.6play.fr/v1/images/4923163/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Meurtres A Pont Leveque
@@ -2429,10 +2429,10 @@ m6play://parispremierereplay/18187
 m6play://parispremierereplay/20070
 #EXTINF:-1 tvg-id="m6plus-27418" tvg-logo="https://images.6play.fr/v1/images/4727722/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Muzzle
 m6play://parispremierereplay/27418
-#EXTINF:-1 tvg-id="m6plus-24528" tvg-logo="https://images.6play.fr/v1/images/4250259/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Maneater Requin Tueur
-m6play://parispremierereplay/24528
 #EXTINF:-1 tvg-id="m6plus-27460" tvg-logo="https://images.6play.fr/v1/images/4749795/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Je Mappelle Regine et Je Vous Emmerde
 m6play://parispremierereplay/27460
+#EXTINF:-1 tvg-id="m6plus-24528" tvg-logo="https://images.6play.fr/v1/images/4250259/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Maneater Requin Tueur
+m6play://parispremierereplay/24528
 #EXTINF:-1 tvg-id="m6plus-27590" tvg-logo="https://images.6play.fr/v1/images/4774393/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Meurtres A Pont Aven
 m6play://parispremierereplay/27590
 #EXTINF:-1 tvg-id="m6plus-25286" tvg-logo="https://images.6play.fr/v1/images/4254024/raw" tvg-country="FR" tvg-type="movie" group-title="Replay Paris Première",Sellig A Lolympia Episode 6
@@ -3345,10 +3345,10 @@ m6play://m6replay/1374
 m6play://m6replay/26578
 #EXTINF:-1 tvg-id="m6plus-28680" tvg-logo="https://images.6play.fr/v1/images/5057185/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Letoile du Jour
 m6play://m6replay/28680
-#EXTINF:-1 tvg-id="m6plus-27823" tvg-logo="https://images.6play.fr/v1/images/4831840/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Stargate Sg 1
-m6play://m6replay/27823
 #EXTINF:-1 tvg-id="m6plus-26853" tvg-logo="https://images.6play.fr/v1/images/4531204/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Le Fleau
 m6play://m6replay/26853
+#EXTINF:-1 tvg-id="m6plus-27823" tvg-logo="https://images.6play.fr/v1/images/4831840/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Stargate Sg 1
+m6play://m6replay/27823
 #EXTINF:-1 tvg-id="m6plus-28305" tvg-logo="https://images.6play.fr/v1/images/4958765/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Smallville
 m6play://m6replay/28305
 #EXTINF:-1 tvg-id="m6plus-27864" tvg-logo="https://images.6play.fr/v1/images/4818943/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Bitten
@@ -3361,10 +3361,10 @@ m6play://m6replay/27598
 m6play://m6replay/28452
 #EXTINF:-1 tvg-id="m6plus-20491" tvg-logo="https://images.6play.fr/v1/images/3503146/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Guerre And Paix
 m6play://m6replay/20491
-#EXTINF:-1 tvg-id="m6plus-28519" tvg-logo="https://images.6play.fr/v1/images/5040543/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Lost les Disparus
-m6play://m6replay/28519
 #EXTINF:-1 tvg-id="m6plus-27694" tvg-logo="https://images.6play.fr/v1/images/4785839/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Im Quitting Heroing
 m6play://m6replay/27694
+#EXTINF:-1 tvg-id="m6plus-28519" tvg-logo="https://images.6play.fr/v1/images/5040543/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Lost les Disparus
+m6play://m6replay/28519
 #EXTINF:-1 tvg-id="m6plus-23044" tvg-logo="https://images.6play.fr/v1/images/4373874/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Coroner
 m6play://w9replay/23044
 #EXTINF:-1 tvg-id="m6plus-28136" tvg-logo="https://images.6play.fr/v1/images/4921227/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Orgueil et Quiproquos
@@ -3375,20 +3375,20 @@ m6play://m6replay/28472
 m6play://m6replay/27995
 #EXTINF:-1 tvg-id="m6plus-21002" tvg-logo="https://images.6play.fr/v1/images/3584606/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",La Foire Aux Vanites
 m6play://m6replay/21002
-#EXTINF:-1 tvg-id="m6plus-28622" tvg-logo="https://images.6play.fr/v1/images/5043044/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Montecristo
-m6play://m6replay/28622
 #EXTINF:-1 tvg-id="m6plus-28504" tvg-logo="https://images.6play.fr/v1/images/5015146/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Les Filles de Madame Garcia
 m6play://m6replay/28504
 #EXTINF:-1 tvg-id="m6plus-28586" tvg-logo="https://images.6play.fr/v1/images/5035631/raw" tvg-country="FR" tvg-type="movie" group-title="Thématique M6+ - Séries",Imperium
 m6play://m6replay/28586
+#EXTINF:-1 tvg-id="m6plus-28622" tvg-logo="https://images.6play.fr/v1/images/5043044/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Montecristo
+m6play://m6replay/28622
 #EXTINF:-1 tvg-id="m6plus-28475" tvg-logo="https://images.6play.fr/v1/images/5000196/raw" tvg-country="FR" tvg-type="movie" group-title="Thématique M6+ - Séries",Au Suivant
 m6play://m6replay/28475
 #EXTINF:-1 tvg-id="m6plus-28487" tvg-logo="https://images.6play.fr/v1/images/5000882/raw" tvg-country="FR" tvg-type="movie" group-title="Thématique M6+ - Séries",Halal Police Detat
 m6play://m6replay/28487
-#EXTINF:-1 tvg-id="m6plus-27207" tvg-logo="https://images.6play.fr/v1/images/4656845/raw" tvg-country="FR" tvg-type="movie" group-title="Thématique M6+ - Séries",Sea Love And Sun 1
-m6play://m6replay/27207
 #EXTINF:-1 tvg-id="m6plus-27888" tvg-logo="https://images.6play.fr/v1/images/4825949/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Manhunt Unabomber
 m6play://m6replay/27888
+#EXTINF:-1 tvg-id="m6plus-27207" tvg-logo="https://images.6play.fr/v1/images/4656845/raw" tvg-country="FR" tvg-type="movie" group-title="Thématique M6+ - Séries",Sea Love And Sun 1
+m6play://m6replay/27207
 #EXTINF:-1 tvg-id="m6plus-28599" tvg-logo="https://images.6play.fr/v1/images/5042753/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Consuelo
 m6play://m6replay/28599
 #EXTINF:-1 tvg-id="m6plus-22586" tvg-logo="https://images.6play.fr/v1/images/4327283/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Bienvenue Au Paradis
@@ -3403,20 +3403,20 @@ m6play://m6replay/28562
 m6play://m6replay/28585
 #EXTINF:-1 tvg-id="m6plus-28549" tvg-logo="https://images.6play.fr/v1/images/5031010/raw" tvg-country="FR" tvg-type="movie" group-title="Thématique M6+ - Séries",Thor God Of Thunder
 m6play://w9replay/28549
-#EXTINF:-1 tvg-id="m6plus-28600" tvg-logo="https://images.6play.fr/v1/images/5040263/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Notre Maison
-m6play://m6replay/28600
 #EXTINF:-1 tvg-id="m6plus-28616" tvg-logo="https://images.6play.fr/v1/images/5040581/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Le Suspect
 m6play://m6replay/28616
+#EXTINF:-1 tvg-id="m6plus-28600" tvg-logo="https://images.6play.fr/v1/images/5040263/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Notre Maison
+m6play://m6replay/28600
 #EXTINF:-1 tvg-id="m6plus-28557" tvg-logo="https://images.6play.fr/v1/images/5031761/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Les 100
 m6play://m6replay/28557
 #EXTINF:-1 tvg-id="m6plus-28548" tvg-logo="https://images.6play.fr/v1/images/5032251/raw" tvg-country="FR" tvg-type="movie" group-title="Thématique M6+ - Séries",Lattaque des Requins Tueurs
 m6play://w9replay/28548
 #EXTINF:-1 tvg-id="m6plus-28545" tvg-logo="https://images.6play.fr/v1/images/5028353/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Pretty Little Liars
 m6play://m6replay/28545
-#EXTINF:-1 tvg-id="m6plus-28457" tvg-logo="https://images.6play.fr/v1/images/4998306/raw" tvg-country="FR" tvg-type="movie" group-title="Thématique M6+ - Séries",Manhattan Nocturne
-m6play://w9replay/28457
 #EXTINF:-1 tvg-id="m6plus-28431" tvg-logo="https://images.6play.fr/v1/images/4995432/raw" tvg-country="FR" tvg-type="movie" group-title="Thématique M6+ - Séries",P 51 Dragon Fighter
 m6play://w9replay/28431
+#EXTINF:-1 tvg-id="m6plus-28457" tvg-logo="https://images.6play.fr/v1/images/4998306/raw" tvg-country="FR" tvg-type="movie" group-title="Thématique M6+ - Séries",Manhattan Nocturne
+m6play://w9replay/28457
 #EXTINF:-1 tvg-id="m6plus-28512" tvg-logo="https://images.6play.fr/v1/images/5017715/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Elas Por Elas
 m6play://m6replay/28512
 #EXTINF:-1 tvg-id="m6plus-28552" tvg-logo="https://images.6play.fr/v1/images/5031844/raw" tvg-country="FR" tvg-type="movie" group-title="Thématique M6+ - Séries",Ape Vs Mecha Ape
@@ -3439,10 +3439,10 @@ m6play://m6replay/28395
 m6play://m6replay/26437
 #EXTINF:-1 tvg-id="m6plus-27538" tvg-logo="https://images.6play.fr/v1/images/4760753/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Assassination Classroom
 m6play://m6replay/27538
-#EXTINF:-1 tvg-id="m6plus-27622" tvg-logo="https://images.6play.fr/v1/images/4774070/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Gto
-m6play://m6replay/27622
 #EXTINF:-1 tvg-id="m6plus-28143" tvg-logo="https://images.6play.fr/v1/images/4923209/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Rig 45
 m6play://m6replay/28143
+#EXTINF:-1 tvg-id="m6plus-27622" tvg-logo="https://images.6play.fr/v1/images/4774070/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Gto
+m6play://m6replay/27622
 #EXTINF:-1 tvg-id="m6plus-27625" tvg-logo="https://images.6play.fr/v1/images/4774372/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Spy Classroom
 m6play://m6replay/27625
 #EXTINF:-1 tvg-id="m6plus-27934" tvg-logo="https://images.6play.fr/v1/images/4837639/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",The Missing
@@ -3483,10 +3483,10 @@ m6play://m6replay/27629
 m6play://w9replay/28402
 #EXTINF:-1 tvg-id="m6plus-28317" tvg-logo="https://images.6play.fr/v1/images/4962924/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",24 Heures Chrono
 m6play://m6replay/28317
-#EXTINF:-1 tvg-id="m6plus-28356" tvg-logo="https://images.6play.fr/v1/images/4976832/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Minority Report
-m6play://m6replay/28356
 #EXTINF:-1 tvg-id="m6plus-28039" tvg-logo="https://images.6play.fr/v1/images/4862005/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Luther
 m6play://m6replay/28039
+#EXTINF:-1 tvg-id="m6plus-28356" tvg-logo="https://images.6play.fr/v1/images/4976832/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Minority Report
+m6play://m6replay/28356
 #EXTINF:-1 tvg-id="m6plus-27657" tvg-logo="https://images.6play.fr/v1/images/4781210/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",Cacau
 m6play://m6replay/27657
 #EXTINF:-1 tvg-id="m6plus-28446" tvg-logo="https://images.6play.fr/v1/images/4997358/raw" tvg-country="FR" tvg-type="series" group-title="Thématique M6+ - Séries",A Very British Scandal
@@ -4803,16 +4803,16 @@ m6play://gulli/21376
 m6play://gulli/21383
 #EXTINF:-1 tvg-id="m6plus-21382" tvg-logo="https://images.6play.fr/v1/images/3632250/raw" tvg-country="FR" tvg-type="movie" group-title="Thématique M6+ - Jeunesse",Pokemon le Film Genesect et Leveil de la Lege
 m6play://gulli/21382
-#EXTINF:-1 tvg-id="m6plus-21374" tvg-logo="https://images.6play.fr/v1/images/3631753/raw" tvg-country="FR" tvg-type="movie" group-title="Thématique M6+ - Jeunesse",Pokemon le Film Lucario et le Mystere de Mew
-m6play://gulli/21374
 #EXTINF:-1 tvg-id="m6plus-21373" tvg-logo="https://images.6play.fr/v1/images/3631804/raw" tvg-country="FR" tvg-type="movie" group-title="Thématique M6+ - Jeunesse",Pokemon 3 le Sort des Zarbi
 m6play://gulli/21373
+#EXTINF:-1 tvg-id="m6plus-21374" tvg-logo="https://images.6play.fr/v1/images/3631753/raw" tvg-country="FR" tvg-type="movie" group-title="Thématique M6+ - Jeunesse",Pokemon le Film Lucario et le Mystere de Mew
+m6play://gulli/21374
 #EXTINF:-1 tvg-id="m6plus-21379" tvg-logo="https://images.6play.fr/v1/images/3632390/raw" tvg-country="FR" tvg-type="movie" group-title="Thématique M6+ - Jeunesse",Pokemon 13 le Film Zoroark le Maitre des Illu
 m6play://gulli/21379
-#EXTINF:-1 tvg-id="m6plus-21372" tvg-logo="https://images.6play.fr/v1/images/4046368/raw" tvg-country="FR" tvg-type="movie" group-title="Thématique M6+ - Jeunesse",Pokemon 2 le Pouvoir Est En Toi
-m6play://gulli/21372
 #EXTINF:-1 tvg-id="m6plus-21377" tvg-logo="https://images.6play.fr/v1/images/3631813/raw" tvg-country="FR" tvg-type="movie" group-title="Thématique M6+ - Jeunesse",Pokemon Giratina et le Gardien du Ciel
 m6play://gulli/21377
+#EXTINF:-1 tvg-id="m6plus-21372" tvg-logo="https://images.6play.fr/v1/images/4046368/raw" tvg-country="FR" tvg-type="movie" group-title="Thématique M6+ - Jeunesse",Pokemon 2 le Pouvoir Est En Toi
+m6play://gulli/21372
 #EXTINF:-1 tvg-id="m6plus-24169" tvg-logo="https://images.6play.fr/v1/images/4021149/raw" tvg-country="FR" tvg-type="movie" group-title="Thématique M6+ - Jeunesse",Milo
 m6play://gulli/24169
 #EXTINF:-1 tvg-id="m6plus-21375" tvg-logo="https://images.6play.fr/v1/images/3631784/raw" tvg-country="FR" tvg-type="movie" group-title="Thématique M6+ - Jeunesse",Pokemon Ranger et le Temple des Mers
