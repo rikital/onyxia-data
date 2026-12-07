@@ -19105,6 +19105,8 @@ m6play://m6replay/9651
 m6play://m6replay/10015
 #EXTINF:-1 tvg-id="francetv-9ed49bed-de19-45ce-bedd-19e021e55cf0" tvg-logo="https://medias.france.tv/DUr1Nwjw0Eqx-PVQ3U_AQJgQL-M/400x0/filters:quality(85)/7/c/f/5a7d7e7bbba54744bc8574810c9f3fc7.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",En fanfare
 francetv://9ed49bed-de19-45ce-bedd-19e021e55cf0
+#EXTINF:-1 tvg-id="francetv-prog-france-2_noir-comme-neige" tvg-logo="https://medias.france.tv/t8fnFG-GysTsmEGOUV8XKKWjmTc/400x0/filters:quality(85)/f/s/t/php5oatsf.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Noir comme neige
+francetv://program/france-2_noir-comme-neige
 #EXTINF:-1 tvg-id="francetv-prog-france-2_astrid-et-raphaelle" tvg-logo="https://medias.france.tv/mwh6heJQbq4Z0zb9IwH_vnNWShM/400x0/filters:quality(85)/5/6/b/php9jrb65.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Astrid et Raphaëlle
 francetv://program/france-2_astrid-et-raphaelle
 #EXTINF:-1 tvg-id="francetv-prog-france-2_un-dimanche-a-la-campagne" tvg-logo="https://medias.france.tv/a2gq4uyuoglx8J6OhQ046vq34sY/400x533/filters:quality(85)/2/1/5/b02b6cd32fa04fdab9a9f18db5650512.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Un dimanche à la campagne
@@ -19123,8 +19125,6 @@ francetv://cf141e72-8593-4da2-b89a-27c9ca7cfcf3
 francetv://d86f750b-b96e-4a42-b889-07a4caa8fd28
 #EXTINF:-1 tvg-id="francetv-da2d7fba-ed3a-4414-8f70-fd78eae48779" tvg-logo="https://medias.france.tv/-eY6NukLHQxFkJnvENkRyFD2eDg/400x0/filters:quality(85)/8/a/2/8feb2b20c35a4f48bb0f8b907cfe62a8.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Tous différents !
 francetv://da2d7fba-ed3a-4414-8f70-fd78eae48779
-#EXTINF:-1 tvg-id="francetv-prog-france-2_noir-comme-neige" tvg-logo="https://medias.france.tv/t8fnFG-GysTsmEGOUV8XKKWjmTc/400x0/filters:quality(85)/f/s/t/php5oatsf.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Noir comme neige
-francetv://program/france-2_noir-comme-neige
 #EXTINF:-1 tvg-id="francetv-b4f0ceeb-c59c-4c77-9699-eb8da7b40b32" tvg-logo="https://medias.france.tv/1uPAhZET_Zqtcw_3_X2XKRCjxuc/400x0/filters:quality(85)/m/q/p/phpxggpqm.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Les rencontres du Papotin — Jamel Debbouze
 francetv://b4f0ceeb-c59c-4c77-9699-eb8da7b40b32
 #EXTINF:-1 tvg-id="francetv-d705c429-c1bc-4945-9c25-f93e5ee4a4a9" tvg-logo="https://medias.france.tv/n9Kg1KLkUJgtKUxjNPcmdLAORtU/400x0/filters:quality(85)/v/m/a/php2rsamv.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Le plus beau pays du monde opus 4 — Le plus beau pays du monde, Opus 4
@@ -19711,6 +19711,8 @@ francetv://program/spectacles-et-culture_musique-hip-hop-et-rap_yardland-festiva
 francetv://program/spectacles-et-culture_jazz-a-vienne
 #EXTINF:-1 tvg-id="francetv-prog-spectacles-et-culture_musique-hip-hop-et-rap_golden-coast-festival" tvg-logo="https://medias.france.tv/BVoLGIPZImlbwb4PpeajseBJCtg/400x0/filters:quality(85)/2/7/x/phpkmqx72.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 4",Golden Coast Festival
 francetv://program/spectacles-et-culture_musique-hip-hop-et-rap_golden-coast-festival
+#EXTINF:-1 tvg-id="francetv-2f90e4bb-bcf4-4ac7-843d-bfa10661ade1" tvg-logo="https://medias.france.tv/nd2aiZPFGl59R7iyVM-ycI3zL8U/400x0/filters:quality(85)/e/c/f/fc880885487d49c5bf66c04db6cb1fce.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 5",Thalassa, aventures extrêmes — Ecosse, les îles sauvages
+francetv://2f90e4bb-bcf4-4ac7-843d-bfa10661ade1
 #EXTINF:-1 tvg-id="francetv-e936c8bd-70e4-4fb9-9725-033d8cabae64" tvg-logo="https://medias.france.tv/kvfWmoSw2oyql8y8tbvCrwduio8/400x0/filters:quality(85)/0/5/d/261eef23dc3745618c711c9511cdfd50.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 5",En tension au Japon avec HugoDécrypte
 francetv://e936c8bd-70e4-4fb9-9725-033d8cabae64
 #EXTINF:-1 tvg-id="francetv-prog-france-5_face-a-l-histoire-le-fantome-de-philippe-petain" tvg-logo="https://medias.france.tv/4gN2YKZY4LyBoTHNhyr6QsAMYtQ/400x0/filters:quality(85)/3/d/f/918d6e55d593496ab76ca1ac46aa8fd3.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 5",Face à l'histoire : Le fantôme de Philippe Pétain
@@ -20533,26 +20535,26 @@ francetv://program/france-3_voyages-delices
 francetv://program/france-3_les-temoins-d-outre-mer
 #EXTINF:-1 tvg-id="francetv-prog-france-o_passion-outre-mer" tvg-logo="https://medias.france.tv/6V-Bb7cAb1buH1rC4gqi0TghgVA/400x0/filters:quality(85)/k/b/b/phpou0bbk.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France Ô",Passion Outremer
 francetv://program/france-o_passion-outre-mer
+#EXTINF:-1 tvg-id="francetv-prog-france-3_tom-et-lola" tvg-logo="https://medias.france.tv/Rpa0p_14G4ONTmnms18w_rxZw2Q/400x533/filters:quality(85)/e/c/w/phptl2wce.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Tom et Lola
+francetv://program/france-3_tom-et-lola
 #EXTINF:-1 tvg-id="francetv-prog-series-et-fictions_saint-pierre" tvg-logo="https://medias.france.tv/WZcXp2xtUMdrPuJiQBJZMsWAW70/400x0/filters:quality(85)/g/c/u/php9vhucg.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Saint-Pierre
 francetv://program/series-et-fictions_saint-pierre
 #EXTINF:-1 tvg-id="francetv-abd9816f-9669-4aec-9c84-63f8159ba70d" tvg-logo="https://medias.france.tv/Klz-oNWEgAGpkIasUF-prH8G-Dc/400x0/filters:quality(85)/d/4/5/32874eb9c10e4958be2a9b09ad06d54d.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Brigade du fleuve — Sacrifices
 francetv://abd9816f-9669-4aec-9c84-63f8159ba70d
-#EXTINF:-1 tvg-id="francetv-prog-france-3_tom-et-lola" tvg-logo="https://medias.france.tv/Rpa0p_14G4ONTmnms18w_rxZw2Q/400x533/filters:quality(85)/e/c/w/phptl2wce.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Tom et Lola
-francetv://program/france-3_tom-et-lola
 #EXTINF:-1 tvg-id="francetv-prog-france-2_noir-comme-neige" tvg-logo="https://medias.france.tv/t8fnFG-GysTsmEGOUV8XKKWjmTc/400x0/filters:quality(85)/f/s/t/php5oatsf.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Noir comme neige
 francetv://program/france-2_noir-comme-neige
-#EXTINF:-1 tvg-id="francetv-prog-france-2_astrid-et-raphaelle" tvg-logo="https://medias.france.tv/mwh6heJQbq4Z0zb9IwH_vnNWShM/400x0/filters:quality(85)/5/6/b/php9jrb65.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Astrid et Raphaëlle
-francetv://program/france-2_astrid-et-raphaelle
 #EXTINF:-1 tvg-id="francetv-prog-slash_fake-it" tvg-logo="https://medias.france.tv/wg87yeKRPTSfQwLu3-ccI_WksOQ/1600x1200/filters:quality(85)/4/c/e/c78368b4ca134f51a7a351c0d0d37ec4.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Fake It Mythos de Noël
 francetv://program/slash_fake-it
+#EXTINF:-1 tvg-id="francetv-prog-france-2_le-rouge-et-le-noir" tvg-logo="https://medias.france.tv/mq3LupNbIZ2VyThtuaEa8mLftus/400x533/filters:quality(85)/h/y/x/phprjcxyh.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Le Rouge et le Noir
+francetv://program/france-2_le-rouge-et-le-noir
 #EXTINF:-1 tvg-id="francetv-prog-arte_westend-girl" tvg-logo="https://medias.france.tv/ln73PWvaMD4jtQG19ZcCifR7go8/400x0/filters:quality(85)/3/1/0/7df108c40fe54f8f83443a7732dea013.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Westend Girl
 francetv://program/arte_westend-girl
-#EXTINF:-1 tvg-id="francetv-prog-la1ere_oro" tvg-logo="https://medias.france.tv/Xw78McF3jB6Lhhm-_fXoXxrmjko/1600x1200/filters:quality(85)/r/p/z/phpi2wzpr.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",'Oro
-francetv://program/la1ere_oro
+#EXTINF:-1 tvg-id="francetv-prog-france-2_astrid-et-raphaelle" tvg-logo="https://medias.france.tv/mwh6heJQbq4Z0zb9IwH_vnNWShM/400x0/filters:quality(85)/5/6/b/php9jrb65.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Astrid et Raphaëlle
+francetv://program/france-2_astrid-et-raphaelle
 #EXTINF:-1 tvg-id="francetv-37dae58a-5c9c-46f7-9523-fcfe6a11257e" tvg-logo="https://medias.france.tv/K9_B9fjPUHAe0U1GKu2R5BwH8lk/400x0/filters:quality(85)/0/e/5/4c2bbf66bdca44f8b865cb3489ce75e0.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Capitaine Marleau à Saint-Tropez
 francetv://37dae58a-5c9c-46f7-9523-fcfe6a11257e
-#EXTINF:-1 tvg-id="francetv-prog-france-3_tandem" tvg-logo="https://medias.france.tv/nrRKFLkhEJYoDekokDkGFOL0JFM/400x533/filters:quality(85)/d/i/q/phpctoqid.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",Tandem
-francetv://program/france-3_tandem
+#EXTINF:-1 tvg-id="francetv-prog-la1ere_oro" tvg-logo="https://medias.france.tv/Xw78McF3jB6Lhhm-_fXoXxrmjko/1600x1200/filters:quality(85)/r/p/z/phpi2wzpr.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Notre sélection",'Oro
+francetv://program/la1ere_oro
 #EXTINF:-1 tvg-id="francetv-prog-france-3_un-si-grand-soleil" tvg-logo="https://medias.france.tv/27N4_cBk6G_uY6Iez0bmOWi7TJc/400x0/filters:quality(85)/f/f/c/91776b5b284146b59965c9234ff5bcff.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Une si longue avance",Un si grand soleil
 francetv://program/france-3_un-si-grand-soleil
 #EXTINF:-1 tvg-id="francetv-e98b03cc-f4bc-4ca4-80dc-eb1b422707e7" tvg-logo="https://medias.france.tv/FKzMeOa6T5j8xtBMSH2nb8r5s-8/400x0/filters:quality(85)/7/e/b/4c96cdfeaf214bc0b18560cb27b22be7.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Une si longue avance",Un si grand soleil — Épisode du vendredi 4 décembre 2026
@@ -23167,15 +23169,13 @@ francetv://08ef8e40-d1f4-4fc8-b6c6-a9ce242b4476
 francetv://536671d0-0213-4808-9242-e4b36e2aa392
 #EXTINF:-1 tvg-id="francetv-prog-societe_leon-xiv-le-pape-en-france" tvg-logo="https://medias.france.tv/WFfRRgL2Ar7ShvRAQN6bRuzrspc/400x0/filters:quality(85)/e/f/y/phplgdyfe.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Info - Grands formats",Léon XIV, le pape en France
 francetv://program/societe_leon-xiv-le-pape-en-france
-#EXTINF:-1 tvg-id="francetv-2f8dc53f-0776-4696-a77b-ba1db7eece31" tvg-logo="https://medias.france.tv/5b-Srg4z173uUL5-j89Wv1xuWsY/400x0/filters:quality(85)/1/4/b/0541d0e93fd743bd8967c8f3bc09ab41.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Arts et spectacles - Notre sélection",La Haine : jusqu'ici rien n'a changé
-francetv://2f8dc53f-0776-4696-a77b-ba1db7eece31
-#EXTINF:-1 tvg-id="francetv-b2cea5f6-1bd2-434c-bc98-908ac609c813" tvg-logo="https://medias.france.tv/w2lFDT5_H8AzqlnvIQ3qIZkQL30/1600x1200/filters:quality(85)/2/e/9/3beb201e4e9849b3a253a9d3db8b49e2.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Arts et spectacles - Notre sélection",Borderline
+#EXTINF:-1 tvg-id="francetv-b2cea5f6-1bd2-434c-bc98-908ac609c813" tvg-logo="https://medias.france.tv/WuVf0u-w7Z32Zk-iL8BUvs1G29o/400x0/filters:quality(85)/1/d/0/fffed4b0aaab4043b3c8c075f3fc80d1.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Arts et spectacles - Notre sélection",Borderline
 francetv://b2cea5f6-1bd2-434c-bc98-908ac609c813
-#EXTINF:-1 tvg-id="francetv-ba523bc8-2806-4e8c-941c-61b41a40dd4e" tvg-logo="https://medias.france.tv/YTzs572B8IkxVOBeitsFAND4930/400x533/filters:quality(85)/5/e/2/4a8e2e6f45a848af80254ccc627952e5.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Arts et spectacles - Notre sélection",Je me souviendrai... de presque tout
+#EXTINF:-1 tvg-id="francetv-ba523bc8-2806-4e8c-941c-61b41a40dd4e" tvg-logo="https://medias.france.tv/ZHCqLUojDhTm6aikFVx5skOBtmE/400x0/filters:quality(85)/6/2/a/d136b67d03a54b3eb364cae5bb0bca26.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Arts et spectacles - Notre sélection",Je me souviendrai... de presque tout
 francetv://ba523bc8-2806-4e8c-941c-61b41a40dd4e
-#EXTINF:-1 tvg-id="francetv-1d2115f3-cb13-4982-be13-18f6d5d63654" tvg-logo="https://medias.france.tv/NoSEvIBEN1bZi1SlmGQ2Q6fUZrs/1600x1200/filters:quality(85)/3/2/1/898271ee574a43df86e4cb62a2c60123.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Arts et spectacles - Notre sélection",Alain Souchon accompagné par Ours & Pierre Souchon
+#EXTINF:-1 tvg-id="francetv-1d2115f3-cb13-4982-be13-18f6d5d63654" tvg-logo="https://medias.france.tv/wzlm83ZMzX2Oc2zIrcVbdlnuwmQ/400x0/filters:quality(85)/4/0/2/151f8c31c087439a90413ff42600a204.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Arts et spectacles - Notre sélection",Alain Souchon accompagné par Ours & Pierre Souchon
 francetv://1d2115f3-cb13-4982-be13-18f6d5d63654
-#EXTINF:-1 tvg-id="francetv-a2ac9260-7ccf-4105-97cf-27e01b99419f" tvg-logo="https://medias.france.tv/g-T8tohu6Q3vqvGqfKSvVBdaWmM/400x533/filters:quality(85)/5/b/1/ffb6cf5b667245b4abf3bdd000e791b5.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Arts et spectacles - Notre sélection",Baloise Session 2026
+#EXTINF:-1 tvg-id="francetv-a2ac9260-7ccf-4105-97cf-27e01b99419f" tvg-logo="https://medias.france.tv/5ajWvZgaQHkg16Auh3qk9TmIrHU/400x0/filters:quality(85)/8/3/3/b4736a7c8b9a422aa5bf503d11f7a338.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Arts et spectacles - Notre sélection",Baloise Session 2026
 francetv://a2ac9260-7ccf-4105-97cf-27e01b99419f
 #EXTINF:-1 tvg-id="francetv-prog-radio-france_nouvelles-tetes" tvg-logo="https://medias.france.tv/KjJHix7MIjAaLIcC_x9D5TcH38Y/400x0/filters:quality(85)/4/c/3/2577f5e07e624b3c967e9747b98e23c4.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Arts et spectacles - Notre sélection",Nouvelles têtes
 francetv://program/radio-france_nouvelles-tetes
@@ -23183,22 +23183,12 @@ francetv://program/radio-france_nouvelles-tetes
 francetv://689b0857-655c-4cec-b1a9-34c5799d53c5
 #EXTINF:-1 tvg-id="francetv-prog-france-4_mama-awards" tvg-logo="https://medias.france.tv/RG_uDTmPKbEED3r-UzUkdSHw8Eo/400x533/filters:quality(85)/z/n/t/phpzo5tnz.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Arts et spectacles - Notre sélection",2026 MAMA AWARDS
 francetv://program/france-4_mama-awards
-#EXTINF:-1 tvg-id="francetv-757f5f8a-868a-4762-974f-ebfe8ceef632" tvg-logo="https://medias.france.tv/DD5mlN1pLcdrpqqHcV5rc8j2y08/1600x1200/filters:quality(85)/4/t/m/phptnmmt4.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Arts et spectacles - Notre sélection",CallmeLudo à La Cigale
+#EXTINF:-1 tvg-id="francetv-757f5f8a-868a-4762-974f-ebfe8ceef632" tvg-logo="https://medias.france.tv/3Tzn0px4glLNjtmj7-47Y-EWpdE/400x0/filters:quality(85)/o/3/s/phpwb2s3o.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Arts et spectacles - Notre sélection",CallmeLudo à La Cigale
 francetv://757f5f8a-868a-4762-974f-ebfe8ceef632
-#EXTINF:-1 tvg-id="francetv-fb15b860-04cf-4e44-89e9-fb6b6d4335b8" tvg-logo="https://medias.france.tv/AcnIMhR5O6zm7RW5RuhtXwF6No8/400x533/filters:quality(85)/d/f/4/b2dde444a75544a99f5a68df365834fd.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Arts et spectacles - Notre sélection",Arditi : le jeu de la vie
+#EXTINF:-1 tvg-id="francetv-fb15b860-04cf-4e44-89e9-fb6b6d4335b8" tvg-logo="https://medias.france.tv/8DmWEJeD4uAXdZw0AkHNVsx6580/400x0/filters:quality(85)/e/4/6/8d146846334141a1aa9ffb3a2a8f864e.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Arts et spectacles - Notre sélection",Arditi : le jeu de la vie
 francetv://fb15b860-04cf-4e44-89e9-fb6b6d4335b8
 #EXTINF:-1 tvg-id="francetv-8fc00448-3fd1-4382-9ae8-4b145fc50085" tvg-logo="https://medias.france.tv/T8W1NHBjKo3ra6izJibOGDe5J0w/400x0/filters:quality(85)/w/n/n/phpm4qnnw.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Arts et spectacles - Notre sélection",Place au spectacle — Sale race
 francetv://8fc00448-3fd1-4382-9ae8-4b145fc50085
-#EXTINF:-1 tvg-id="francetv-1bc2689f-b046-4b39-9134-b28a7d54b516" tvg-logo="https://medias.france.tv/GeRGJbP3DJUGQsljiMVIB6F9tao/1600x1200/filters:quality(85)/n/q/a/phpuf5aqn.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Arts et spectacles - Notre sélection",Bilal Hassani, bats-toi comme une fille mon fils
-francetv://1bc2689f-b046-4b39-9134-b28a7d54b516
-#EXTINF:-1 tvg-id="francetv-bfc10113-e060-43c8-bab9-c9695e55750b" tvg-logo="https://medias.france.tv/gW9R-ELZVygxnvn_TOTxJPDO6a0/400x533/filters:quality(85)/v/k/e/phpfeeekv.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Arts et spectacles - Notre sélection",Angélique Kidjo à la Philharmonie de Paris
-francetv://bfc10113-e060-43c8-bab9-c9695e55750b
-#EXTINF:-1 tvg-id="francetv-33c1d2e3-9d0b-4e94-accd-1185a963d497" tvg-logo="https://medias.france.tv/4hI47UFdb8Qg3dBaNI_7f7DxAQw/1600x1200/filters:quality(85)/l/e/y/phporzyel.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Arts et spectacles - Notre sélection",Bénabar à l'Olympia
-francetv://33c1d2e3-9d0b-4e94-accd-1185a963d497
-#EXTINF:-1 tvg-id="francetv-26e28f07-0809-49be-97e2-c787d9289d1c" tvg-logo="https://medias.france.tv/z15LjVzs5dFjDEsurKDMwj8Miog/1600x1200/filters:quality(85)/2/g/e/phpegkeg2.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Arts et spectacles - Notre sélection",Diane Segard - Parades
-francetv://26e28f07-0809-49be-97e2-c787d9289d1c
-#EXTINF:-1 tvg-id="francetv-4a0b6b06-f96a-48cb-bf8e-fa2cc7151f5c" tvg-logo="https://medias.france.tv/9mlsizqbNuZclMHQKhlrFPvSPIs/400x0/filters:quality(85)/s/1/b/phpslgb1s.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Arts et spectacles - Notre sélection",Renaud, 50 ans de chansons
-francetv://4a0b6b06-f96a-48cb-bf8e-fa2cc7151f5c
 #EXTINF:-1 tvg-id="francetv-fb15b860-04cf-4e44-89e9-fb6b6d4335b8" tvg-logo="https://medias.france.tv/AcnIMhR5O6zm7RW5RuhtXwF6No8/400x533/filters:quality(85)/d/f/4/b2dde444a75544a99f5a68df365834fd.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Arts et spectacles - Nos documentaires art et culture",Arditi : le jeu de la vie
 francetv://fb15b860-04cf-4e44-89e9-fb6b6d4335b8
 #EXTINF:-1 tvg-id="francetv-0d9dcd58-e964-47f5-a89b-bcfe725ca476" tvg-logo="https://medias.france.tv/k2ihC4htx6g6a9LPWTTJMXAMtbw/1600x1200/filters:quality(85)/p/y/9/phpfuo9yp.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Arts et spectacles - Nos documentaires art et culture",GTA, le jeu no limit
