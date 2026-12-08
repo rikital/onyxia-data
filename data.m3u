@@ -2271,7 +2271,7 @@ https://livevideo.vedge.infomaniak.com/livecast/ik:bblackcaribbean/manifest.m3u8
 #EXTINF:-1 tvg-id="LeFigaroTVIledeFrance.fr@SD" group-title="France TV backup - Autres",Le Figaro IDF (1080p) [iptv-org-fr]
 https://figarotv-live.freecaster.com/live/freecaster/figarotv.m3u8
 #EXTINF:-1 tvg-id="GenerationsTV.fr@SD" group-title="France TV backup - Autres",Generations TV (576p) [iptv-org-fra]
-https://event.vedge.infomaniak.com/livecast/ik:generation-tv/manifest.m3u8
+https://edge11.vedge.infomaniak.com/livecast/ik:generation-tv/manifest.m3u8
 
 # === Ajouts FR multi-sources : Généralistes ===
 #EXTINF:-1 tvg-id="AfricableTV.ml@SD" group-title="Généralistes - 100% Français",Africable TV (360p)
@@ -9162,7 +9162,7 @@ https://freem3u.xyz/api/live/play.m3u8?vid=10007
 
 # === France TV backup (URLs alternatives — auto-multi-sources) ===
 #EXTINF:-1 tvg-id="TMC.fr@HD" group-title="France TV backup - Autres",TMC HD (1080p) [Geo-blocked] [iptv-org-fr]
-http://tv.streambox.fr/live/testlivestream/testlivestream/13.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/ICSCSeEi2/exn0FGyjidJYWRC.m3u8
 
 # ===== DOSSIERS MIX FR (import automatique de mixfr-dossiers.txt, ne pas editer ici) =====
 # --- dossier: Zone 18@ ---
