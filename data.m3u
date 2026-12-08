@@ -9074,7 +9074,7 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/franc
 
 # === France TV backup (URLs alternatives — auto-multi-sources) ===
 #EXTINF:-1 tvg-id="TMC.fr@HD" group-title="France TV backup - Autres",TMC HD (1080p) [Geo-blocked] [iptv-org-fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/ICSCSeEi2/exn0FGyjidJYWRC.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/gsB6m9m5GDvJ/eRjjImGTevxWS9.m3u8
 
 # === Ajouts FR multi-sources : Généralistes ===
 #EXTINF:-1 tvg-id="EchoroukTV.dz@SD" group-title="Généralistes - 100% Français",Echorouk TV (1080p)
@@ -9162,11 +9162,16 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/franc
 
 # === France TV backup (URLs alternatives — auto-multi-sources) ===
 #EXTINF:-1 tvg-id="TMC.fr@HD" group-title="France TV backup - Autres",TMC HD (1080p) [Geo-blocked] [iptv-org-fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/ICSCSeEi2/exn0FGyjidJYWRC.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/gsB6m9m5GDvJ/eRjjImGTevxWS9.m3u8
 
 # === France TV backup (URLs alternatives — auto-multi-sources) ===
 #EXTINF:-1 tvg-id="TMC.fr@HD" group-title="France TV backup - Autres",TMC HD (1080p) [Geo-blocked] [iptv-org-fr]
 http://tv.streambox.fr/live/testlivestream/testlivestream/13.m3u8
+
+# === Nouveautes ParaTV (auto-ajoute) ===
+#EXTINF:-1 tvg-chno="125" tvg-country="FR" group-title="Nouveautes ParaTV - Nouveautés",125. JOURNAL DE 19H EN LANGUE DES SIGNES DE LA RÉUNION - EDITION DU 8 DÉCEMBRE 2026 [1080p-france.tv]
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/journal-de-19h-en-langue-des-signes-de-la-réunion-edition-du-8-décembre-2026.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 
 # ===== DOSSIERS MIX FR (import automatique de mixfr-dossiers.txt, ne pas editer ici) =====
 # --- dossier: Zone 18@ ---
