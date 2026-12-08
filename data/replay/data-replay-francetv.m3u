@@ -849,6 +849,8 @@ francetv://program/franceinfo_a-suivre-avec-claire-elisabeth-beaufort
 francetv://program/franceinfo_le-23h
 #EXTINF:-1 tvg-id="francetv-prog-franceinfo_l-heure-des-outre-mer" tvg-logo="https://medias.france.tv/tiOt_wYlt2KRrjsg0hTUudaesP0/400x0/filters:quality(85)/b/n/0/php0vh0nb.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",L'heure des Outre-mer
 francetv://program/franceinfo_l-heure-des-outre-mer
+#EXTINF:-1 tvg-id="francetv-e7ab5fc0-d549-435a-83b5-5cfbfb34c8a8" tvg-logo="https://medias.france.tv/NnN2qo0-NOle6W9nd-29sTVw8so/400x0/filters:quality(85)/d/c/d/bcb86c61cc79417b83a736ef70aaadcd.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",L'info s'éclaire — Émission du mardi 8 décembre 2026
+francetv://e7ab5fc0-d549-435a-83b5-5cfbfb34c8a8
 #EXTINF:-1 tvg-id="francetv-922d8684-045a-4890-8a4e-b78a777ff3b1" tvg-logo="https://medias.france.tv/3GCgZ8VILdI41YZwkdDf7O8HAUk/400x0/filters:quality(85)/0/8/1/8e34005f4aae49c0a9630fc987901180.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",La matinale info semaine — Émission du mardi 8 décembre 2026
 francetv://922d8684-045a-4890-8a4e-b78a777ff3b1
 #EXTINF:-1 tvg-id="francetv-88dd3a2a-6989-4e6e-ba70-0b7ecac56cb6" tvg-logo="https://medias.france.tv/u5I85fezDL8DEv0Zdey5u-VHhwQ/400x0/filters:quality(85)/1/1/b/7283d32a6a844935b480eac332516b11.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",Le 7.40 franceinfo
@@ -887,8 +889,6 @@ francetv://34210f8b-7e40-4bf6-b758-c6a87f32b33b
 francetv://de41fa9c-f51c-43e3-b994-1227229ca878
 #EXTINF:-1 tvg-id="francetv-42be26da-74fe-4557-894c-4b007c514bd9" tvg-logo="https://medias.france.tv/isJZI8TzEtrP9_cYhfd4YbKnKog/400x0/filters:quality(85)/c/0/4/552e1f4fa93d44efb17ec2f8210a240c.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",A suivre avec Claire-Elisabeth Beaufort — Émission du dimanche 6 décembre 2026
 francetv://42be26da-74fe-4557-894c-4b007c514bd9
-#EXTINF:-1 tvg-id="francetv-587bbc0e-e8ad-46e9-950c-f4ffc0e289d0" tvg-logo="https://medias.france.tv/_llCNrg1wO-ep2ncZZTjLRhm7PA/400x0/filters:quality(85)/d/d/b/2c9e7c223f49468b9737ba1318bd0bdd.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",Avant le 20h — Émission du dimanche 6 décembre 2026
-francetv://587bbc0e-e8ad-46e9-950c-f4ffc0e289d0
 #EXTINF:-1 tvg-id="francetv-prog-franceinfo_23h-info" tvg-logo="https://medias.france.tv/JAy_FcYcn8ebyeEKceOXVngduyM/400x0/filters:quality(85)/5/p/d/phpshrdp5.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",23h info
 francetv://program/franceinfo_23h-info
 #EXTINF:-1 tvg-id="francetv-prog-france-2_a-l-origine" tvg-logo="https://medias.france.tv/-hG3bIIpBUA2WgtmYLRD3dspYfQ/400x0/filters:quality(85)/b/u/m/phpgupmub.png" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",A l'origine
@@ -1145,6 +1145,14 @@ francetv://c40daf7a-ed78-11f1-8907-19616fa871f9
 francetv://52b388c4-f452-41ab-a801-0f191a6956cb
 #EXTINF:-1 tvg-id="francetv-prog-documentaires_documentaires-sport_vendee-globe-seuls-autour-du-monde" tvg-logo="https://medias.france.tv/Lm-Pss-5QetmpPMm2HHddoT8FBE/1600x1200/filters:quality(85)/j/b/u/phpdrzubj.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Vendée Globe, Seuls autour du monde
 francetv://program/documentaires_documentaires-sport_vendee-globe-seuls-autour-du-monde
+#EXTINF:-1 tvg-id="francetv-23cf9cdc-f271-11f1-946c-0b7cf41a97c5" tvg-logo="https://medias.france.tv/m74miRvktXRX9mopBSSt4MsLFmI/400x0/filters:quality(85)/7/7/c/95e7dbd4892f4dbd904fa14fdcd6fc77.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Stade 2 la quotidienne — Cyclisme : Paul Seixas entretient le mystère
+francetv://23cf9cdc-f271-11f1-946c-0b7cf41a97c5
+#EXTINF:-1 tvg-id="francetv-982558c4-f271-11f1-8f89-5f8ad745be91" tvg-logo="https://medias.france.tv/IOurP6Ll3JiKBC3scVvIu8Nzq-0/400x0/filters:quality(85)/2/b/5/ae202a0ae6354f45b736b994712665b2.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Stade 2 la quotidienne — Natation : Léon Marchand, quel programme pour les JO 2028 ?
+francetv://982558c4-f271-11f1-8f89-5f8ad745be91
+#EXTINF:-1 tvg-id="francetv-7bb8848a-f272-11f1-849b-e38f9e179f80" tvg-logo="https://medias.france.tv/ZIw6KbIGkjrJbFYHbQYLosvQ2CU/400x0/filters:quality(85)/1/5/8/01e8e300e82a44979bcda66346566851.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Stade 2 Ligue 1 — Ligue 1 : L'OGC Nice en plein scandale raciste
+francetv://7bb8848a-f272-11f1-849b-e38f9e179f80
+#EXTINF:-1 tvg-id="francetv-f4db5932-f272-11f1-880d-316c3ffbc117" tvg-logo="https://medias.france.tv/zrDnL5ZZFwt6XWUl5WP1Cw3jylE/400x0/filters:quality(85)/0/2/c/d247f642de064631ab1321f14bfafc20.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Stade 2 Ligue 1 — Ligue 1 : Le top flop de la 13ème journée
+francetv://f4db5932-f272-11f1-880d-316c3ffbc117
 #EXTINF:-1 tvg-id="francetv-4ff54b12-f1aa-11f1-86a6-957ddefc544d" tvg-logo="https://medias.france.tv/2i8wX8W6ah0Gx2vf97_QCJYWS1k/400x0/filters:quality(85)/6/0/2/088328b1def04fc6ab340f2908858206.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Stade 2 — Escrime : Jean-Philippe et Sébastien Patrice, frères d'armes
 francetv://4ff54b12-f1aa-11f1-86a6-957ddefc544d
 #EXTINF:-1 tvg-id="francetv-856230e0-f1a9-11f1-8913-19616fa871f9" tvg-logo="https://medias.france.tv/9ptbpLmmXRnaSkBP3sEoCvQY2qU/400x0/filters:quality(85)/2/6/9/c9173d18684544409662ded6836c2962.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Stade 2 — Handball - Championnats d'Europe : les Bleues lancées
@@ -1155,16 +1163,6 @@ francetv://01b0193e-f1ad-11f1-affb-57a09c50f7ce
 francetv://e1978f00-f1ad-11f1-86a6-957ddefc544d
 #EXTINF:-1 tvg-id="francetv-02e629f2-f0df-11f1-96ff-6dcd43e8ddfd" tvg-logo="https://medias.france.tv/MgVfAOJAzG6Q17DTh6VF_KgZpi8/400x0/filters:quality(85)/1/c/a/7489f88dce2e41459273b0aa34393ac1.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Stade 2 la quotidienne — Natation - Mondiaux en petit bassin : la folle journée de Marchand et Grousset
 francetv://02e629f2-f0df-11f1-96ff-6dcd43e8ddfd
-#EXTINF:-1 tvg-id="francetv-21ea8c20-f0e0-11f1-86a6-957ddefc544d" tvg-logo="https://medias.france.tv/y5C8lCnnWLJKVBPRB8gjiAzsPMs/400x0/filters:quality(85)/6/d/c/a7e29c3e8da347499a225eed7a08ccd6.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Stade 2 la quotidienne — Handball - Championnats d'Europe : première victoire pour les Bleues
-francetv://21ea8c20-f0e0-11f1-86a6-957ddefc544d
-#EXTINF:-1 tvg-id="francetv-8d7e5152-f0df-11f1-96ff-6dcd43e8ddfd" tvg-logo="https://medias.france.tv/r6gxTYHjYgT_6wj2wKh-eMJTVLU/400x0/filters:quality(85)/5/e/8/73c4e5b5becb45329291dc6faecad8e5.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Stade 2 la quotidienne — Biathlon - Coupe du monde d'Hochfilzen : Julia Simon et Eric Perrot, carton plein !
-francetv://8d7e5152-f0df-11f1-96ff-6dcd43e8ddfd
-#EXTINF:-1 tvg-id="francetv-7adb02e6-f0e1-11f1-86a6-957ddefc544d" tvg-logo="https://medias.france.tv/zkp3_ORRz0efwvhXeC1v2W_kQ7w/400x0/filters:quality(85)/4/2/8/ab198ae0da634e2da8fdf256509d0824.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Stade 2 la quotidienne — Formule 1 : Isack Hadjar, un casque venu de l'espace
-francetv://7adb02e6-f0e1-11f1-86a6-957ddefc544d
-#EXTINF:-1 tvg-id="francetv-371d5a26-f0e2-11f1-affb-57a09c50f7ce" tvg-logo="https://medias.france.tv/uHTRlYu9elTPVafaqVifZ3oKIHg/400x0/filters:quality(85)/4/2/d/60db182278004c3f9030156d6016ed24.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Stade 2 la quotidienne — Téléthon 2026 : le rêve de Romy
-francetv://371d5a26-f0e2-11f1-affb-57a09c50f7ce
-#EXTINF:-1 tvg-id="francetv-0ddf297c-f0e3-11f1-86a6-957ddefc544d" tvg-logo="https://medias.france.tv/5QeVJpJ5wtqkO9WQiLzur93ozrc/400x0/filters:quality(85)/a/8/9/3bd3586e26b7463ca357cdedb5ec798a.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Stade 2 la quotidienne — Just Dance : le jeu qui fait danser Montmartre
-francetv://0ddf297c-f0e3-11f1-86a6-957ddefc544d
 #EXTINF:-1 tvg-id="francetv-3974657c-f19f-11f1-9700-6dcd43e8ddfd" tvg-logo="https://medias.france.tv/HwB5vYjqJFpyDEju9M0JeG4jmLU/400x0/filters:quality(85)/7/3/b/136fa603860e45c1961b251707bbbb37.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Journée 11 : le résumé de Landerneau vs Basket Landes
 francetv://3974657c-f19f-11f1-9700-6dcd43e8ddfd
 #EXTINF:-1 tvg-id="francetv-4d0bf6de-f19c-11f1-affb-57a09c50f7ce" tvg-logo="https://medias.france.tv/MHhijqDjaLGw4xWoKQru9QFAvGw/400x0/filters:quality(85)/e/3/3/58b53997a7d4458db93934ff34af733e.jpg" tvg-country="FR" tvg-type="series" group-title="Replay FranceTV Sport",Journée 11 : le résumé de Charnay vs Charleville-Mézières
@@ -2835,8 +2833,6 @@ francetv://87e59376-a6b3-4bf7-90eb-2dfe3563d8df
 francetv://ee152aef-97cc-496a-9bb2-14117cd04797
 #EXTINF:-1 tvg-id="francetv-94521f51-2580-44c0-ba7b-69f26c164c19" tvg-logo="https://medias.france.tv/ydgm41-oMBAc5tzdVnt_he_3K48/400x0/filters:quality(85)/c/4/1/5ecd8ca981a34335890f154455cdb14c.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - La sélection cinéma",Slumdog Millionaire
 francetv://94521f51-2580-44c0-ba7b-69f26c164c19
-#EXTINF:-1 tvg-id="francetv-prog-films_films-drame_l-amour-ouf" tvg-logo="https://medias.france.tv/AVfYjHK367wCyLkuVbMQVxM-dAI/400x0/filters:quality(85)/z/8/z/phpc5hz8z.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - La sélection cinéma",L'amour ouf
-francetv://program/films_films-drame_l-amour-ouf
 #EXTINF:-1 tvg-id="francetv-3875d86f-aeca-40bb-9124-ff1293a76c76" tvg-logo="https://medias.france.tv/sja2OtCQigjywARfpXcokZu329s/400x0/filters:quality(85)/7/a/3/68a04f88a1b94104b65d95c9261673a7.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - La sélection cinéma",Dans la brume
 francetv://3875d86f-aeca-40bb-9124-ff1293a76c76
 #EXTINF:-1 tvg-id="francetv-a318e39e-f541-4ba6-8f0f-424f535cd7b5" tvg-logo="https://medias.france.tv/8Qwb5lijNOMwKr7dB3fi4Myk1To/1600x1200/filters:quality(85)/w/u/8/phpyig8uw.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - La sélection cinéma",Mères et filles
@@ -4609,6 +4605,14 @@ francetv://c40daf7a-ed78-11f1-8907-19616fa871f9
 francetv://52b388c4-f452-41ab-a801-0f191a6956cb
 #EXTINF:-1 tvg-id="francetv-prog-documentaires_documentaires-sport_vendee-globe-seuls-autour-du-monde" tvg-logo="https://medias.france.tv/Lm-Pss-5QetmpPMm2HHddoT8FBE/1600x1200/filters:quality(85)/j/b/u/phpdrzubj.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - Notre sélection",Vendée Globe, Seuls autour du monde
 francetv://program/documentaires_documentaires-sport_vendee-globe-seuls-autour-du-monde
+#EXTINF:-1 tvg-id="francetv-23cf9cdc-f271-11f1-946c-0b7cf41a97c5" tvg-logo="https://medias.france.tv/m74miRvktXRX9mopBSSt4MsLFmI/400x0/filters:quality(85)/7/7/c/95e7dbd4892f4dbd904fa14fdcd6fc77.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - L'actu de la semaine",Stade 2 la quotidienne — Cyclisme : Paul Seixas entretient le mystère
+francetv://23cf9cdc-f271-11f1-946c-0b7cf41a97c5
+#EXTINF:-1 tvg-id="francetv-982558c4-f271-11f1-8f89-5f8ad745be91" tvg-logo="https://medias.france.tv/IOurP6Ll3JiKBC3scVvIu8Nzq-0/400x0/filters:quality(85)/2/b/5/ae202a0ae6354f45b736b994712665b2.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - L'actu de la semaine",Stade 2 la quotidienne — Natation : Léon Marchand, quel programme pour les JO 2028 ?
+francetv://982558c4-f271-11f1-8f89-5f8ad745be91
+#EXTINF:-1 tvg-id="francetv-7bb8848a-f272-11f1-849b-e38f9e179f80" tvg-logo="https://medias.france.tv/ZIw6KbIGkjrJbFYHbQYLosvQ2CU/400x0/filters:quality(85)/1/5/8/01e8e300e82a44979bcda66346566851.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - L'actu de la semaine",Stade 2 Ligue 1 — Ligue 1 : L'OGC Nice en plein scandale raciste
+francetv://7bb8848a-f272-11f1-849b-e38f9e179f80
+#EXTINF:-1 tvg-id="francetv-f4db5932-f272-11f1-880d-316c3ffbc117" tvg-logo="https://medias.france.tv/zrDnL5ZZFwt6XWUl5WP1Cw3jylE/400x0/filters:quality(85)/0/2/c/d247f642de064631ab1321f14bfafc20.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - L'actu de la semaine",Stade 2 Ligue 1 — Ligue 1 : Le top flop de la 13ème journée
+francetv://f4db5932-f272-11f1-880d-316c3ffbc117
 #EXTINF:-1 tvg-id="francetv-a60ad7e6-f1ab-11f1-86a6-957ddefc544d" tvg-logo="https://medias.france.tv/lmWqaHZaxN1nvSW-E2FGcDzA0I0/400x0/filters:quality(85)/c/c/0/f15b26f8eb5c4c3395e1fcc3791960cc.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - L'actu de la semaine",Stade 2 — Natation : Léon Marchand, l'empereur du petit bassin
 francetv://a60ad7e6-f1ab-11f1-86a6-957ddefc544d
 #EXTINF:-1 tvg-id="francetv-0a96cf2e-f1a9-11f1-9700-6dcd43e8ddfd" tvg-logo="https://medias.france.tv/oS4UCSIqkkkoZzWn8U91K-OvltM/400x0/filters:quality(85)/b/6/a/2b23df6f8c5146a8b91fb31623bb6a6b.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - L'actu de la semaine",Stade 2 — Biathlon - Coupe du monde d'Hochfilzen : la razzia des Bleus
@@ -4623,16 +4627,6 @@ francetv://01b0193e-f1ad-11f1-affb-57a09c50f7ce
 francetv://e1978f00-f1ad-11f1-86a6-957ddefc544d
 #EXTINF:-1 tvg-id="francetv-02e629f2-f0df-11f1-96ff-6dcd43e8ddfd" tvg-logo="https://medias.france.tv/MgVfAOJAzG6Q17DTh6VF_KgZpi8/400x0/filters:quality(85)/1/c/a/7489f88dce2e41459273b0aa34393ac1.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - L'actu de la semaine",Stade 2 la quotidienne — Natation - Mondiaux en petit bassin : la folle journée de Marchand et Grousset
 francetv://02e629f2-f0df-11f1-96ff-6dcd43e8ddfd
-#EXTINF:-1 tvg-id="francetv-21ea8c20-f0e0-11f1-86a6-957ddefc544d" tvg-logo="https://medias.france.tv/y5C8lCnnWLJKVBPRB8gjiAzsPMs/400x0/filters:quality(85)/6/d/c/a7e29c3e8da347499a225eed7a08ccd6.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - L'actu de la semaine",Stade 2 la quotidienne — Handball - Championnats d'Europe : première victoire pour les Bleues
-francetv://21ea8c20-f0e0-11f1-86a6-957ddefc544d
-#EXTINF:-1 tvg-id="francetv-8d7e5152-f0df-11f1-96ff-6dcd43e8ddfd" tvg-logo="https://medias.france.tv/r6gxTYHjYgT_6wj2wKh-eMJTVLU/400x0/filters:quality(85)/5/e/8/73c4e5b5becb45329291dc6faecad8e5.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - L'actu de la semaine",Stade 2 la quotidienne — Biathlon - Coupe du monde d'Hochfilzen : Julia Simon et Eric Perrot, carton plein !
-francetv://8d7e5152-f0df-11f1-96ff-6dcd43e8ddfd
-#EXTINF:-1 tvg-id="francetv-7adb02e6-f0e1-11f1-86a6-957ddefc544d" tvg-logo="https://medias.france.tv/zkp3_ORRz0efwvhXeC1v2W_kQ7w/400x0/filters:quality(85)/4/2/8/ab198ae0da634e2da8fdf256509d0824.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - L'actu de la semaine",Stade 2 la quotidienne — Formule 1 : Isack Hadjar, un casque venu de l'espace
-francetv://7adb02e6-f0e1-11f1-86a6-957ddefc544d
-#EXTINF:-1 tvg-id="francetv-371d5a26-f0e2-11f1-affb-57a09c50f7ce" tvg-logo="https://medias.france.tv/uHTRlYu9elTPVafaqVifZ3oKIHg/400x0/filters:quality(85)/4/2/d/60db182278004c3f9030156d6016ed24.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - L'actu de la semaine",Stade 2 la quotidienne — Téléthon 2026 : le rêve de Romy
-francetv://371d5a26-f0e2-11f1-affb-57a09c50f7ce
-#EXTINF:-1 tvg-id="francetv-0ddf297c-f0e3-11f1-86a6-957ddefc544d" tvg-logo="https://medias.france.tv/5QeVJpJ5wtqkO9WQiLzur93ozrc/400x0/filters:quality(85)/a/8/9/3bd3586e26b7463ca357cdedb5ec798a.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - L'actu de la semaine",Stade 2 la quotidienne — Just Dance : le jeu qui fait danser Montmartre
-francetv://0ddf297c-f0e3-11f1-86a6-957ddefc544d
 #EXTINF:-1 tvg-id="francetv-3974657c-f19f-11f1-9700-6dcd43e8ddfd" tvg-logo="https://medias.france.tv/HwB5vYjqJFpyDEju9M0JeG4jmLU/400x0/filters:quality(85)/7/3/b/136fa603860e45c1961b251707bbbb37.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - Nos résumés",Journée 11 : le résumé de Landerneau vs Basket Landes
 francetv://3974657c-f19f-11f1-9700-6dcd43e8ddfd
 #EXTINF:-1 tvg-id="francetv-4d0bf6de-f19c-11f1-affb-57a09c50f7ce" tvg-logo="https://medias.france.tv/MHhijqDjaLGw4xWoKQru9QFAvGw/400x0/filters:quality(85)/e/3/3/58b53997a7d4458db93934ff34af733e.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Sport - Nos résumés",Journée 11 : le résumé de Charnay vs Charleville-Mézières
