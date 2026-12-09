@@ -9187,7 +9187,7 @@ https://budapest-cache-1.antik.sk/live/test_euronews_hu_1200_atk/playlist.m3u8
 
 # === France TV backup (URLs alternatives — auto-multi-sources) ===
 #EXTINF:-1 tvg-id="TMC.fr@HD" group-title="France TV backup - Autres",TMC HD (1080p) [Geo-blocked] [iptv-org-fr]
-http://tv.streambox.fr/live/testlivestream/testlivestream/13.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/UQ57zJe6Nty/2RYOesOi7kwyW.m3u8
 
 # === France TV backup (URLs alternatives — auto-multi-sources) ===
 #EXTINF:-1 tvg-id="DisneyChannel.fr@SD" group-title="France TV backup - Autres",Disney Channel (France) [iptv-org-fr]
@@ -9212,6 +9212,18 @@ http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass
 # === France TV backup (URLs alternatives — auto-multi-sources) ===
 #EXTINF:-1 tvg-id="France24.fr@French" group-title="France TV backup - Autres",France 24 (1080p) [iptv-org-fr]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/france-24.m3u8
+
+# === Nouveautes ParaTV (auto-ajoute) ===
+#EXTINF:-1 tvg-chno="1046" tvg-id="FR330000324" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR330000324_20261208T061510SQUARE.png" tvg-country="FR" group-title="Nouveautes ParaTV - Nouveautés",1046. River Monsters [1080p-samsungtvplus]
+https://jmp2.uk/stvp-FR330000324
+#EXTINF:-1 tvg-chno="1054" tvg-id="FR26000128G" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR26000128G_20261208T061456SQUARE.png" tvg-country="FR" group-title="Nouveautes ParaTV - Nouveautés",1054. Nostagie Tubes [1080p-samsungtvplus]
+https://jmp2.uk/stvp-FR26000128G
+#EXTINF:-1 tvg-chno="1196" tvg-id="FR7000053L" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR7000053L_20261208T061339SQUARE.png" tvg-country="FR" group-title="Nouveautes ParaTV - Nouveautés",1196. ELEVN [1080p-samsungtvplus]
+https://jmp2.uk/stvp-FR7000053L
+
+# === France TV backup (URLs alternatives — auto-multi-sources) ===
+#EXTINF:-1 tvg-id="EuronewsRussian.fr@SD" group-title="France TV backup - Autres",Euronews Russian (576p) [kilirushi]
+http://tmptv.sunduk.tv/CH31/index.m3u8
 
 # ===== DOSSIERS MIX FR (import automatique de mixfr-dossiers.txt, ne pas editer ici) =====
 # --- dossier: Zone 18@ ---
