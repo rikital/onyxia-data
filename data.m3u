@@ -9191,7 +9191,7 @@ http://tv.streambox.fr/live/testlivestream/testlivestream/13.m3u8
 
 # === France TV backup (URLs alternatives — auto-multi-sources) ===
 #EXTINF:-1 tvg-id="DisneyChannel.fr@SD" group-title="France TV backup - Autres",Disney Channel (France) [iptv-org-fr]
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F11741266772bc970bcdea5
+http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass
 
 # === Ajouts FR multi-sources : Nouveautés FR ===
 #EXTINF:-1 tvg-id="Sud1ere.fr@SD" group-title="Nouveautés FR - Nouveautés",Sud1ere (1080p)
@@ -9200,6 +9200,10 @@ https://edge20.vedge.infomaniak.com/livecast/ik:33dm08/manifest.m3u8
 # === Ajouts FR multi-sources : Religion ===
 #EXTINF:-1 tvg-id="AhlouSunnahTV.sn@SD" group-title="Religion - Autres",Ahlou Sunnah TV
 https://tv.sunnahmediagroupe.com/index.m3u8
+
+# === France TV backup (URLs alternatives — auto-multi-sources) ===
+#EXTINF:-1 tvg-id="France24.fr@French" group-title="France TV backup - Autres",France 24 (1080p) [iptv-org-fr]
+https://freem3u.xyz/api/live/play.m3u8?vid=10007
 
 # ===== DOSSIERS MIX FR (import automatique de mixfr-dossiers.txt, ne pas editer ici) =====
 # --- dossier: Zone 18@ ---
