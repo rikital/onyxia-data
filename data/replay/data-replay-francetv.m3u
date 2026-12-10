@@ -1,10 +1,14 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="francetv-8b4d58fa-3d66-4399-9633-9f59277a841f" tvg-logo="https://medias.france.tv/MSBI79xGueyeDBSP0W8XBdZU9mg/400x0/filters:quality(85)/6/0/c/276eb346a4bb439896b8931265c5dc06.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Après la fin
+francetv://8b4d58fa-3d66-4399-9633-9f59277a841f
 #EXTINF:-1 tvg-id="francetv-090ffc00-14ed-433d-bb2a-2e1c84b000f8" tvg-logo="https://medias.france.tv/BNyTfOQbYKZK0imLVoRcv1mKfJI/400x0/filters:quality(85)/u/b/k/phpc2skbu.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Les cadeaux
 francetv://090ffc00-14ed-433d-bb2a-2e1c84b000f8
 #EXTINF:-1 tvg-id="francetv-9ed49bed-de19-45ce-bedd-19e021e55cf0" tvg-logo="https://medias.france.tv/DUr1Nwjw0Eqx-PVQ3U_AQJgQL-M/400x0/filters:quality(85)/7/c/f/5a7d7e7bbba54744bc8574810c9f3fc7.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",En fanfare
 francetv://9ed49bed-de19-45ce-bedd-19e021e55cf0
 #EXTINF:-1 tvg-id="francetv-prog-france-2_capitaine-marleau" tvg-logo="https://medias.france.tv/_VFPQAtuu4yI47EvsCg22DXAgYs/400x533/filters:quality(85)/d/0/7/phpa8570d.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Capitaine Marleau
 francetv://program/france-2_capitaine-marleau
+#EXTINF:-1 tvg-id="francetv-c9378d7a-1289-4ade-af76-8c2cce7483be" tvg-logo="https://medias.france.tv/BSs93u2IoL_bQ6fhj4n_Pou34mg/400x0/filters:quality(85)/3/6/3/e47fdf88568648d8a3c21fbcb0830363.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Basique, le concert — Soprano
+francetv://c9378d7a-1289-4ade-af76-8c2cce7483be
 #EXTINF:-1 tvg-id="francetv-0f71d894-e150-41ab-8de7-7238c8919eb4" tvg-logo="https://medias.france.tv/vkwXtJxATsn6AwX-B-Bh-bIv-xo/400x0/filters:quality(85)/4/8/f/3be418f7eb5d4a65b60dd5cf720eaf84.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Beau geste — Gérard Lanvin
 francetv://0f71d894-e150-41ab-8de7-7238c8919eb4
 #EXTINF:-1 tvg-id="francetv-prog-france-2_noir-comme-neige" tvg-logo="https://medias.france.tv/t8fnFG-GysTsmEGOUV8XKKWjmTc/400x0/filters:quality(85)/f/s/t/php5oatsf.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Noir comme neige
@@ -15,14 +19,8 @@ francetv://program/france-2_astrid-et-raphaelle
 francetv://program/france-2_un-dimanche-a-la-campagne
 #EXTINF:-1 tvg-id="francetv-prog-france-2_telethon" tvg-logo="https://medias.france.tv/0VXQNReXv2bZm1AOgJWD2KqrjBQ/400x533/filters:quality(85)/2/6/b/3e74fcded6494b0b9740836d32632b62.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Téléthon
 francetv://program/france-2_telethon
-#EXTINF:-1 tvg-id="francetv-cf141e72-8593-4da2-b89a-27c9ca7cfcf3" tvg-logo="https://medias.france.tv/OIvOyHyKca4-PzhgH01E1rFITcQ/400x0/filters:quality(85)/1/0/4/8c1706e6eea24b0db62f47bc0cc54401.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Complément d'enquête — Dette : qui a coulé la France ?
-francetv://cf141e72-8593-4da2-b89a-27c9ca7cfcf3
-#EXTINF:-1 tvg-id="francetv-d86f750b-b96e-4a42-b889-07a4caa8fd28" tvg-logo="https://medias.france.tv/HuTH1GBHeRUHzTniSVRssL1qxHY/400x0/filters:quality(85)/f/b/0/773d169e61f14392ac0c194db25090bf.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Envoyé spécial — Émission du jeudi 3 décembre 2026
-francetv://d86f750b-b96e-4a42-b889-07a4caa8fd28
 #EXTINF:-1 tvg-id="francetv-da2d7fba-ed3a-4414-8f70-fd78eae48779" tvg-logo="https://medias.france.tv/-eY6NukLHQxFkJnvENkRyFD2eDg/400x0/filters:quality(85)/8/a/2/8feb2b20c35a4f48bb0f8b907cfe62a8.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Tous différents !
 francetv://da2d7fba-ed3a-4414-8f70-fd78eae48779
-#EXTINF:-1 tvg-id="francetv-d705c429-c1bc-4945-9c25-f93e5ee4a4a9" tvg-logo="https://medias.france.tv/n9Kg1KLkUJgtKUxjNPcmdLAORtU/400x0/filters:quality(85)/v/m/a/php2rsamv.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Le plus beau pays du monde opus 4 — Le plus beau pays du monde, Opus 4
-francetv://d705c429-c1bc-4945-9c25-f93e5ee4a4a9
 #EXTINF:-1 tvg-id="francetv-prog-series-et-fictions_series-drame_les-disparus-des-argonnes" tvg-logo="https://medias.france.tv/OxnTOqA6arPHcYmXBqClhaCoWO0/400x0/filters:quality(85)/r/7/n/phpepqn7r.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Les disparus des Argonnes
 francetv://program/series-et-fictions_series-drame_les-disparus-des-argonnes
 #EXTINF:-1 tvg-id="francetv-08e3db78-74c3-4b24-b99c-aef89a91c7d7" tvg-logo="https://medias.france.tv/Qm1iwB5FYKwz55jYRGhXOxWHPLQ/400x0/filters:quality(85)/w/v/c/phpdg4cvw.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 2",Harceleurs
@@ -171,16 +169,10 @@ francetv://1f018f84-e6dd-4cc1-a75b-0c077ab3acef
 francetv://abd9816f-9669-4aec-9c84-63f8159ba70d
 #EXTINF:-1 tvg-id="francetv-prog-france-3_tandem" tvg-logo="https://medias.france.tv/nrRKFLkhEJYoDekokDkGFOL0JFM/400x533/filters:quality(85)/d/i/q/phpctoqid.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",Tandem
 francetv://program/france-3_tandem
-#EXTINF:-1 tvg-id="francetv-0fe59a62-094e-4fea-a72c-d8cd0a8bdfab" tvg-logo="https://medias.france.tv/2PqjbUxUvyISG15XXWqTF6gFksQ/400x0/filters:quality(85)/7/5/d/229cde7e26e24833b4fd2bd2909cfd57.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",Des Racines et Des Ailes — En pays toulousain : de la Garonne au canal du Midi
-francetv://0fe59a62-094e-4fea-a72c-d8cd0a8bdfab
 #EXTINF:-1 tvg-id="francetv-prog-documentaires_documentaires-societe_zones-d-ombre" tvg-logo="https://medias.france.tv/deu8HBz4GwRa0XE-zqAvCXOkAgQ/1600x1200/filters:quality(85)/i/b/v/phperyvbi.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",Zones d'ombre, les meurtres non élucidés de Michel Fourniret
 francetv://program/documentaires_documentaires-societe_zones-d-ombre
 #EXTINF:-1 tvg-id="francetv-prog-series-et-fictions_saint-pierre" tvg-logo="https://medias.france.tv/WZcXp2xtUMdrPuJiQBJZMsWAW70/400x0/filters:quality(85)/g/c/u/php9vhucg.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",Saint-Pierre
 francetv://program/series-et-fictions_saint-pierre
-#EXTINF:-1 tvg-id="francetv-prog-france-3_alex-hugo" tvg-logo="https://medias.france.tv/H9jY2X2Tkkkr-APK4jSeVGevN3g/400x533/filters:quality(85)/z/x/r/phpgzqrxz.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",Alex Hugo
-francetv://program/france-3_alex-hugo
-#EXTINF:-1 tvg-id="francetv-prog-france-3_bourgogne-franche-comte_la-conspiration-du-silence" tvg-logo="https://medias.france.tv/lZlv6NarNkrZlheUMhyc_052O1Q/400x533/filters:quality(85)/c/d/g/phpqj2gdc.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",La conspiration du silence
-francetv://program/france-3_bourgogne-franche-comte_la-conspiration-du-silence
 #EXTINF:-1 tvg-id="francetv-prog-info_meteo_les-dossiers-d-ici" tvg-logo="https://medias.france.tv/OgtRgj5shTkxaHV5JlD0auw-avc/400x533/filters:quality(85)/h/b/l/phpw8albh.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",Les dossiers d’ICI
 francetv://program/info_meteo_les-dossiers-d-ici
 #EXTINF:-1 tvg-id="francetv-prog-documentaires_le-brame-du-cerf" tvg-logo="https://medias.france.tv/yDHogSgd9lJY-KUtviEEnCZa5lA/400x0/filters:quality(85)/r/t/t/phpkhgttr.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",Le brame du cerf
@@ -227,6 +219,8 @@ francetv://a16d7c1c-6593-46b8-a610-d38d20fe6d5a
 francetv://66000724-c039-4ea1-b456-59e54f7d5f69
 #EXTINF:-1 tvg-id="francetv-prog-france-3_les-enquetes-de-vera" tvg-logo="https://medias.france.tv/-f2-Sh3VODTAw1EjVLqszSCrimM/400x533/filters:quality(85)/9/r/u/phpgqsur9.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",Les enquêtes de Vera
 francetv://program/france-3_les-enquetes-de-vera
+#EXTINF:-1 tvg-id="francetv-prog-france-3_alex-hugo" tvg-logo="https://medias.france.tv/H9jY2X2Tkkkr-APK4jSeVGevN3g/400x533/filters:quality(85)/z/x/r/phpgzqrxz.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",Alex Hugo
+francetv://program/france-3_alex-hugo
 #EXTINF:-1 tvg-id="francetv-prog-france-3_le-voyageur" tvg-logo="https://medias.france.tv/UP-QShynOn8R6zdKJ9tDdGM781A/400x0/filters:quality(85)/d/x/x/phpxekxxd.png" tvg-country="FR" tvg-type="series" group-title="Replay France 3",Le voyageur
 francetv://program/france-3_le-voyageur
 #EXTINF:-1 tvg-id="francetv-225758a4-9b61-4d3f-ad7a-60243de52345" tvg-logo="https://medias.france.tv/RaTfOPkFA9FEusa__r9epwe6Lls/400x0/filters:quality(85)/o/p/s/phpdiospo.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",Les Farouches
@@ -257,6 +251,8 @@ francetv://program/france-3_meurtres-a
 francetv://843d3304-ea1e-43ee-8efd-3eaeab5a5e1f
 #EXTINF:-1 tvg-id="francetv-prog-france-3_auvergne-rhone-alpes_des-voix-dans-nos-tetes" tvg-logo="https://medias.france.tv/atba4OIJWZBcBkV7ecJQS7Ni_Po/400x533/filters:quality(85)/r/q/e/phpsyueqr.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",Des voix dans nos têtes
 francetv://program/france-3_auvergne-rhone-alpes_des-voix-dans-nos-tetes
+#EXTINF:-1 tvg-id="francetv-prog-france-3_bourgogne-franche-comte_la-conspiration-du-silence" tvg-logo="https://medias.france.tv/lZlv6NarNkrZlheUMhyc_052O1Q/400x533/filters:quality(85)/c/d/g/phpqj2gdc.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",La conspiration du silence
+francetv://program/france-3_bourgogne-franche-comte_la-conspiration-du-silence
 #EXTINF:-1 tvg-id="francetv-974232f8-a93a-49c4-bc0f-d8c91ff763ca" tvg-logo="https://medias.france.tv/3fTMZZR-AvXFvnxfE1Suzr5WbpI/400x533/filters:quality(85)/c/d/h/phpzsphdc.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",SPM Le Doc — Miquelon, face à l'océan
 francetv://974232f8-a93a-49c4-bc0f-d8c91ff763ca
 #EXTINF:-1 tvg-id="francetv-3587bfe8-0bd2-4665-b4d4-b630cb593110" tvg-logo="https://medias.france.tv/q7VgWWoZFb--lobldVLMatiZ1eY/400x533/filters:quality(85)/f/9/b/d3c18219b89c4d1e9bd56aec263b0b9f.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 3",Téléthon, tout pour la vie
@@ -603,10 +599,10 @@ francetv://program/spectacles-et-culture_musique-hip-hop-et-rap_yardland-festiva
 francetv://program/spectacles-et-culture_jazz-a-vienne
 #EXTINF:-1 tvg-id="francetv-prog-spectacles-et-culture_musique-hip-hop-et-rap_golden-coast-festival" tvg-logo="https://medias.france.tv/BVoLGIPZImlbwb4PpeajseBJCtg/400x0/filters:quality(85)/2/7/x/phpkmqx72.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 4",Golden Coast Festival
 francetv://program/spectacles-et-culture_musique-hip-hop-et-rap_golden-coast-festival
-#EXTINF:-1 tvg-id="francetv-86db99ae-4780-449c-ad19-b80adf74afe5" tvg-logo="https://medias.france.tv/Qx3c0Q8r7nejfS6_YusGqnyQSgQ/400x0/filters:quality(85)/c/0/4/a0b158a61fef41319c65dd8a8a04940c.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 5",Nous réconcilier ? — Jour 1
-francetv://86db99ae-4780-449c-ad19-b80adf74afe5
 #EXTINF:-1 tvg-id="francetv-ed4aee70-07f9-4f5e-99ec-7802686bfcb3" tvg-logo="https://medias.france.tv/ZwZ4g82718KM1zHngKlYQjrnqkg/400x0/filters:quality(85)/e/e/b/9badff93483e4f828d4e14b86aa4ebee.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 5",Les docs de La grande librairie — Stendhal
 francetv://ed4aee70-07f9-4f5e-99ec-7802686bfcb3
+#EXTINF:-1 tvg-id="francetv-86db99ae-4780-449c-ad19-b80adf74afe5" tvg-logo="https://medias.france.tv/Qx3c0Q8r7nejfS6_YusGqnyQSgQ/400x0/filters:quality(85)/c/0/4/a0b158a61fef41319c65dd8a8a04940c.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 5",Nous réconcilier ? — Jour 1
+francetv://86db99ae-4780-449c-ad19-b80adf74afe5
 #EXTINF:-1 tvg-id="francetv-2f90e4bb-bcf4-4ac7-843d-bfa10661ade1" tvg-logo="https://medias.france.tv/nd2aiZPFGl59R7iyVM-ycI3zL8U/400x0/filters:quality(85)/e/c/f/fc880885487d49c5bf66c04db6cb1fce.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 5",Thalassa, aventures extrêmes — Ecosse, les îles sauvages
 francetv://2f90e4bb-bcf4-4ac7-843d-bfa10661ade1
 #EXTINF:-1 tvg-id="francetv-e936c8bd-70e4-4fb9-9725-033d8cabae64" tvg-logo="https://medias.france.tv/kvfWmoSw2oyql8y8tbvCrwduio8/400x0/filters:quality(85)/0/5/d/261eef23dc3745618c711c9511cdfd50.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 5",En tension au Japon avec HugoDécrypte
@@ -749,12 +745,6 @@ francetv://c903d31d-903b-434a-af62-f55583f3ff96
 francetv://85128c5d-33f4-49ee-bfa4-53727a71f53d
 #EXTINF:-1 tvg-id="francetv-prog-france-5_aux-origines-des-terrorismes" tvg-logo="https://medias.france.tv/2vHBPAPYyaLA2OU0pa2iFXDQMEw/400x0/filters:quality(85)/x/w/8/phpckm8wx.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 5",Aux origines des terrorismes
 francetv://program/france-5_aux-origines-des-terrorismes
-#EXTINF:-1 tvg-id="francetv-prog-france-5_israel-palestine-l-impossible-coexistence" tvg-logo="https://medias.france.tv/1-AfiBEd7ybxXSHV07FN-PP3GCc/400x533/filters:quality(85)/s/m/m/phpvj5mms.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 5",Israël-Palestine, l'impossible coexistence ?
-francetv://program/france-5_israel-palestine-l-impossible-coexistence
-#EXTINF:-1 tvg-id="francetv-9a9c65d2-99af-42bd-a3e8-7448c6d29927" tvg-logo="https://medias.france.tv/FTEOhxgCjBVsqrEpExwlrRPiSC4/1600x1200/filters:quality(85)/d/n/g/phps09gnd.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 5",Le monde en face — Les fantômes de l'Ukraine
-francetv://9a9c65d2-99af-42bd-a3e8-7448c6d29927
-#EXTINF:-1 tvg-id="francetv-a28581e1-a8a4-4fef-8b9a-ed99d3447a6f" tvg-logo="https://medias.france.tv/Ewtv9EjgKYZvIVnaWjvMdPlhkes/400x533/filters:quality(85)/k/u/7/phpw9y7uk.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 5",25 nuances de doc — 20 jours à Marioupol
-francetv://a28581e1-a8a4-4fef-8b9a-ed99d3447a6f
 #EXTINF:-1 tvg-id="francetv-3bcff045-f49e-4c20-9842-4a5afaccf5a1" tvg-logo="https://medias.france.tv/zpacDj-TkIF5Gt3E_Ai6F3bMSBc/400x533/filters:quality(85)/6/4/8/efaa59dd228340a3a8b7f613b1afd846.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 5",Enquête de santé — Les secrets d'une bonne digestion
 francetv://3bcff045-f49e-4c20-9842-4a5afaccf5a1
 #EXTINF:-1 tvg-id="francetv-6424db0d-6a08-436a-a1d1-02c964b3e428" tvg-logo="https://medias.france.tv/rmjZt2p0vDZbhkE3eL8SBAPD0p0/400x0/filters:quality(85)/m/l/t/phpdzotlm.jpg" tvg-country="FR" tvg-type="series" group-title="Replay France 5",Sur le front — Bio : qui a vidé nos champs ?
@@ -2223,34 +2213,34 @@ francetv://program/enfants_six-huit-ans_tinka
 francetv://program/enfants_neuf-douze-ans_zombie-lars
 #EXTINF:-1 tvg-id="francetv-prog-enfants_six-huit-ans_fifi-brindacier" tvg-logo="https://medias.france.tv/SsNfFOkY2h0PcAc0PDQCiWMHXUA/400x0/filters:quality(85)/i/q/z/phpxlazqi.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Séries et fictions - Séries Okoo",Fifi Brindacier
 francetv://program/enfants_six-huit-ans_fifi-brindacier
+#EXTINF:-1 tvg-id="francetv-de8c5be7-f403-4ca1-bd74-7fea08e824da" tvg-logo="https://medias.france.tv/UaoJEwHA5ZiIdopNpdeymJU4h8c/400x0/filters:quality(85)/b/d/7/58fcaafe1eb24b0fbab623357cdd87db.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Science grand format — Sahara vert, l'énigme du paradis perdu
+francetv://de8c5be7-f403-4ca1-bd74-7fea08e824da
 #EXTINF:-1 tvg-id="francetv-22ffcfd6-9f74-4f85-80f7-bb9217787b64" tvg-logo="https://medias.france.tv/IYA-bj-xNdo_WWWUfnSvGdBDKZc/400x0/filters:quality(85)/d/e/6/2e2561835d0f46deb76f0356bb0a36ed.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Secrets d'Histoire — Clovis, le premier roi des Francs
 francetv://22ffcfd6-9f74-4f85-80f7-bb9217787b64
 #EXTINF:-1 tvg-id="francetv-ed4aee70-07f9-4f5e-99ec-7802686bfcb3" tvg-logo="https://medias.france.tv/ZwZ4g82718KM1zHngKlYQjrnqkg/400x0/filters:quality(85)/e/e/b/9badff93483e4f828d4e14b86aa4ebee.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Les docs de La grande librairie — Stendhal
 francetv://ed4aee70-07f9-4f5e-99ec-7802686bfcb3
-#EXTINF:-1 tvg-id="francetv-prog-france-5_nous-reconcilier" tvg-logo="https://medias.france.tv/5Ocf7BCQDJtEjwSv78thkVY6oIs/400x533/filters:quality(85)/4/a/a/b86262c9212047b9969bbbb8d625baa4.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Nous réconcilier ?
-francetv://program/france-5_nous-reconcilier
 #EXTINF:-1 tvg-id="francetv-6a57c97a-c9ef-4962-80ae-b59cef5cfeae" tvg-logo="https://medias.france.tv/m4c6y18toIHP6RJBEasuWnV2S1U/400x0/filters:quality(85)/9/4/d/f33f6e7aff86480fac61ae7070d94d49.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",RED BULL, Un empire dans ma canette - Le documentaire
 francetv://6a57c97a-c9ef-4962-80ae-b59cef5cfeae
+#EXTINF:-1 tvg-id="francetv-prog-france-5_nous-reconcilier" tvg-logo="https://medias.france.tv/5Ocf7BCQDJtEjwSv78thkVY6oIs/400x533/filters:quality(85)/4/a/a/b86262c9212047b9969bbbb8d625baa4.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Nous réconcilier ?
+francetv://program/france-5_nous-reconcilier
 #EXTINF:-1 tvg-id="francetv-prog-arte_l-iran-raconte-par-ses-femmes" tvg-logo="https://medias.france.tv/N8wEw2UTkTsrnFxrMqJY0_ShLTs/400x0/filters:quality(85)/a/f/7/dffed578488d41728566a67a46caa7fa.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",L'Iran raconté par ses femmes
 francetv://program/arte_l-iran-raconte-par-ses-femmes
 #EXTINF:-1 tvg-id="francetv-2f90e4bb-bcf4-4ac7-843d-bfa10661ade1" tvg-logo="https://medias.france.tv/nd2aiZPFGl59R7iyVM-ycI3zL8U/400x0/filters:quality(85)/e/c/f/fc880885487d49c5bf66c04db6cb1fce.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Thalassa, aventures extrêmes — Ecosse, les îles sauvages
 francetv://2f90e4bb-bcf4-4ac7-843d-bfa10661ade1
 #EXTINF:-1 tvg-id="francetv-ded0737c-5b3a-457c-9a59-deebfab4ee34" tvg-logo="https://medias.france.tv/xr-H03hlSBi5EBxZgfGZE-_S1RA/400x0/filters:quality(85)/2/w/b/phpavzbw2.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",ABBA, les coulisses derrière la légende
 francetv://ded0737c-5b3a-457c-9a59-deebfab4ee34
-#EXTINF:-1 tvg-id="francetv-prog-france-5_face-a-l-histoire-le-fantome-de-philippe-petain" tvg-logo="https://medias.france.tv/4gN2YKZY4LyBoTHNhyr6QsAMYtQ/400x0/filters:quality(85)/3/d/f/918d6e55d593496ab76ca1ac46aa8fd3.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Face à l'histoire : Le fantôme de Philippe Pétain
-francetv://program/france-5_face-a-l-histoire-le-fantome-de-philippe-petain
-#EXTINF:-1 tvg-id="francetv-62ebe258-fce5-49d8-9395-b0a055200671" tvg-logo="https://medias.france.tv/7XyayjGJJu-9dGgHLJtXQ3Nu-q8/400x0/filters:quality(85)/7/9/a/01c3b4cb1aaa44b9a86601ad04fcba97.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Échappées belles — Pyrénées-Orientales, l'esprit catalan
-francetv://62ebe258-fce5-49d8-9395-b0a055200671
-#EXTINF:-1 tvg-id="francetv-e936c8bd-70e4-4fb9-9725-033d8cabae64" tvg-logo="https://medias.france.tv/kvfWmoSw2oyql8y8tbvCrwduio8/400x0/filters:quality(85)/0/5/d/261eef23dc3745618c711c9511cdfd50.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",En tension au Japon avec HugoDécrypte
-francetv://e936c8bd-70e4-4fb9-9725-033d8cabae64
-#EXTINF:-1 tvg-id="francetv-prog-documentaires_documentaires-societe_perrier-a-la-source-du-scandale" tvg-logo="https://medias.france.tv/I12R5oNs93MLzPyxEvhfN47yBxo/1600x1200/filters:quality(85)/1/6/b/36ed5a93483f42c0b523bf0a1115bb61.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Perrier, à la source du scandale
-francetv://program/documentaires_documentaires-societe_perrier-a-la-source-du-scandale
 #EXTINF:-1 tvg-id="francetv-d7ec1033-1c57-4a31-85f2-f048b969298e" tvg-logo="https://medias.france.tv/V_O4tpnLiAO5oWV3LRYLK73AiY0/400x0/filters:quality(85)/5/2/a/cb11a49546664083a6d5135d3213fa25.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Cap sur l’Élysée — A qui profite la colère ?
 francetv://d7ec1033-1c57-4a31-85f2-f048b969298e
-#EXTINF:-1 tvg-id="francetv-86d7bd71-3461-4632-8a90-7744d75c67aa" tvg-logo="https://medias.france.tv/IDWGMBonOgaTPwnM84t4CbQr8Mc/400x0/filters:quality(85)/5/9/1/9f94a37fdbfa473985906afee7ee2195.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Science grand format — Le souffle de la Terre
-francetv://86d7bd71-3461-4632-8a90-7744d75c67aa
+#EXTINF:-1 tvg-id="francetv-62ebe258-fce5-49d8-9395-b0a055200671" tvg-logo="https://medias.france.tv/7XyayjGJJu-9dGgHLJtXQ3Nu-q8/400x0/filters:quality(85)/7/9/a/01c3b4cb1aaa44b9a86601ad04fcba97.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Échappées belles — Pyrénées-Orientales, l'esprit catalan
+francetv://62ebe258-fce5-49d8-9395-b0a055200671
+#EXTINF:-1 tvg-id="francetv-prog-france-5_face-a-l-histoire-le-fantome-de-philippe-petain" tvg-logo="https://medias.france.tv/4gN2YKZY4LyBoTHNhyr6QsAMYtQ/400x0/filters:quality(85)/3/d/f/918d6e55d593496ab76ca1ac46aa8fd3.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Face à l'histoire : Le fantôme de Philippe Pétain
+francetv://program/france-5_face-a-l-histoire-le-fantome-de-philippe-petain
+#EXTINF:-1 tvg-id="francetv-prog-documentaires_documentaires-societe_perrier-a-la-source-du-scandale" tvg-logo="https://medias.france.tv/I12R5oNs93MLzPyxEvhfN47yBxo/1600x1200/filters:quality(85)/1/6/b/36ed5a93483f42c0b523bf0a1115bb61.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Perrier, à la source du scandale
+francetv://program/documentaires_documentaires-societe_perrier-a-la-source-du-scandale
 #EXTINF:-1 tvg-id="francetv-prog-documentaires_documentaires-societe_zones-d-ombre" tvg-logo="https://medias.france.tv/deu8HBz4GwRa0XE-zqAvCXOkAgQ/1600x1200/filters:quality(85)/i/b/v/phperyvbi.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",Zones d'ombre, les meurtres non élucidés de Michel Fourniret
 francetv://program/documentaires_documentaires-societe_zones-d-ombre
+#EXTINF:-1 tvg-id="francetv-e936c8bd-70e4-4fb9-9725-033d8cabae64" tvg-logo="https://medias.france.tv/kvfWmoSw2oyql8y8tbvCrwduio8/400x0/filters:quality(85)/0/5/d/261eef23dc3745618c711c9511cdfd50.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Notre sélection",En tension au Japon avec HugoDécrypte
+francetv://e936c8bd-70e4-4fb9-9725-033d8cabae64
 #EXTINF:-1 tvg-id="francetv-3587bfe8-0bd2-4665-b4d4-b630cb593110" tvg-logo="https://medias.france.tv/MkgJAWuXLa2aZZgbtp4GzMhh918/400x0/filters:quality(85)/1/e/f/737a9d8adb37404fbaba6e6e61167fe1.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",Téléthon, tout pour la vie
 francetv://3587bfe8-0bd2-4665-b4d4-b630cb593110
 #EXTINF:-1 tvg-id="francetv-24843950-87ae-4960-9e98-66130cef6037" tvg-logo="https://medias.france.tv/bUedOFYPFOdVJomxz0rZCnqDdLw/400x0/filters:quality(85)/4/4/f/5cd07629f2f64ca9a66c23cb76c22f44.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",L'aventure des nouveaux vitraux de Notre-Dame
@@ -2261,8 +2251,6 @@ francetv://6a57c97a-c9ef-4962-80ae-b59cef5cfeae
 francetv://d7ec1033-1c57-4a31-85f2-f048b969298e
 #EXTINF:-1 tvg-id="francetv-3bcff045-f49e-4c20-9842-4a5afaccf5a1" tvg-logo="https://medias.france.tv/USZ-MBJybyZIo4jbZ82hgq2tV9Y/400x0/filters:quality(85)/d/7/7/a43990cb48ae47368626d431d35db77d.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",Enquête de santé — Les secrets d'une bonne digestion
 francetv://3bcff045-f49e-4c20-9842-4a5afaccf5a1
-#EXTINF:-1 tvg-id="francetv-f8079596-c615-4bcb-a688-55e8e7886142" tvg-logo="https://medias.france.tv/9YBKL9p_fPjKDRXB5xmfZA4cXiM/400x0/filters:quality(85)/f/3/a/9031c322b5da458b8376c384e4cefa3f.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",La France en vrai - Grand Est — La Folie 80 : la dernière tournée de Cookie Dingler
-francetv://f8079596-c615-4bcb-a688-55e8e7886142
 #EXTINF:-1 tvg-id="francetv-bdbf36e7-9fb2-4513-80d3-fbadd106deec" tvg-logo="https://medias.france.tv/lD3T7A1RPAxR0Cc038UZTmNh7ZE/400x0/filters:quality(85)/b/9/e/412a1aeddcc74324a48051ef6f455e9b.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",L'IA, mon confident mortel
 francetv://bdbf36e7-9fb2-4513-80d3-fbadd106deec
 #EXTINF:-1 tvg-id="francetv-6bc107ec-3106-4c83-9e94-51c716c726ec" tvg-logo="https://medias.france.tv/tIswbKcF7KJAL778lKqSR6K_GYQ/400x0/filters:quality(85)/9/6/8/798507c1339844babb24ca2ec43be869.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",Seconde chance
@@ -2271,6 +2259,8 @@ francetv://6bc107ec-3106-4c83-9e94-51c716c726ec
 francetv://ed4aee70-07f9-4f5e-99ec-7802686bfcb3
 #EXTINF:-1 tvg-id="francetv-bd55783a-a2eb-4927-b4aa-8b3fe3f2799e" tvg-logo="https://medias.france.tv/rXT0-HL1vDF1-IlLRsgCQimIqG4/400x0/filters:quality(85)/7/d/f/60a219eb532840bbb21265dc97c5bfd7.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",13h15, le dimanche — Nicolas Sarkozy, l’ambition à tout prix
 francetv://bd55783a-a2eb-4927-b4aa-8b3fe3f2799e
+#EXTINF:-1 tvg-id="francetv-f8079596-c615-4bcb-a688-55e8e7886142" tvg-logo="https://medias.france.tv/9YBKL9p_fPjKDRXB5xmfZA4cXiM/400x0/filters:quality(85)/f/3/a/9031c322b5da458b8376c384e4cefa3f.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",La France en vrai - Grand Est — La Folie 80 : la dernière tournée de Cookie Dingler
+francetv://f8079596-c615-4bcb-a688-55e8e7886142
 #EXTINF:-1 tvg-id="francetv-e936c8bd-70e4-4fb9-9725-033d8cabae64" tvg-logo="https://medias.france.tv/kvfWmoSw2oyql8y8tbvCrwduio8/400x0/filters:quality(85)/0/5/d/261eef23dc3745618c711c9511cdfd50.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",En tension au Japon avec HugoDécrypte
 francetv://e936c8bd-70e4-4fb9-9725-033d8cabae64
 #EXTINF:-1 tvg-id="francetv-prog-documentaires_documentaires-societe_perrier-a-la-source-du-scandale" tvg-logo="https://medias.france.tv/I12R5oNs93MLzPyxEvhfN47yBxo/1600x1200/filters:quality(85)/1/6/b/36ed5a93483f42c0b523bf0a1115bb61.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Documentaires - Les nouveautés à ne pas manquer",Perrier, à la source du scandale
