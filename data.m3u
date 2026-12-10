@@ -4800,11 +4800,11 @@ http://99.27.51.147:8080/M6/index.m3u8
 
 # === Nouveautes ParaTV (auto-ajoute) ===
 #EXTINF:-1 tvg-chno="19" tvg-id="NOVO19.fr" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-2-e9fde7-2f16e5-0@3x.png" tvg-country="FR" group-title="Nouveautes ParaTV - Nouveautés",19. NOVO19
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/Z4iawwpTd/l4FtbHKQ7KdssGZD.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/novo_19/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-chno="208" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-secret-story_v2-9397a2-e8f250-0@3x.png" tvg-country="FR" group-title="Nouveautes ParaTV - Nouveautés",208. CONNEXION AVEC LA MAISON
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/U3h60F7d8Uq8/0ULyMP5TKuUqeEyl.m3u8
 #EXTINF:-1 tvg-chno="210" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-2-e9fde7-2f16e5-0@3x.png" tvg-country="FR" group-title="Nouveautes ParaTV - Nouveautés",210. NOVO19
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/Z4iawwpTd/l4FtbHKQ7KdssGZD.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/novo_19/live.livx/playlist.m3u8
 
 # === France TV backup (URLs alternatives — auto-multi-sources) ===
 #EXTINF:-1 tvg-id="M6.fr@HD" group-title="France TV backup - Autres",M6 (1080p) [iptv-org-fr]
@@ -6924,7 +6924,7 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/arte/arte.m3u8
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-e8ce53-52275d-0@3x.png" group-title="Mix FR - TF1+",LCP - PUBLIC SÉNAT
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/Z4iawwpTd/PWtQT8PjkAviXfi7.m3u8
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-2-e9fde7-2f16e5-0@3x.png" group-title="Mix FR - TF1+",NOVO19
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/Z4iawwpTd/l4FtbHKQ7KdssGZD.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/novo_19/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/vignette-logo-chaine-2e0861-7dfdee-0@3x.png" group-title="Mix FR - TF1+",RED BULL TV
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/Z4iawwpTd/l6sOubbyagLeO9wL.m3u8
 #EXTINF:-1 tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/BFM_TV_color.png?h=100" group-title="Mix FR - RMC/BFM",BFM TV
@@ -7510,7 +7510,7 @@ https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/france4.
 #EXTINF:-1 tvg-id="France5.fr@SD" group-title="France TV backup - Autres",France 5 [iptv-org-fr]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/backup/france5.m3u8
 #EXTINF:-1 tvg-id="NOVO19.fr@HD" group-title="France TV backup - Autres",NOVO19 [iptv-org-fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/Z4iawwpTd/l4FtbHKQ7KdssGZD.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/novo_19/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="TF1.fr@SD" group-title="France TV backup - Autres",TF1 [iptv-org-fr]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/Z4iawwpTd/gIwAIZhLxxZ1i0.m3u8
 #EXTINF:-1 tvg-id="TF1SeriesFilms.fr@SD" group-title="France TV backup - Autres",TF1 Series Films [iptv-org-fr]
@@ -8189,7 +8189,7 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/franc
 #EXTINF:-1 tvg-id="LCI.fr@SD" group-title="France TV backup - Autres",LCI (1080p) [iptv-org-fr]
 https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/26-1/lci1.m3u8
 #EXTINF:-1 tvg-id="NOVO19.fr@HD" group-title="France TV backup - Autres",NOVO19 (1080p) [iptv-org-fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/Z4iawwpTd/l4FtbHKQ7KdssGZD.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/novo_19/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="TF1SeriesFilms.fr@SD" group-title="France TV backup - Autres",TF1 Series Films (1080p) [iptv-org-fr]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/Z4iawwpTd/Xhe9NNieoDZy5imG.m3u8
 #EXTINF:-1 tvg-id="TFX.fr@SD" group-title="France TV backup - Autres",TFX (1080p) [iptv-org-fr]
