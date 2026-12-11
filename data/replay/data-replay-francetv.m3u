@@ -861,6 +861,10 @@ francetv://program/franceinfo_a-suivre-avec-claire-elisabeth-beaufort
 francetv://program/franceinfo_le-23h
 #EXTINF:-1 tvg-id="francetv-prog-franceinfo_l-heure-des-outre-mer" tvg-logo="https://medias.france.tv/tiOt_wYlt2KRrjsg0hTUudaesP0/400x0/filters:quality(85)/b/n/0/php0vh0nb.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",L'heure des Outre-mer
 francetv://program/franceinfo_l-heure-des-outre-mer
+#EXTINF:-1 tvg-id="francetv-c558aff6-f566-11f1-bf3c-cbdcc18fbdbc" tvg-logo="https://medias.france.tv/uozyGu0NYnuduCgaBT1ctH8CX4M/400x0/filters:quality(85)/4/b/5/e36cb5d81e82452c916cf1edb4c305b4.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",Le JT en LSF — JT en LSF - 11/12/2026 Le fil info 24H
+francetv://c558aff6-f566-11f1-bf3c-cbdcc18fbdbc
+#EXTINF:-1 tvg-id="francetv-e49eb250-f563-11f1-a805-dd3b2d2d48b2" tvg-logo="https://medias.france.tv/3zOhNbN5nDqMekiZJ2cwiv9Ngis/400x0/filters:quality(85)/d/e/e/826ee3be0d98446b9ecca9eb88ef9eed.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",Le JT en LSF — JT en LSF - 11/12/12026 Le fil info 11H
+francetv://e49eb250-f563-11f1-a805-dd3b2d2d48b2
 #EXTINF:-1 tvg-id="francetv-4082f0d3-3491-4b2d-994a-db288204e74a" tvg-logo="https://medias.france.tv/i40hkboceXYqgY17PCxI2lv5L1o/400x0/filters:quality(85)/5/f/9/e0dcf928da1a4cf2a4d249ff6daa29f5.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",L'info s'éclaire — Émission du vendredi 11 décembre 2026
 francetv://4082f0d3-3491-4b2d-994a-db288204e74a
 #EXTINF:-1 tvg-id="francetv-694e861d-dc30-420b-8813-e1b8e145796f" tvg-logo="https://medias.france.tv/yPdLrhjby4FXSsU26qlAOgkvgMU/400x0/filters:quality(85)/3/1/4/d3ad15806535487d887556ffaf908413.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",La matinale info week-end — Émission du vendredi 11 décembre 2026
@@ -897,10 +901,6 @@ francetv://adac9a55-c214-4a1d-93a1-e9dd33d8cd57
 francetv://f7ff6950-4512-494a-a329-90237ccc7b64
 #EXTINF:-1 tvg-id="francetv-f9ae62ad-a9f6-4505-8bff-61743d5bb13d" tvg-logo="https://medias.france.tv/R_ABuhMxntma-PBRk4Jt0xm9j8g/400x0/filters:quality(85)/f/5/1/4630755921bc421793f8df1e2540915f.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",Le 23h info
 francetv://f9ae62ad-a9f6-4505-8bff-61743d5bb13d
-#EXTINF:-1 tvg-id="francetv-4d806efc-671b-46b7-9f6a-ec20bc6232a8" tvg-logo="https://medias.france.tv/I4nwU4DJObedeauqQ61XBjJVYfo/400x0/filters:quality(85)/6/5/b/272a2b0b1f754d26a09b6cc26ed0cb56.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",A Suivre avec Loïc de La Mornais — Émission du mercredi 9 décembre 2026
-francetv://4d806efc-671b-46b7-9f6a-ec20bc6232a8
-#EXTINF:-1 tvg-id="francetv-dba3c45d-7a33-4bee-8e75-94823f5d9354" tvg-logo="https://medias.france.tv/h1Py3_k0Vc7UtF7U9_JySEelTvE/400x0/filters:quality(85)/9/7/a/71839a8412df4f02b8eba97006b44a79.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",Avant le 20h — Émission du mercredi 9 décembre 2026
-francetv://dba3c45d-7a33-4bee-8e75-94823f5d9354
 #EXTINF:-1 tvg-id="francetv-prog-franceinfo_23h-info" tvg-logo="https://medias.france.tv/JAy_FcYcn8ebyeEKceOXVngduyM/400x0/filters:quality(85)/5/p/d/phpshrdp5.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",23h info
 francetv://program/franceinfo_23h-info
 #EXTINF:-1 tvg-id="francetv-prog-france-2_a-l-origine" tvg-logo="https://medias.france.tv/-hG3bIIpBUA2WgtmYLRD3dspYfQ/400x0/filters:quality(85)/b/u/m/phpgupmub.png" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",A l'origine
@@ -2889,6 +2889,8 @@ francetv://program/france-2_13h15-le-samedi
 francetv://program/france-2_13h15-le-dimanche
 #EXTINF:-1 tvg-id="francetv-090ffc00-14ed-433d-bb2a-2e1c84b000f8" tvg-logo="https://medias.france.tv/J89wjKZsVcV3LEKQ2a-dcsMKoso/400x533/filters:quality(85)/z/h/x/phpdj9xhz.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - La sélection cinéma",Les cadeaux
 francetv://090ffc00-14ed-433d-bb2a-2e1c84b000f8
+#EXTINF:-1 tvg-id="francetv-2814cdf7-8fbf-4346-8ba4-4bc63399890e" tvg-logo="https://medias.france.tv/3PYCSExtHftQvseIttaDG5vcg7M/400x0/filters:quality(85)/1/e/d/add42078d84d429d821340483f0b8de1.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - La sélection cinéma",Radioactive
+francetv://2814cdf7-8fbf-4346-8ba4-4bc63399890e
 #EXTINF:-1 tvg-id="francetv-dc0f5033-4134-4698-8804-7db8b699afb6" tvg-logo="https://medias.france.tv/kEXDxDQMFcGyj7ANNh-uNb9yHcg/400x533/filters:quality(85)/2/u/8/phpyi38u2.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - La sélection cinéma",Le Daim
 francetv://dc0f5033-4134-4698-8804-7db8b699afb6
 #EXTINF:-1 tvg-id="francetv-9ed49bed-de19-45ce-bedd-19e021e55cf0" tvg-logo="https://medias.france.tv/EtpAwDwCKJyvHkQcA7_sxjMuSaE/1600x1200/filters:quality(85)/f/a/e/f3d9e59e84b7402596ba97ae65faaeaf.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Cinéma - La sélection cinéma",En fanfare
@@ -3377,6 +3379,8 @@ francetv://3fd5453d-972f-4332-9c4d-8c26397437f1
 francetv://program/societe_le-mag-de-la-sante
 #EXTINF:-1 tvg-id="francetv-prog-france-2_ca-commence-aujourd-hui" tvg-logo="https://medias.france.tv/f7-g4Tjv1m8jipswH20j17wyTPg/400x533/filters:quality(85)/s/u/f/phpqe7fus.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Notre sélection",Ça commence aujourd'hui
 francetv://program/france-2_ca-commence-aujourd-hui
+#EXTINF:-1 tvg-id="francetv-0d9dcd58-e964-47f5-a89b-bcfe725ca476" tvg-logo="https://medias.france.tv/8iuWOpvzWPXXEDIl1XTgSMSJSSM/400x0/filters:quality(85)/j/d/j/phpg35jdj.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Notre sélection",GTA, le jeu no limit
+francetv://0d9dcd58-e964-47f5-a89b-bcfe725ca476
 #EXTINF:-1 tvg-id="francetv-6a57c97a-c9ef-4962-80ae-b59cef5cfeae" tvg-logo="https://medias.france.tv/m4c6y18toIHP6RJBEasuWnV2S1U/400x0/filters:quality(85)/9/4/d/f33f6e7aff86480fac61ae7070d94d49.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Notre sélection",RED BULL, Un empire dans ma canette - Le documentaire
 francetv://6a57c97a-c9ef-4962-80ae-b59cef5cfeae
 #EXTINF:-1 tvg-id="francetv-prog-france-5_nous-reconcilier" tvg-logo="https://medias.france.tv/5Ocf7BCQDJtEjwSv78thkVY6oIs/400x533/filters:quality(85)/4/a/a/b86262c9212047b9969bbbb8d625baa4.jpg" tvg-country="FR" tvg-type="series" group-title="Thématique France TV - Société - Notre sélection",Nous réconcilier ?
