@@ -1,10 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="tf1live-L_FAST_v2l-ad-alice-nevers-78424271" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/tf1-fr.png" tvg-country="FR" group-title="Live TF1+",Alice Nevers
 tf1live://L_FAST_v2l-ad-alice-nevers-78424271
-#EXTINF:-1 tvg-id="tf1live-L_FAST_v2l-ad-baby-boom-88288927" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/tf1-fr.png" tvg-country="FR" group-title="Live TF1+",Baby Boom
-tf1live://L_FAST_v2l-ad-baby-boom-88288927
-#EXTINF:-1 tvg-id="tf1live-L_FAST_v2l-ad-camping-paradis-42908515" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/tf1-fr.png" tvg-country="FR" group-title="Live TF1+",Camping Paradis
-tf1live://L_FAST_v2l-ad-camping-paradis-42908515
 #EXTINF:-1 tvg-id="tf1live-L_FAST_v2l-ad-cap-sur-les-vacances-33877604" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/tf1-fr.png" tvg-country="FR" group-title="Live TF1+",Cap Sur Les Vacances
 tf1live://L_FAST_v2l-ad-cap-sur-les-vacances-33877604
 #EXTINF:-1 tvg-id="tf1live-L_FAST_v2l-ad-chante-69061019" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/tf1-fr.png" tvg-country="FR" group-title="Live TF1+",Chante
@@ -3847,8 +3843,6 @@ tf1plus://tf1/mystere
 tf1plus://tf1/mystere-a-langlaise
 #EXTINF:-1 tvg-id="tf1plus-tf1-mystere-a-paris-smx" tvg-logo="https://photos.tf1.fr/1200/720/mystere-a-la-sorbonne-14efac-14c088-0@1x.jpg" tvg-country="FR" tvg-type="series" group-title="Replay TF1+ Séries - Catalogue",Mystère à paris
 tf1plus://tf1/mystere-a-paris
-#EXTINF:-1 tvg-id="tf1plus-tf1-mystere-a-venise-smx" tvg-logo="https://photos.tf1.fr/1200/720/flux-vignette-paysage-b30334-eaa652-564eb5-0@1x.jpg" tvg-country="FR" tvg-type="series" group-title="Replay TF1+ Émissions - Catalogue",Mystère à Venise
-tf1plus://tf1/mystere-a-venise
 #EXTINF:-1 tvg-id="tf1plus-tf1-naruto-shippuden-smx" tvg-logo="https://photos.tf1.fr/1200/720/naruto-shippuden-s14-e18-la-mort-de-minato-87cd09-b1a8a4-0@1x.jpg" tvg-country="FR" tvg-type="series" group-title="Replay TF1+ Séries - Catalogue",Naruto Shippûden
 tf1plus://tf1/naruto-shippuden
 #EXTINF:-1 tvg-id="tf1plus-tf1-natacha-presque-hotesse-de-lair-271-smx" tvg-logo="https://photos.tf1.fr/1200/720/program-card-landscape-8bcc3f-83a050-0@1x.jpg" tvg-country="FR" tvg-type="movie" group-title="Replay TF1+ Films - Catalogue",Natacha (presque) hôtesse de l'air
