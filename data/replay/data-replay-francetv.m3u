@@ -859,6 +859,8 @@ francetv://program/franceinfo_a-suivre-avec-claire-elisabeth-beaufort
 francetv://program/franceinfo_le-23h
 #EXTINF:-1 tvg-id="francetv-prog-franceinfo_l-heure-des-outre-mer" tvg-logo="https://medias.france.tv/tiOt_wYlt2KRrjsg0hTUudaesP0/400x0/filters:quality(85)/b/n/0/php0vh0nb.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",L'heure des Outre-mer
 francetv://program/franceinfo_l-heure-des-outre-mer
+#EXTINF:-1 tvg-id="francetv-cdb9ee47-9f60-4705-993c-5d231812e1ee" tvg-logo="https://medias.france.tv/MR5X5f-CCFIySwRucWc_X71DBEM/400x0/filters:quality(85)/8/7/5/3c3ba2beb50b44959e13cdb9c37c5578.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",Rendez-vous avec Isabelle Autissier
+francetv://cdb9ee47-9f60-4705-993c-5d231812e1ee
 #EXTINF:-1 tvg-id="francetv-b786c6a8-fe53-486b-91ff-5485a2ff9510" tvg-logo="https://medias.france.tv/1ORgn7kQStuXvBONaWTGa8djWN4/400x0/filters:quality(85)/e/a/b/67472d5a11ca4700848869ad902e3bae.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",Avant le 20h — Émission du vendredi 11 décembre 2026
 francetv://b786c6a8-fe53-486b-91ff-5485a2ff9510
 #EXTINF:-1 tvg-id="francetv-cef1e4df-0004-4428-a62d-932542b29a4f" tvg-logo="https://medias.france.tv/vTqN4FSZYUbnjKpD3yGqC-IhO4U/400x0/filters:quality(85)/0/d/9/ad0351e68a1c41f4889413efd3be49d0.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",Le Scan info — Émission du vendredi 11 décembre 2026
@@ -897,8 +899,6 @@ francetv://4115d5f2-f4ad-11f1-944e-d55eb51e8208
 francetv://3553f6bf-d992-4e3e-9843-36805d35402f
 #EXTINF:-1 tvg-id="francetv-634afed9-0000-4e9b-8ae7-0a18890a5864" tvg-logo="https://medias.france.tv/C7kg0zya8XXwljYhjxzIWMIB2m8/400x0/filters:quality(85)/7/9/e/339ac0f722ae458591973730f6edee97.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",Le fil info matin — Émission du jeudi 10 décembre 2026
 francetv://634afed9-0000-4e9b-8ae7-0a18890a5864
-#EXTINF:-1 tvg-id="francetv-a76bf561-092b-40d0-ab14-8fc3a570ba59" tvg-logo="https://medias.france.tv/heuZo_w_-L7ERvJWgV6otU6su04/400x0/filters:quality(85)/0/b/c/4e66526cea7c4f01b348b589f2fc9cb0.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",L'info s'éclaire — Émission du jeudi 10 décembre 2026
-francetv://a76bf561-092b-40d0-ab14-8fc3a570ba59
 #EXTINF:-1 tvg-id="francetv-prog-franceinfo_23h-info" tvg-logo="https://medias.france.tv/JAy_FcYcn8ebyeEKceOXVngduyM/400x0/filters:quality(85)/5/p/d/phpshrdp5.jpg" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",23h info
 francetv://program/franceinfo_23h-info
 #EXTINF:-1 tvg-id="francetv-prog-france-2_a-l-origine" tvg-logo="https://medias.france.tv/-hG3bIIpBUA2WgtmYLRD3dspYfQ/400x0/filters:quality(85)/b/u/m/phpgupmub.png" tvg-country="FR" tvg-type="series" group-title="Replay Franceinfo",A l'origine
